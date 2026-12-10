@@ -1,0 +1,4 @@
+-r requirements.txt
+rdkit==2026.3.5
+xxhash==4.0.1
+tqdm==4.70.0

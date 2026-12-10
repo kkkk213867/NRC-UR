@@ -1,0 +1,909 @@
+target_id,target_pref_name,endpoints,warmup_records,warmup_releases,split_score,split
+CHEMBL240,HERG,2,15627,3,0.955494553262507,development
+CHEMBL205,Carbonic anhydrase II,2,13212,3,0.6157718658677924,development
+CHEMBL261,Carbonic anhydrase I,2,11533,3,0.8940964509212468,development
+CHEMBL217,Dopamine D2 receptor,2,9624,3,0.7662641485353981,development
+CHEMBL253,Cannabinoid CB2 receptor,2,8226,3,0.090207161770285,confirmation
+CHEMBL228,Serotonin transporter,2,8082,3,0.47085980918910764,development
+CHEMBL251,Adenosine A2a receptor,2,8059,3,0.6127028638484975,development
+CHEMBL279,Vascular endothelial growth factor receptor 2,2,7935,3,0.6350526237962177,development
+CHEMBL256,Adenosine A3 receptor,2,7764,3,0.16030454309327888,confirmation
+CHEMBL3594,Carbonic anhydrase IX,2,7673,3,0.687375355608971,development
+CHEMBL4822,Beta-secretase 1,2,7606,3,0.7796374577468995,development
+CHEMBL220,Acetylcholinesterase,2,7437,3,0.8895591818633232,development
+CHEMBL226,Adenosine A1 receptor,2,7180,3,0.43200645154082995,development
+CHEMBL203,Epidermal growth factor receptor erbB1,2,7006,3,0.029517384386816,confirmation
+CHEMBL218,Cannabinoid CB1 receptor,2,6869,3,0.46678463921831803,development
+CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,2,6185,3,0.9214032413431869,development
+CHEMBL2039,Monoamine oxidase B,2,6099,3,0.8691019873822416,development
+CHEMBL284,Dipeptidyl peptidase IV,2,5844,3,0.1431269992184012,confirmation
+CHEMBL222,Norepinephrine transporter,2,5808,3,0.7701715571724987,development
+CHEMBL234,Dopamine D3 receptor,2,5805,3,0.15994790538974907,confirmation
+CHEMBL264,Histamine H3 receptor,2,5780,3,0.8986953636750159,development
+CHEMBL3242,Carbonic anhydrase XII,2,5766,3,0.8799376019038303,development
+CHEMBL244,Coagulation factor X,2,5564,3,0.38047777581574554,development
+CHEMBL344,Melanin-concentrating hormone receptor 1,2,5395,3,0.7631877181000585,development
+CHEMBL214,Serotonin 1a (5-HT1a) receptor,2,5359,3,0.6172141440355298,development
+CHEMBL233,Mu opioid receptor,2,5338,3,0.06544260519610136,confirmation
+CHEMBL325,Histone deacetylase 1,2,5243,3,0.4165306900355785,development
+CHEMBL4296,Sodium channel protein type IX alpha subunit,2,5172,3,0.09082112013943133,confirmation
+CHEMBL224,Serotonin 2a (5-HT2a) receptor,2,5084,3,0.06470202047792668,confirmation
+CHEMBL3717,Hepatocyte growth factor receptor,2,5077,3,0.7951930999446409,development
+CHEMBL260,MAP kinase p38 alpha,2,5008,3,0.9941434067994736,development
+CHEMBL3371,Serotonin 6 (5-HT6) receptor,2,4997,3,0.6708636113146788,development
+CHEMBL237,Kappa opioid receptor,2,4876,3,0.07330449221242835,confirmation
+CHEMBL238,Dopamine transporter,2,4571,3,0.8986881077122825,development
+CHEMBL236,Delta opioid receptor,2,4502,3,0.9951739581558011,development
+CHEMBL259,Melanocortin receptor 4,2,4466,3,0.07903474557673222,confirmation
+CHEMBL1914,Butyrylcholinesterase,2,4341,3,0.9202426916439009,development
+CHEMBL335,Protein-tyrosine phosphatase 1B,2,4277,3,0.49754588146561335,development
+CHEMBL4005,PI3-kinase p110-alpha subunit,2,4271,3,0.4741427461139836,development
+CHEMBL230,Cyclooxygenase-2,1,4200,3,0.2736348941643262,confirmation
+CHEMBL1951,Monoamine oxidase A,2,4141,3,0.8184443347285969,development
+CHEMBL2034,Glucocorticoid receptor,2,4066,3,0.07034851939644769,confirmation
+CHEMBL204,Thrombin,2,3774,3,0.526307386013985,development
+CHEMBL3155,Serotonin 7 (5-HT7) receptor,2,3751,3,0.8955552161589447,development
+CHEMBL206,Estrogen receptor alpha,2,3719,3,0.8658392877440162,development
+CHEMBL1978,Cytochrome P450 19A1,2,3693,3,0.9302392385502896,development
+CHEMBL225,Serotonin 2c (5-HT2c) receptor,2,3573,3,0.3999026860892967,development
+CHEMBL1865,Histone deacetylase 6,2,3570,3,0.37245887572853886,development
+CHEMBL5071,G protein-coupled receptor 44,2,3389,3,0.3556691428120003,development
+CHEMBL1163125,Bromodomain-containing protein 4,2,3378,3,0.09680383901668158,confirmation
+CHEMBL2409,Epoxide hydratase,2,3352,3,0.4243976588618769,development
+CHEMBL286,Renin,1,3296,3,0.7591836362149936,development
+CHEMBL255,Adenosine A2b receptor,2,3255,3,0.642730694100773,development
+CHEMBL1871,Androgen Receptor,2,3215,3,0.3629825292496101,development
+CHEMBL215,Arachidonate 5-lipoxygenase,1,3070,3,0.09656541957054894,confirmation
+CHEMBL5145,Serine/threonine-protein kinase B-raf,1,3000,3,0.550718372713032,development
+CHEMBL2954,Cathepsin S,2,2907,3,0.15702423016715464,confirmation
+CHEMBL3105,Poly [ADP-ribose] polymerase-1,2,2901,3,0.7809827618630654,development
+CHEMBL3130,PI3-kinase p110-delta subunit,2,2893,3,0.2017858793155972,confirmation
+CHEMBL333,Matrix metalloproteinase-2,2,2885,3,0.3819545137265129,development
+CHEMBL262,Glycogen synthase kinase-3 beta,2,2862,3,0.04237824935794711,confirmation
+CHEMBL4015,C-C chemokine receptor type 2,2,2861,3,0.1500738723148163,confirmation
+CHEMBL219,Dopamine D4 receptor,2,2826,3,0.6190382051375987,development
+CHEMBL3267,PI3-kinase p110-gamma subunit,2,2794,3,0.10014885319888317,confirmation
+CHEMBL3759,Histamine H4 receptor,2,2676,3,0.562446489807293,development
+CHEMBL242,Estrogen receptor beta,2,2590,3,0.9959661181846297,development
+CHEMBL280,Matrix metalloproteinase 13,2,2584,3,0.10472956102830179,confirmation
+CHEMBL3145,PI3-kinase p110-beta subunit,2,2561,3,0.193504617788977,confirmation
+CHEMBL268,Cathepsin K,2,2555,3,0.27002120606244384,confirmation
+CHEMBL2971,Tyrosine-protein kinase JAK2,2,2553,3,0.2288392827660361,confirmation
+CHEMBL2243,Anandamide amidohydrolase,2,2552,3,0.6675456391661001,development
+CHEMBL274,C-C chemokine receptor type 5,1,2549,3,0.03162968069162316,confirmation
+CHEMBL2014,Nociceptin receptor,2,2542,2,0.47038986238848457,development
+CHEMBL1855,Gonadotropin-releasing hormone receptor,2,2520,2,0.6188581951825579,development
+CHEMBL267,Tyrosine-protein kinase SRC,2,2441,3,0.9118981412666757,development
+CHEMBL5658,Prostaglandin E synthase,1,2411,3,0.04519150870758199,confirmation
+CHEMBL4247,ALK tyrosine kinase receptor,2,2402,3,0.3951344377558665,development
+CHEMBL3837,Cathepsin L,2,2312,3,0.08159688363929345,confirmation
+CHEMBL4794,Vanilloid receptor,2,2304,3,0.5741591712251354,development
+CHEMBL249,Neurokinin 1 receptor,2,2268,3,0.5986221992633413,development
+CHEMBL5251,Tyrosine-protein kinase BTK,2,2263,3,0.44805000313024995,development
+CHEMBL2842,Serine/threonine-protein kinase mTOR,2,2244,3,0.23818966975060524,confirmation
+CHEMBL2001,Purinergic receptor P2Y12,2,2236,3,0.6973994771203861,development
+CHEMBL3192,Histone deacetylase 8,2,2234,3,0.7826798812365509,development
+CHEMBL235,Peroxisome proliferator-activated receptor gamma,2,2229,3,0.297321901517715,confirmation
+CHEMBL245,Muscarinic acetylcholine receptor M3,2,2171,3,0.21839053608546785,confirmation
+CHEMBL2147,Serine/threonine-protein kinase PIM1,2,2157,3,0.9916151675080769,development
+CHEMBL4685,"Indoleamine 2,3-dioxygenase",2,2126,3,0.41978591224976125,development
+CHEMBL1974,Tyrosine-protein kinase receptor FLT3,2,2124,3,0.5221893223817567,development
+CHEMBL275,Phosphodiesterase 4B,1,2104,3,0.9696284320719266,development
+CHEMBL321,Matrix metalloproteinase 9,2,2094,3,0.19693290128770377,confirmation
+CHEMBL5023,p53-binding protein Mdm-2,2,2076,3,0.7766992221894431,development
+CHEMBL1957,Insulin-like growth factor I receptor,1,2072,3,0.9882431126512979,development
+CHEMBL2722,Cytochrome P450 11B2,1,2047,3,0.18138409457981738,confirmation
+CHEMBL4072,Cathepsin B,2,2044,3,0.7847754125062395,development
+CHEMBL229,Alpha-1a adrenergic receptor,2,2018,3,0.28207587305005755,confirmation
+CHEMBL4409,Phosphodiesterase 10A,2,1988,3,0.4443773572658693,development
+CHEMBL1800,Corticotropin releasing factor receptor 1,2,1972,3,0.1309065788767359,confirmation
+CHEMBL1937,Histone deacetylase 2,2,1972,3,0.3070203248434865,development
+CHEMBL1741186,Nuclear receptor ROR-gamma,1,1950,3,0.49458514969839806,development
+CHEMBL1824,Receptor protein-tyrosine kinase erbB-2,1,1937,3,0.055681858237642795,confirmation
+CHEMBL2148,Tyrosine-protein kinase JAK3,1,1901,3,0.9365436252372504,development
+CHEMBL4722,Serine/threonine-protein kinase Aurora-A,2,1887,3,0.7555766635033162,development
+CHEMBL6009,Diacylglycerol O-acyltransferase 1,1,1850,3,0.09328045263945102,confirmation
+CHEMBL4282,Serine/threonine-protein kinase AKT,1,1792,3,0.33704652904370547,development
+CHEMBL4302,P-glycoprotein 1,2,1784,3,0.7779806337208823,development
+CHEMBL1862,Tyrosine-protein kinase ABL,2,1781,3,0.1608375553901855,confirmation
+CHEMBL211,Muscarinic acetylcholine receptor M2,2,1773,3,0.7651941956660651,development
+CHEMBL216,Muscarinic acetylcholine receptor M1,2,1764,3,0.03460198615112293,confirmation
+CHEMBL3572,Cholesteryl ester transfer protein,1,1762,3,0.9361969920657425,development
+CHEMBL4616,Ghrelin receptor,2,1759,2,0.29330771535510775,confirmation
+CHEMBL3706,ADAM17,2,1750,3,0.06181570510975311,confirmation
+CHEMBL4630,Serine/threonine-protein kinase Chk1,1,1733,3,0.9399359562000389,development
+CHEMBL2835,Tyrosine-protein kinase JAK1,2,1709,3,0.40684285012185195,development
+CHEMBL1833,Serotonin 2b (5-HT2b) receptor,2,1706,3,0.5544552558228284,development
+CHEMBL1908,Cytochrome P450 11B1,1,1698,3,0.8724073594555688,development
+CHEMBL4361,Induced myeloid leukemia cell differentiation protein Mcl-1,2,1692,3,0.8809277968214376,development
+CHEMBL208,Progesterone receptor,2,1675,3,0.9303187805009188,development
+CHEMBL3884,Sodium/glucose cotransporter 2,1,1643,3,0.39473022925077195,development
+CHEMBL3227,Metabotropic glutamate receptor 5,2,1636,3,0.1878149896305897,confirmation
+CHEMBL4581,Kinesin-like protein 1,2,1600,3,0.3843319944344435,development
+CHEMBL2487,Beta amyloid A4 protein,2,1593,3,0.9649494563905173,development
+CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,2,1587,3,0.4740758474866972,development
+CHEMBL1827,Phosphodiesterase 5A,1,1555,3,0.3463971338964648,development
+CHEMBL2326,Carbonic anhydrase VII,1,1543,3,0.202585856947453,confirmation
+CHEMBL1829,Histone deacetylase 3,2,1541,3,0.07729484066130107,confirmation
+CHEMBL221,Cyclooxygenase-1,1,1528,3,0.008600954037831298,confirmation
+CHEMBL288,Phosphodiesterase 4D,2,1520,3,0.554682358333563,development
+CHEMBL4462,NAD-dependent deacetylase sirtuin 2,1,1504,3,0.31242461231411195,development
+CHEMBL3729,Carbonic anhydrase IV,1,1502,3,0.7156763788112275,development
+CHEMBL1985,Glucagon receptor,2,1498,3,0.2504162614808255,confirmation
+CHEMBL2334,Caspase-3,1,1479,3,0.34831607929434605,development
+CHEMBL4792,Orexin receptor 2,2,1465,3,0.4507103350549487,development
+CHEMBL2973,Rho-associated protein kinase 2,2,1458,3,0.3895320932129888,development
+CHEMBL2056,Dopamine D1 receptor,2,1440,3,0.9294179838929219,development
+CHEMBL2185,Serine/threonine-protein kinase Aurora-B,2,1439,3,0.27772135630064937,confirmation
+CHEMBL5393,ATP-binding cassette sub-family G member 2,1,1439,3,0.7804203401460106,development
+CHEMBL4439,TGF-beta receptor type I,2,1419,2,0.5854712292078784,development
+CHEMBL4644,Melanocortin receptor 3,2,1401,3,0.4914498383435467,development
+CHEMBL4040,MAP kinase ERK2,2,1396,3,0.6285174031745286,development
+CHEMBL1991,Inhibitor of nuclear factor kappa B kinase beta subunit,1,1393,3,0.24676093523683762,confirmation
+CHEMBL232,Alpha-1b adrenergic receptor,2,1377,3,0.2037807053381189,confirmation
+CHEMBL4441,C-X-C chemokine receptor type 3,2,1366,2,0.7468630565564581,development
+CHEMBL4523,Serine/threonine-protein kinase PIM2,2,1365,3,0.6525010858614845,development
+CHEMBL223,Alpha-1d adrenergic receptor,2,1360,3,0.2806543657673966,confirmation
+CHEMBL1946,Melatonin receptor 1B,2,1345,3,0.8478985240002479,development
+CHEMBL5113,Orexin receptor 1,2,1334,3,0.9287707022906584,development
+CHEMBL3473,C-C chemokine receptor type 3,2,1333,3,0.9424280274436468,development
+CHEMBL231,Histamine H1 receptor,2,1320,3,0.8453150548886353,development
+CHEMBL3650,Fibroblast growth factor receptor 1,1,1317,3,0.3668777287482461,development
+CHEMBL239,Peroxisome proliferator-activated receptor alpha,2,1311,3,0.2401497660919462,confirmation
+CHEMBL2599,Tyrosine-protein kinase SYK,1,1276,3,0.6978923332845677,development
+CHEMBL2581,Cathepsin D,2,1273,3,0.14989991256528956,confirmation
+CHEMBL1994,Mineralocorticoid receptor,2,1269,3,0.23680292817283058,confirmation
+CHEMBL4662,Proteasome Macropain subunit MB1,2,1268,3,0.14815248856568097,confirmation
+CHEMBL3798,Calcitonin gene-related peptide type 1 receptor,2,1266,2,0.9905501107425749,development
+CHEMBL6136,Lysine-specific histone demethylase 1,2,1259,3,0.5587230167806121,development
+CHEMBL1811,Prostanoid EP1 receptor,2,1257,3,0.5068435657534034,development
+CHEMBL4625,Apoptosis regulator Bcl-X,2,1257,3,0.4732706118633557,development
+CHEMBL4561,Neuropeptide Y receptor type 5,2,1255,2,0.2878987883828355,confirmation
+CHEMBL1936,Stem cell growth factor receptor,1,1243,3,0.964063166287541,development
+CHEMBL2434,Interleukin-8 receptor B,2,1238,3,0.6220643916834923,development
+CHEMBL4657,Dipeptidyl peptidase VIII,2,1237,3,0.9059853356597103,development
+CHEMBL4860,Apoptosis regulator Bcl-2,2,1230,3,0.9109942847681827,development
+CHEMBL258,Tyrosine-protein kinase LCK,2,1221,3,0.15533061625059913,confirmation
+CHEMBL332,Matrix metalloproteinase-1,2,1218,3,0.31010583756624965,development
+CHEMBL1945,Melatonin receptor 1A,1,1210,3,0.37940619982105195,development
+CHEMBL1889,Vasopressin V1a receptor,2,1201,3,0.23273556372668588,confirmation
+CHEMBL4608,Melanocortin receptor 5,2,1195,3,0.6641110059669154,development
+CHEMBL3710,Prostanoid EP3 receptor,2,1187,2,0.6557585927619785,development
+CHEMBL3510,Carbonic anhydrase XIV,1,1184,3,0.3342446607515149,development
+CHEMBL4550,5-lipoxygenase activating protein,1,1171,3,0.32154917213866246,development
+CHEMBL202,Dihydrofolate reductase,2,1168,3,0.2807396364509765,confirmation
+CHEMBL1744525,Nicotinamide phosphoribosyltransferase,2,1160,3,0.6956309194772095,development
+CHEMBL4198,Inhibitor of apoptosis protein 3,2,1139,3,0.8002413997123935,development
+CHEMBL4306,Voltage-gated potassium channel subunit Kv1.5,1,1136,3,0.30719327463385443,development
+CHEMBL1913,Platelet-derived growth factor receptor beta,1,1132,3,0.6119865654889864,development
+CHEMBL4681,Aldo-keto-reductase family 1 member C3,2,1121,3,0.16044055652918138,confirmation
+CHEMBL2492,Neuronal acetylcholine receptor protein alpha-7 subunit,2,1115,3,0.02123180989395887,confirmation
+CHEMBL2916,Telomerase reverse transcriptase,1,1115,3,0.23090566182391223,confirmation
+CHEMBL2292,Dual-specificity tyrosine-phosphorylation regulated kinase 1A,1,1114,3,0.3795229080641205,development
+CHEMBL4191,Monoglyceride lipase,1,1106,3,0.7055743656899927,development
+CHEMBL4506,NAD-dependent deacetylase sirtuin 1,1,1085,3,0.8718688666815273,development
+CHEMBL2568,Liver glycogen phosphorylase,1,1084,2,0.4487591891547379,development
+CHEMBL1966,Dihydroorotate dehydrogenase,2,1075,3,0.42366060611807593,development
+CHEMBL210,Beta-2 adrenergic receptor,2,1052,3,0.8506996647181607,development
+CHEMBL2208,MAP kinase-activated protein kinase 2,1,1052,2,0.9287941492766391,development
+CHEMBL5491,Serine/threonine-protein kinase WEE1,1,1052,3,0.7069431699309148,development
+CHEMBL4308,Bradykinin B1 receptor,2,1038,3,0.8180506655077397,development
+CHEMBL5555,Acyl-CoA desaturase,1,1035,3,0.7299019649297466,development
+CHEMBL3778,Interleukin-1 receptor-associated kinase 4,1,1033,3,0.11741771602672507,confirmation
+CHEMBL3181,Estradiol 17-beta-dehydrogenase 1,1,1031,3,0.6711074369692824,development
+CHEMBL1836,Prostanoid EP4 receptor,2,1028,3,0.2910391253364328,confirmation
+CHEMBL4633,Voltage-gated potassium channel subunit Kv1.3,1,1024,2,0.24579813019571992,confirmation
+CHEMBL1867,Alpha-2a adrenergic receptor,2,1022,3,0.030355033532854125,confirmation
+CHEMBL1821,Muscarinic acetylcholine receptor M4,2,1016,3,0.04609210992809994,confirmation
+CHEMBL2276,c-Jun N-terminal kinase 1,1,1016,3,0.911137005883413,development
+CHEMBL248,Leukocyte elastase,2,992,3,0.15597658710357193,confirmation
+CHEMBL4429,Neurokinin 3 receptor,2,982,3,0.4593681205901651,development
+CHEMBL2028,Somatostatin receptor 3,2,975,2,0.3509330234597676,development
+CHEMBL3869,Matrix metalloproteinase 14,2,971,3,0.20425809696269784,confirmation
+CHEMBL3691,Autotaxin,2,969,3,0.9131151262803344,development
+CHEMBL4481,"Nitric oxide synthase, inducible",1,969,2,0.8160083467917781,development
+CHEMBL2820,Coagulation factor XI,2,955,3,0.8829021937803028,development
+CHEMBL2413,C-C chemokine receptor type 1,1,947,2,0.03466035748907225,confirmation
+CHEMBL283,Matrix metalloproteinase 3,2,946,3,0.56672932292702,development
+CHEMBL3975,"Fructose-1,6-bisphosphatase",1,939,2,0.04252863257873546,confirmation
+CHEMBL3553,Tyrosine-protein kinase TYK2,2,936,3,0.46260763584645254,development
+CHEMBL2695,Focal adhesion kinase 1,1,932,3,0.8602812066387311,development
+CHEMBL301,Cyclin-dependent kinase 2,2,928,3,0.16944767567007754,confirmation
+CHEMBL2789,Estradiol 17-beta-dehydrogenase 2,1,912,3,0.9889809606374953,development
+CHEMBL1980,Sodium channel protein type V alpha subunit,1,911,3,0.3967797411892064,development
+CHEMBL287,Sigma opioid receptor,2,902,3,0.23325671473602522,confirmation
+CHEMBL4805,P2X purinoceptor 7,1,899,3,0.9390216084229176,development
+CHEMBL4093,LXR-beta,1,888,2,0.231729631115058,confirmation
+CHEMBL4315,Purinergic receptor P2Y1,2,879,3,0.06093730881096161,confirmation
+CHEMBL2652,Phosphodiesterase 2A,1,871,3,0.2018285649671829,confirmation
+CHEMBL4777,Neuropeptide Y receptor type 1,2,868,2,0.46268781211883314,development
+CHEMBL3568,"Nitric-oxide synthase, brain",2,866,3,0.8298037397334244,development
+CHEMBL3974,Proteinase-activated receptor 1,2,866,3,0.16167851796453714,confirmation
+CHEMBL4829,Acetyl-CoA carboxylase 2,1,865,3,0.028853306595824177,confirmation
+CHEMBL2035,Muscarinic acetylcholine receptor M5,2,846,3,0.0010396458242458782,confirmation
+CHEMBL6164,Tankyrase-1,1,844,3,0.12804250027076022,confirmation
+CHEMBL4128,Tyrosine-protein kinase TIE-2,1,843,3,0.49360695730636217,development
+CHEMBL1983,Serotonin 1d (5-HT1d) receptor,1,841,2,0.5034087362995183,development
+CHEMBL3286,Urokinase-type plasminogen activator,2,841,3,0.2942789568552579,confirmation
+CHEMBL4698,Malonyl-CoA decarboxylase,1,839,2,0.2625196369298482,confirmation
+CHEMBL2041,Tyrosine-protein kinase receptor RET,1,828,3,0.9544846393885104,development
+CHEMBL299,Protein kinase C alpha,2,827,3,0.44939495481131764,development
+CHEMBL3880,Heat shock protein HSP 90-alpha,2,822,3,0.578049681396721,development
+CHEMBL4303,Heat shock protein HSP 90-beta,2,822,3,0.9095573492831397,development
+CHEMBL2327,Neurokinin 2 receptor,2,820,3,0.771692957694155,development
+CHEMBL3524,Histone deacetylase 4,1,820,3,0.789152206467394,development
+CHEMBL1916,Alpha-2c adrenergic receptor,1,819,3,0.7185911709304964,development
+CHEMBL1899,Serotonin 3a (5-HT3a) receptor,2,818,3,0.15043164333146875,confirmation
+CHEMBL3012,Phosphodiesterase 7A,1,818,3,0.8920662263220223,development
+CHEMBL3922,Methionine aminopeptidase 2,2,817,3,0.06144589507495466,confirmation
+CHEMBL2337,Glycine transporter 1,2,816,2,0.9347785661641036,development
+CHEMBL2959,Tyrosine-protein kinase ITK/TSK,2,815,3,0.9227607149691823,development
+CHEMBL3559,Steryl-sulfatase,1,814,3,0.23314963181037898,confirmation
+CHEMBL2808,LXR-alpha,1,807,2,0.891206570734826,development
+CHEMBL4793,Dipeptidyl peptidase IX,2,807,3,0.5276812669716949,development
+CHEMBL3142,DNA-dependent protein kinase,1,792,3,0.43156592875142424,development
+CHEMBL3764,Urotensin II receptor,2,792,2,0.7777337149436205,development
+CHEMBL4641,Voltage-gated T-type calcium channel alpha-1G subunit,1,792,3,0.3065321351038401,development
+CHEMBL1792,Somatostatin receptor 5,2,791,3,0.150448747027338,confirmation
+CHEMBL254,Phosphodiesterase 4A,2,790,3,0.8142306123891105,development
+CHEMBL4789,Carbonic anhydrase VA,1,785,3,0.9600289082819288,development
+CHEMBL1875,Serotonin 4 (5-HT4) receptor,2,784,2,0.47671410195742503,development
+CHEMBL3979,Peroxisome proliferator-activated receptor delta,2,781,3,0.21939013652082823,confirmation
+CHEMBL3231,Rho-associated protein kinase 1,2,780,3,0.9336786192950339,development
+CHEMBL4801,Caspase-1,2,778,2,0.005955290789253709,confirmation
+CHEMBL3795,Melanocortin receptor 1,2,776,3,0.23373232472975086,confirmation
+CHEMBL1901,Cholecystokinin A receptor,2,772,2,0.8057439766984913,development
+CHEMBL3983,Dual specificity protein kinase TTK,1,768,3,0.531443270002946,development
+CHEMBL227,Type-1 angiotensin II receptor,2,766,2,0.3921891204866876,development
+CHEMBL1947,Thyroid hormone receptor beta-1,2,752,2,0.06635795911178849,confirmation
+CHEMBL1898,Serotonin 1b (5-HT1b) receptor,1,747,2,0.5168837196393964,development
+CHEMBL1868,Vascular endothelial growth factor receptor 1,1,738,3,0.17468665134187675,confirmation
+CHEMBL1844,Macrophage colony stimulating factor receptor,1,733,3,0.8538026489104313,development
+CHEMBL2730,Protein-glutamine gamma-glutamyltransferase,2,732,3,0.3841719381264877,development
+CHEMBL1801,Plasminogen,2,731,3,0.8824784249994035,development
+CHEMBL1900,Aldose reductase,1,731,3,0.08215051486381057,confirmation
+CHEMBL3522,Cytochrome P450 17A1,1,731,3,0.7577855238048019,development
+CHEMBL3587,Dual specificity mitogen-activated protein kinase kinase 1,1,731,3,0.6148660472827937,development
+CHEMBL5407,Serine/threonine-protein kinase PIM3,2,731,3,0.5428652413252562,development
+CHEMBL6154,Tankyrase-2,1,729,3,0.8765178578620338,development
+CHEMBL2335,Lysosomal Pro-X carboxypeptidase,1,718,2,0.9008949118293565,development
+CHEMBL3976,Dipeptidyl peptidase II,1,718,2,0.5002939692071362,development
+CHEMBL2189110,Histone-lysine N-methyltransferase EZH2,2,714,3,0.18449457709936506,confirmation
+CHEMBL3468,Caspase-7,1,711,2,0.28070791375070053,confirmation
+CHEMBL2637,c-Jun N-terminal kinase 3,1,706,3,0.5418613877279311,development
+CHEMBL4979,Sodium/glucose cotransporter 1,1,684,3,0.15236721944017534,confirmation
+CHEMBL2107,C-X-C chemokine receptor type 4,1,678,3,0.5680119175780854,development
+CHEMBL1859,Voltage-gated T-type calcium channel alpha-1H subunit,1,672,3,0.7008396527390025,development
+CHEMBL3025,Carbonic anhydrase VI,1,670,3,0.2752040546269887,confirmation
+CHEMBL2049,Oxytocin receptor,2,667,3,0.5562831267070282,development
+CHEMBL4803,"Nitric-oxide synthase, endothelial",1,666,2,0.3637722870356851,development
+CHEMBL4018,Neuropeptide Y receptor type 2,2,661,3,0.312472114089965,development
+CHEMBL4835,L-lactate dehydrogenase A chain,2,656,3,0.8866763827088502,development
+CHEMBL4588,Matrix metalloproteinase 8,2,644,3,0.45809358491281327,development
+CHEMBL1790,Vasopressin V2 receptor,2,642,3,0.26807629313648473,confirmation
+CHEMBL298,Cholecystokinin B receptor,2,641,2,0.06266664649390973,confirmation
+CHEMBL4618,Leukotriene A4 hydrolase,1,641,3,0.8511160291735368,development
+CHEMBL1782,Farnesyl diphosphate synthase,2,635,3,0.16333247006813692,confirmation
+CHEMBL3807,T-cell protein-tyrosine phosphatase,2,633,3,0.26954182805838967,confirmation
+CHEMBL2903,Arachidonate 15-lipoxygenase,2,630,3,0.21301757592725545,confirmation
+CHEMBL4508,Glutaminyl-peptide cyclotransferase,2,625,3,0.5547488807904413,development
+CHEMBL2016,Coagulation factor IX,2,620,3,0.4018592085598603,development
+CHEMBL4026,Signal transducer and activator of transcription 3,1,614,2,0.041047622518353456,confirmation
+CHEMBL2179,Beta-glucocerebrosidase,2,613,3,0.8217883407240264,development
+CHEMBL1952,Thymidylate synthase,2,608,3,0.8884084272661146,development
+CHEMBL3785,Hydroxycarboxylic acid receptor 2,2,608,3,0.7280665075337478,development
+CHEMBL1942,Alpha-2b adrenergic receptor,1,599,3,0.872992644197018,development
+CHEMBL4393,Matrix metalloproteinase 12,2,592,3,0.8098059503188769,development
+CHEMBL213,Beta-1 adrenergic receptor,2,591,3,0.03386939863664141,confirmation
+CHEMBL3969,Carbonic anhydrase VB,1,587,3,0.7720560999452029,development
+CHEMBL4394,Sphingosine kinase 1,2,586,3,0.92405603597176,development
+CHEMBL3024,Serine/threonine-protein kinase PLK1,1,577,3,0.875919580397916,development
+CHEMBL6032,"Histone-lysine N-methyltransferase, H3 lysine-9 specific 3",1,575,3,0.9246689371649023,development
+CHEMBL2611,Furin,1,574,3,0.8729250605316422,development
+CHEMBL3202,Prolyl endopeptidase,2,568,3,0.9600609498163848,development
+CHEMBL2782,Acyl coenzyme A:cholesterol acyltransferase 1,1,563,3,0.1152685552134823,confirmation
+CHEMBL3920,Protein kinase C theta,1,560,3,0.2992296147071823,confirmation
+CHEMBL2002,Inosine-5'-monophosphate dehydrogenase 2,2,553,2,0.3329787520924953,development
+CHEMBL2815,Nerve growth factor receptor Trk-A,1,553,3,0.4336662014714001,development
+CHEMBL2085,Macrophage migration inhibitory factor,2,552,3,0.2667009027843827,confirmation
+CHEMBL1981,Insulin receptor,1,550,3,0.002820958443224259,confirmation
+CHEMBL1784,Glucagon-like peptide 1 receptor,2,546,3,0.006799164770846973,confirmation
+CHEMBL1293292,ATP-sensitive inward rectifier potassium channel 1,1,545,3,0.36193714319112114,development
+CHEMBL3351,Acetyl-CoA carboxylase 1,1,543,3,0.2534590491723994,confirmation
+CHEMBL4600,Serine/threonine-protein kinase PAK 1,2,541,3,0.37893397287475894,development
+CHEMBL5747,CREB-binding protein,1,541,3,0.18928019217066272,confirmation
+CHEMBL2145,Kynurenine 3-monooxygenase,1,540,3,0.5185328556000625,development
+CHEMBL4878,Cytochrome P450 1B1,2,540,3,0.6697421284302436,development
+CHEMBL2781,Sodium/hydrogen exchanger 1,1,532,3,0.5915892603040498,development
+CHEMBL1804,Somatostatin receptor 2,2,531,2,0.8679972429406029,development
+CHEMBL1977,Vitamin D receptor,1,529,3,0.4843321948801875,development
+CHEMBL3514,LDL-associated phospholipase A2,1,524,3,0.6398180337029823,development
+CHEMBL4895,Tyrosine-protein kinase receptor UFO,1,520,3,0.6194811446732463,development
+CHEMBL6175,Lysine-specific demethylase 4C,1,520,3,0.987762387667012,development
+CHEMBL4427,Prostanoid DP receptor,2,518,3,0.399789797526575,development
+CHEMBL5485,D-amino-acid oxidase,1,518,3,0.7801681178498662,development
+CHEMBL3991,Coagulation factor VII,2,511,3,0.9387005761384158,development
+CHEMBL3018,Matriptase,1,509,3,0.6329278665665451,development
+CHEMBL5462,Baculoviral IAP repeat-containing protein 2,2,509,3,0.009733665293933838,confirmation
+CHEMBL1806,DNA topoisomerase II alpha,1,505,3,0.7218069374210341,development
+CHEMBL2285,ADAMTS5,1,504,3,0.840981339540474,development
+CHEMBL1902,FK506-binding protein 1A,2,503,3,0.6281448343921111,development
+CHEMBL1881,Prostanoid EP2 receptor,2,501,3,0.8623799604013258,development
+CHEMBL1075145,Transitional endoplasmic reticulum ATPase,1,499,2,0.8111923699127644,development
+CHEMBL241,Phosphodiesterase 3A,2,496,3,0.37175075037491007,development
+CHEMBL5543,Dual specificity tyrosine-phosphorylation-regulated kinase 1B,1,496,3,0.006380416471129072,confirmation
+CHEMBL2047,Bile acid receptor FXR,1,488,3,0.4902588785274877,development
+CHEMBL4179,c-Jun N-terminal kinase 2,1,487,3,0.6900555599527081,development
+CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,1,485,3,0.21260848346501995,confirmation
+CHEMBL3816,Cytosolic phospholipase A2,1,484,3,0.12118313010293823,confirmation
+CHEMBL4224,Dual specificty protein kinase CLK1,1,482,3,0.4456201516153551,development
+CHEMBL2189117,Polycomb protein EED,2,480,3,0.5009246973744937,development
+CHEMBL3106,Thymidine phosphorylase,2,479,2,0.01755175771916683,confirmation
+CHEMBL3959,Quinone reductase 2,1,479,3,0.572894959303468,development
+CHEMBL2265,Acyl coenzyme A:cholesterol acyltransferase,1,476,3,0.5960939383550079,development
+CHEMBL3836,LIM domain kinase 1,1,475,3,0.04801563694263132,confirmation
+CHEMBL2431,Serine/threonine-protein kinase AKT2,1,466,3,0.38276349575047475,development
+CHEMBL5697,Egl nine homolog 1,1,466,2,0.8055547224741912,development
+CHEMBL2007625,Isocitrate dehydrogenase [NADP] cytoplasmic,2,465,3,0.5665730984853378,development
+CHEMBL5971,Smoothened homolog,1,464,2,0.7655299233966242,development
+CHEMBL2000,Plasma kallikrein,2,463,3,0.4293958829051862,development
+CHEMBL4804,Dual specificity phosphatase Cdc25B,1,462,3,0.954590238928462,development
+CHEMBL3629,Casein kinase II alpha,2,457,3,0.5463778147342572,development
+CHEMBL4234,Estradiol 17-beta-dehydrogenase 3,1,456,3,0.36124891353827043,development
+CHEMBL5314,Tyrosine-protein kinase receptor TYRO3,1,456,3,0.45371199562842557,development
+CHEMBL1892,Glutamate carboxypeptidase II,2,455,3,0.2805875202296288,confirmation
+CHEMBL2007,Platelet-derived growth factor receptor alpha,1,453,3,0.2575279676788435,confirmation
+CHEMBL2693,Cystinyl aminopeptidase,2,450,3,0.7592376314125248,development
+CHEMBL1850,Dopamine D5 receptor,1,437,3,0.9761289958074999,development
+CHEMBL4683,Fibroblast activation protein alpha,2,436,2,0.4394999479706127,development
+CHEMBL1293255,15-hydroxyprostaglandin dehydrogenase [NAD+],1,435,3,0.27187713477122144,confirmation
+CHEMBL1853,Somatostatin receptor 4,2,435,2,0.844554774329244,development
+CHEMBL4261,Hypoxia-inducible factor 1 alpha,1,432,3,0.37727761904559826,development
+CHEMBL1917,Somatostatin receptor 1,2,431,2,0.4007283959036083,development
+CHEMBL5464,Receptor-interacting serine/threonine-protein kinase 1,1,431,3,0.23724615631517104,confirmation
+CHEMBL3157,Bradykinin B2 receptor,2,430,2,0.3192917170247662,development
+CHEMBL1906,Serine/threonine-protein kinase RAF,1,429,3,0.13917605209993117,confirmation
+CHEMBL1907,Aminopeptidase N,2,429,2,0.06821916653521075,confirmation
+CHEMBL2414,C-C chemokine receptor type 4,2,428,3,0.680242421630151,development
+CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,1,427,2,0.8787111605701788,development
+CHEMBL2525,Beta secretase 2,2,427,3,0.201408424812245,confirmation
+CHEMBL3891,Calpain 1,2,426,3,0.9207648629195009,development
+CHEMBL3045,Protein kinase C beta,1,425,3,0.13161889935917578,confirmation
+CHEMBL1997,Equilibrative nucleoside transporter 1,2,422,2,0.9364851113860901,development
+CHEMBL2072,Sodium channel protein type IV alpha subunit,1,420,3,0.03603171116588557,confirmation
+CHEMBL3772,Metabotropic glutamate receptor 1,1,419,3,0.6467258600844356,development
+CHEMBL2069,Thromboxane A2 receptor,2,418,3,0.041499271627202315,confirmation
+CHEMBL4478,Voltage-gated N-type calcium channel alpha-1B subunit,1,418,2,0.616968233425268,development
+CHEMBL6007,Transient receptor potential cation channel subfamily A member 1,1,417,3,0.4936863835937724,development
+CHEMBL2288,Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1,2,412,3,0.4135805618628953,development
+CHEMBL5443,Cell division cycle 7-related protein kinase,1,412,3,0.37068386868200526,development
+CHEMBL3085,Excitatory amino acid transporter 1,1,409,2,0.4230805819492412,development
+CHEMBL2010631,C-X-C chemokine receptor type 7,2,407,3,0.57901502144334,development
+CHEMBL5103,Histone deacetylase 10,1,399,3,0.48021885794701125,development
+CHEMBL3180,Carboxylesterase 2,2,397,3,0.8359254401721731,development
+CHEMBL3310,Histone deacetylase 11,1,397,3,0.8926599859054412,development
+CHEMBL2534,3-phosphoinositide dependent protein kinase-1,1,396,3,0.6454617713277795,development
+CHEMBL4482,Serine/threonine-protein kinase PAK 4,2,394,3,0.47592399150780557,development
+CHEMBL3582,Protein kinase C epsilon,2,392,3,0.5685396422870174,development
+CHEMBL1921,Vasopressin V1b receptor,2,391,2,0.543414382305803,development
+CHEMBL4699,Isoprenylcysteine carboxyl methyltransferase,1,390,2,0.5929881731750086,development
+CHEMBL2778,Ileal bile acid transporter,2,389,2,0.5237488380320173,development
+CHEMBL3864,Protein-tyrosine phosphatase 2C,1,388,3,0.5556409193211372,development
+CHEMBL3623,Quinone reductase 1),1,387,3,0.42423828424431853,development
+CHEMBL2738,Acrosin,1,385,2,0.4304020428313004,development
+CHEMBL3474,Phospholipase A2 group IIA,1,385,2,0.8609497684448576,development
+CHEMBL1860,Thyroid hormone receptor alpha,2,384,2,0.009049248298317733,confirmation
+CHEMBL2885,Carbonic anhydrase III,1,382,3,0.34678829834377495,development
+CHEMBL4333,Sphingosine 1-phosphate receptor Edg-1,1,382,3,0.20710441918886058,confirmation
+CHEMBL4617,Phenylethanolamine N-methyltransferase,1,382,2,0.6337417980995554,development
+CHEMBL2996,Protein kinase C delta,2,381,3,0.8595763454083079,development
+CHEMBL5331,Proto-oncogene tyrosine-protein kinase MER,1,381,3,0.8681320585988613,development
+CHEMBL3775,Dual specificity phosphatase Cdc25A,1,380,3,0.5523363220921794,development
+CHEMBL5932,LIM domain kinase 2,1,378,2,0.839701072973399,development
+CHEMBL308,Cyclin-dependent kinase 1,1,376,3,0.7455589682635623,development
+CHEMBL4761,C3a anaphylatoxin chemotactic receptor,1,376,2,0.8168843000330587,development
+CHEMBL278,Integrin alpha-4,1,374,2,0.6948626676533229,development
+CHEMBL3119,Transient receptor potential cation channel subfamily V member 4,1,374,3,0.3656072916882782,development
+CHEMBL3023,Sphingosine kinase 2,2,373,3,0.16232350836010007,confirmation
+CHEMBL1995,Prostanoid IP receptor,2,370,3,0.8433579064936907,development
+CHEMBL4142,Fibroblast growth factor receptor 2,1,370,3,0.43502994612679163,development
+CHEMBL4422,Free fatty acid receptor 1,2,370,3,0.22991401680345688,confirmation
+CHEMBL5413,Metastin receptor,2,370,2,0.15463560554880082,confirmation
+CHEMBL5719,Cell division protein kinase 8,1,364,3,0.857828649666329,development
+CHEMBL5147,Ephrin type-B receptor 4,1,363,3,0.8155719797658407,development
+CHEMBL3132741,Peregrin,1,361,3,0.1139854427818987,confirmation
+CHEMBL3769292,dCTP pyrophosphatase 1,1,355,3,0.7908855315979751,development
+CHEMBL3577,Aldehyde dehydrogenase 1A1,1,354,3,0.09530534204407311,confirmation
+CHEMBL3589,Adenosine kinase,1,354,2,0.17095705289521798,confirmation
+CHEMBL2439,Myeloperoxidase,1,352,3,0.6502213434946792,development
+CHEMBL1929,Xanthine dehydrogenase,1,351,3,0.4278363335307397,development
+CHEMBL4461,NAD-dependent deacetylase sirtuin 3,1,351,3,0.9849834055176554,development
+CHEMBL1926488,Protoporphyrinogen oxidase,1,350,2,0.3177202477787003,development
+CHEMBL2593,Peptide N-myristoyltransferase 1,2,344,3,0.1706779547055073,confirmation
+CHEMBL5966,IgG receptor FcRn large subunit p51,1,344,2,0.8279152407944413,development
+CHEMBL2536,Phospholipase D1,1,343,3,0.48862346530227796,development
+CHEMBL5815,C-C chemokine receptor type 9,2,342,2,0.21572330993805158,confirmation
+CHEMBL4660,Lymphocyte differentiation antigen CD38,1,336,2,0.9795201878299389,development
+CHEMBL5689,Tryptophan 5-hydroxylase 1,1,334,3,0.08750389211358238,confirmation
+CHEMBL4123,Neurotensin receptor 1,2,332,3,0.1335712660668934,confirmation
+CHEMBL4769,Geranylgeranyl pyrophosphate synthetase,1,332,3,0.8295300987010622,development
+CHEMBL4081,Coagulation factor III,2,330,3,0.3400768324475182,development
+CHEMBL3746,11-beta-hydroxysteroid dehydrogenase 2,1,328,3,0.5928519468651521,development
+CHEMBL2169736,Tyrosyl-DNA phosphodiesterase 2,1,327,3,0.8678732373871536,development
+CHEMBL5545,Sn1-specific diacylglycerol lipase alpha,1,326,2,0.6940288886070283,development
+CHEMBL2716,Histone deacetylase 7,1,325,3,0.20789098006581194,confirmation
+CHEMBL3100,Plasma retinol-binding protein,1,324,3,0.1542724473728391,confirmation
+CHEMBL2083,Fatty acid binding protein adipocyte,2,323,2,0.4731432251781633,development
+CHEMBL3426,Serotonin 5a (5-HT5a) receptor,1,322,3,0.5770820112569583,development
+CHEMBL4338,Purine nucleoside phosphorylase,2,320,2,0.47444164591509136,development
+CHEMBL1293289,Bromodomain-containing protein 2,1,316,3,0.6193210725878824,development
+CHEMBL4068,Chymase,1,316,3,0.8572388895248435,development
+CHEMBL1856,Steroid 5-alpha-reductase 2,1,315,3,0.8428487083653285,development
+CHEMBL2343,Serine/threonine-protein kinase Sgk1,1,315,3,0.4668085652295624,development
+CHEMBL5024,Serine-protein kinase ATR,1,315,2,0.2901402900218162,confirmation
+CHEMBL4376,Dual-specificity tyrosine-phosphorylation regulated kinase 2,1,312,3,0.9652118591638806,development
+CHEMBL4029,Interleukin-8 receptor A,2,310,3,0.642714079237762,development
+CHEMBL2252,Dipeptidyl peptidase I,1,308,2,0.9466131431798221,development
+CHEMBL2617,Tryptase beta-1,1,307,2,0.38602926590613934,development
+CHEMBL5500,Histone acetyltransferase PCAF,1,307,3,0.6344798016854503,development
+CHEMBL2274,Sphingosine 1-phosphate receptor Edg-8,1,306,2,0.9946028006681552,development
+CHEMBL1287623,Lethal(3)malignant brain tumor-like protein 3,1,305,2,0.08072632437236094,confirmation
+CHEMBL2828,Casein kinase I delta,1,305,2,0.42475101236655494,development
+CHEMBL3437,"Amine oxidase, copper containing",1,305,3,0.8125338184485257,development
+CHEMBL3268,PI4-kinase beta subunit,1,303,3,0.2178216874804846,confirmation
+CHEMBL4079,G-protein coupled receptor kinase 2,1,303,3,0.7162994271065315,development
+CHEMBL4973,Excitatory amino acid transporter 2,1,303,2,0.9808312774396752,development
+CHEMBL1944,Neprilysin,2,302,3,0.300100418697677,development
+CHEMBL1941,Histamine H2 receptor,2,300,3,0.5911784108475873,development
+CHEMBL1795117,"Histone-lysine N-methyltransferase, H3 lysine-79 specific",2,297,3,0.8343820957743915,development
+CHEMBL3476,Inhibitor of nuclear factor kappa B kinase alpha subunit,2,297,3,0.8423507487705437,development
+CHEMBL4203,Dual specificity protein kinase CLK4,1,297,3,0.2526818189725556,confirmation
+CHEMBL4899,Mitogen-activated protein kinase kinase kinase 8,1,297,2,0.845457524010421,development
+CHEMBL3712907,Transmembrane domain-containing protein TMIGD3,1,296,3,0.8536530334376651,development
+CHEMBL2563,Histone deacetylase 5,1,295,3,0.04457118994918531,confirmation
+CHEMBL2527,Serine/threonine-protein kinase Chk2,1,294,3,0.7677041243830824,development
+CHEMBL5137,Metabotropic glutamate receptor 2,2,294,3,0.8362690683323424,development
+CHEMBL3776,Caspase-8,1,292,3,0.9989362925842883,development
+CHEMBL6120,Solute carrier family 22 member 12,1,291,3,0.15892725034190272,confirmation
+CHEMBL3973,Fibroblast growth factor receptor 4,1,289,3,0.04634020922050084,confirmation
+CHEMBL4465,Acyl coenzyme A:cholesterol acyltransferase 2,1,288,3,0.1279809724279454,confirmation
+CHEMBL5203,dUTP pyrophosphatase,2,288,2,0.3864876560937143,development
+CHEMBL2424504,Lysine-specific demethylase 5A,1,286,3,0.06329398170474743,confirmation
+CHEMBL246,Beta-3 adrenergic receptor,1,286,3,0.15683156236403098,confirmation
+CHEMBL1808,Angiotensin-converting enzyme,2,285,3,0.471161840677539,development
+CHEMBL4903,Low molecular weight phosphotyrosine protein phosphatase,1,285,2,0.14346804850125558,confirmation
+CHEMBL4145,Histone deacetylase 9,1,284,3,0.7989290296734516,development
+CHEMBL4158,Fatty acid synthase,1,284,3,0.671364041264231,development
+CHEMBL5524,Protein-arginine N-methyltransferase 1,1,283,3,0.6568960746839829,development
+CHEMBL2721,Excitatory amino acid transporter 3,1,282,2,0.7541153123101317,development
+CHEMBL5451,Sodium channel protein type X alpha subunit,1,281,3,0.5546268073421587,development
+CHEMBL3419,Carboxypeptidase B2 isoform A,1,279,2,0.767302008247375,development
+CHEMBL2309,Voltage-gated potassium channel subunit Kv1.1,1,273,3,0.8741174122908681,development
+CHEMBL5260,Serine/threonine-protein kinase TNNI3K,1,273,3,0.06338781847672159,confirmation
+CHEMBL1795186,Bromodomain-containing protein 3,2,271,3,0.6366853562703091,development
+CHEMBL2803,Tyrosine-protein kinase ZAP-70,1,271,3,0.1666194479126698,confirmation
+CHEMBL2951,Subtilisin/kexin type 6,1,271,3,0.5980950281608436,development
+CHEMBL4816,Serine/threonine-protein kinase AKT3,1,270,3,0.8577705626710497,development
+CHEMBL5558,Voltage-gated T-type calcium channel alpha-1I subunit,1,270,3,0.8899180706077362,development
+CHEMBL5141,Cytochrome P450 26A1,1,268,3,0.29440069647749784,confirmation
+CHEMBL2734,Phospholipase D2,1,267,3,0.45116542705499674,development
+CHEMBL1795139,Transmembrane protease serine 6,1,266,3,0.540309830840429,development
+CHEMBL2345,Ribosomal protein S6 kinase alpha 3,1,266,3,0.8804691107480368,development
+CHEMBL2443,Kallikrein 7,2,266,3,0.2599335508760902,confirmation
+CHEMBL1993,DNA (cytosine-5)-methyltransferase 1,1,265,2,0.0851120722304981,confirmation
+CHEMBL5335,Baculoviral IAP repeat-containing protein 3,2,264,2,0.9224874737483026,development
+CHEMBL5366,Poly [ADP-ribose] polymerase 2,1,264,3,0.6458847627619925,development
+CHEMBL1795168,CDGSH iron-sulfur domain-containing protein 1,2,263,2,0.1496011753887477,confirmation
+CHEMBL5285,Mitogen-activated protein kinase kinase kinase 5,1,262,3,0.5660215367417074,development
+CHEMBL3166,Protein-tyrosine phosphatase 1C,1,261,3,0.5608383246725811,development
+CHEMBL1615381,Menin,2,259,2,0.47380801762191604,development
+CHEMBL2821,Coagulation factor XII,2,259,3,0.8237231621364063,development
+CHEMBL4073,Matrix metalloproteinase 7,2,258,3,0.9489411215476408,development
+CHEMBL2664,Adenosylhomocysteinase,1,257,2,0.9324600928875562,development
+CHEMBL5480,Perforin-1,1,257,3,0.16942605689677978,confirmation
+CHEMBL5619,DNA-(apurinic or apyrimidinic site) lyase,1,256,2,0.40091148583091907,development
+CHEMBL5122,Discoidin domain-containing receptor 2,1,255,3,0.27573755740475064,confirmation
+CHEMBL3616354,"Branched-chain-amino-acid aminotransferase, mitochondrial",1,254,2,0.4223766881007047,development
+CHEMBL3921,Heparanase,1,254,2,0.7180899149774229,development
+CHEMBL5776,Mitogen-activated protein kinase kinase kinase 7,1,253,3,0.4535480069927627,development
+CHEMBL1873,Tissue-type plasminogen activator,2,251,2,0.3357342837599519,development
+CHEMBL1919,Voltage-gated calcium channel alpha2/delta subunit 1,1,250,2,0.5096284043431376,development
+CHEMBL2052031,Peptidyl-prolyl cis-trans isomerase FKBP5,2,250,3,0.5953791989997265,development
+CHEMBL2429708,Poly [ADP-ribose] polymerase 10,1,250,3,0.6173808685353763,development
+CHEMBL3004,Multidrug resistance-associated protein 1,1,248,3,0.37518109547260864,development
+CHEMBL2447,Deoxycytidine kinase,1,246,2,0.9025888999976016,development
+CHEMBL3687,Arachidonate 12-lipoxygenase,1,244,2,0.8812956816940132,development
+CHEMBL3492,Proteasome Macropain subunit,1,242,3,0.9282909778781697,development
+CHEMBL4080,Bombesin receptor subtype-3,1,242,2,0.13620396840513826,confirmation
+CHEMBL1822,Inosine-5'-monophosphate dehydrogenase 1,1,240,2,0.505510135926234,development
+CHEMBL5896,Lysine-specific demethylase 4A,1,240,2,0.7834632388542742,development
+CHEMBL2360,Hypoxanthine-guanine phosphoribosyltransferase,1,239,3,0.35425133502915285,development
+CHEMBL2163176,Lysine-specific demethylase 5C,1,237,3,0.5005981354307146,development
+CHEMBL3784,Histone acetyltransferase p300,1,237,3,0.7205202169498148,development
+CHEMBL4208,Proteasome component C5,1,237,3,0.1779651802332422,confirmation
+CHEMBL5905,Aldo-keto reductase family 1 member C1,2,237,3,0.11413967294268643,confirmation
+CHEMBL252,Endothelin receptor ET-A,1,236,3,0.34916867836635834,development
+CHEMBL3788,Serine/threonine-protein kinase PLK4,1,236,2,0.4832818037461953,development
+CHEMBL3438,Protein kinase C zeta,1,235,2,0.09342864482388935,confirmation
+CHEMBL1955,Vascular endothelial growth factor receptor 3,1,234,3,0.20540747530305853,confirmation
+CHEMBL3009,Receptor protein-tyrosine kinase erbB-4,1,234,3,0.4060856652444484,development
+CHEMBL2061,Retinoid X receptor alpha,2,233,2,0.5004801167631799,development
+CHEMBL3230,Sphingosine 1-phosphate receptor Edg-6,1,233,2,0.0014200110463001006,confirmation
+CHEMBL6030,Eukaryotic translation initiation factor 2-alpha kinase 3,1,228,3,0.6052058851289337,development
+CHEMBL3714029,Lysyl oxidase homolog 2,1,227,2,0.4836258480293536,development
+CHEMBL3892,Sphingosine 1-phosphate receptor Edg-3,1,227,3,0.31910420233164116,development
+CHEMBL4766,Pyruvate dehydrogenase kinase isoform 1,1,227,3,0.8409876005920915,development
+CHEMBL1293267,G-protein coupled receptor 35,2,226,3,0.6466872000241362,development
+CHEMBL3535,Phosphodiesterase 9A,1,223,2,0.3927737521472157,development
+CHEMBL5704,Elongation of very long chain fatty acids protein 6,1,222,2,0.913922644360437,development
+CHEMBL5888,Mitogen-activated protein kinase kinase kinase 14,2,222,3,0.9919958584644564,development
+CHEMBL1293224,Microtubule-associated protein tau,2,221,3,0.2819320838819962,confirmation
+CHEMBL2318,ADAMTS4,1,221,3,0.12567555060821262,confirmation
+CHEMBL2079849,Serine protease hepsin,2,220,2,0.283516269724046,confirmation
+CHEMBL2150837,ATPase family AAA domain-containing protein 2,1,220,2,0.27396399173935476,confirmation
+CHEMBL2390810,Microtubule-associated protein 2,1,219,3,0.8524203008132971,development
+CHEMBL1904,Glutamate [NMDA] receptor subunit epsilon 2,2,217,2,0.9525082346244019,development
+CHEMBL5028,ADAM10,1,214,3,0.44757905263952774,development
+CHEMBL2146302,"Glutaminase kidney isoform, mitochondrial",1,211,3,0.6719171235209086,development
+CHEMBL2027,Niemann-Pick C1-like protein 1,1,208,2,0.9036576678485096,development
+CHEMBL4051,Cystic fibrosis transmembrane conductance regulator,1,208,2,0.6773025747746685,development
+CHEMBL2742,Fibroblast growth factor receptor 3,1,207,3,0.025038385370136494,confirmation
+CHEMBL3761,Beta-glucosidase,1,206,2,0.49132439268906186,development
+CHEMBL6166,Mitogen-activated protein kinase kinase kinase kinase 4,1,206,3,0.007373071878818659,confirmation
+CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,2,204,2,0.8278928366651909,development
+CHEMBL3117,Choline kinase alpha,1,204,2,0.06343852755709387,confirmation
+CHEMBL3902,Glutathione S-transferase Pi,1,204,2,0.5949505707814048,development
+CHEMBL3108640,Bromodomain-containing protein 9,1,203,3,0.7153001421371444,development
+CHEMBL3898,Bone morphogenetic protein 1,1,203,2,0.5309403056404671,development
+CHEMBL2176774,Bromodomain-containing protein 1,1,202,3,0.42446158672230555,development
+CHEMBL2635,Dual specificity protein phosphatase 3,1,202,3,0.008230221181035774,confirmation
+CHEMBL4599,Tyrosine kinase non-receptor protein 2,1,201,3,0.7361091285144209,development
+CHEMBL1803,Leukocyte adhesion glycoprotein LFA-1 alpha,1,200,2,0.5754507231596484,development
+CHEMBL1949,Cyclophilin A,1,200,2,0.08816307796233502,confirmation
+CHEMBL5319,Epithelial discoidin domain-containing receptor 1,1,199,3,0.0824199667069371,confirmation
+CHEMBL3912,Carbonic anhydrase XIII,1,197,3,0.15770063723541172,confirmation
+CHEMBL2063,Ceramide glucosyltransferase,1,196,2,0.16502887746502287,confirmation
+CHEMBL4521,Cytochrome P450 24A1,2,196,3,0.6825394310524927,development
+CHEMBL4767,Vesicular acetylcholine transporter,1,196,2,0.9219259148987876,development
+CHEMBL5406,Histone-arginine methyltransferase CARM1,1,196,3,0.8147594206313342,development
+CHEMBL5925,Ectonucleotide pyrophosphatase/phosphodiesterase family member 1,1,196,2,0.9148956025328008,development
+CHEMBL291,Phosphodiesterase 4C,1,195,3,0.3779052105969081,development
+CHEMBL2176777,Poly [ADP-ribose] polymerase 14,1,194,3,0.730684860508578,development
+CHEMBL3429,Estrogen-related receptor alpha,1,194,3,0.08824075008869864,confirmation
+CHEMBL5080,Endothelial lipase,1,194,2,0.9500331443526248,development
+CHEMBL5847,Aldo-keto reductase family 1 member C2,1,194,3,0.41758779516698535,development
+CHEMBL2888,Metabotropic glutamate receptor 3,2,193,3,0.6951778335509322,development
+CHEMBL4877,Neuropeptide Y receptor type 4,1,193,3,0.9575143908031346,development
+CHEMBL5866,Catenin beta-1,2,192,2,0.5550060153109617,development
+CHEMBL5879,Hematopoietic prostaglandin D synthase,1,191,2,0.22995209801685262,confirmation
+CHEMBL331,Cyclin-dependent kinase 4,1,190,3,0.5313495020481196,development
+CHEMBL4530,Coagulation factor XIII,1,190,2,0.8928626687545439,development
+CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,1,189,3,0.5153293487516696,development
+CHEMBL3834,Tyrosine-protein kinase BMX,1,188,3,0.3425546146180887,development
+CHEMBL2728,Beta-glucuronidase,1,187,2,0.6673851928693603,development
+CHEMBL4444,Vitamin K-dependent protein C,2,187,3,0.9565690745978404,development
+CHEMBL5678,G protein-coupled receptor kinase 5,1,187,3,0.2435462232839927,confirmation
+CHEMBL2163183,"NAD-dependent protein deacylase sirtuin-5, mitochondrial",1,186,3,0.4133740267554798,development
+CHEMBL3774295,Lysine-specific demethylase 5B,1,186,3,0.654375888511226,development
+CHEMBL5979,"Alkaline phosphatase, tissue-nonspecific isozyme",1,186,3,0.4907561616913127,development
+CHEMBL5983,Aldo-keto reductase family 1 member B10,1,185,3,0.22316835970173382,confirmation
+CHEMBL4270,Matrix metalloproteinase 10,1,184,3,0.06080234845190162,confirmation
+CHEMBL4349,N-acylsphingosine-amidohydrolase,1,184,3,0.4200123848918039,development
+CHEMBL5845,Glycine receptor subunit alpha-1,1,183,3,0.581916662952884,development
+CHEMBL1275221,Protein arginine N-methyltransferase 6,1,182,3,0.19382855637559648,confirmation
+CHEMBL4691,Proteinase activated receptor 4,1,182,2,0.06677839275134231,confirmation
+CHEMBL4791,Endothelin-converting enzyme 1,1,182,2,0.4025009585568042,development
+CHEMBL3200,Sialidase 2,1,181,3,0.3529850111086944,development
+CHEMBL3475,Plasminogen activator inhibitor-1,1,180,2,0.7870924102551294,development
+CHEMBL1275212,Ketohexokinase,1,178,3,0.588692568240378,development
+CHEMBL1787,Steroid 5-alpha-reductase 1,1,177,3,0.24013103376184022,confirmation
+CHEMBL1287622,Lethal(3)malignant brain tumor-like protein 1,1,176,2,0.29976104808150894,confirmation
+CHEMBL4578,Maternal embryonic leucine zipper kinase,1,176,3,0.40539815187798334,development
+CHEMBL4605,Oligopeptide transporter small intestine isoform,1,176,2,0.38163847669971923,development
+CHEMBL1781,DNA topoisomerase I,1,175,2,0.8970827506768602,development
+CHEMBL2073,Tyrosine-protein kinase YES,1,175,3,0.2802952986511417,confirmation
+CHEMBL5938,Serine/threonine-protein kinase PLK2,1,175,3,0.8280980735071558,development
+CHEMBL3272,Cathepsin L2,1,174,3,0.5103086857179869,development
+CHEMBL1903,GABA transporter 1,2,173,3,0.1478173000295763,confirmation
+CHEMBL2068,Ephrin type-A receptor 2,1,173,3,0.04350776497336806,confirmation
+CHEMBL1075152,Glucokinase regulatory protein,1,172,2,0.7669647063050551,development
+CHEMBL3797,Serine-protein kinase ATM,1,172,3,0.06857057340925123,confirmation
+CHEMBL5399,Pituitary adenylate cyclase-activating polypeptide type I receptor,1,172,2,0.021732680319546525,confirmation
+CHEMBL5685,Solute carrier family 22 member 1,1,172,3,0.4268348443202945,development
+CHEMBL1764946,Chromobox protein homolog 7,1,171,2,0.7105619002323506,development
+CHEMBL1878,Calcium sensing receptor,1,171,3,0.6055121570679449,development
+CHEMBL1938211,Lysine-specific demethylase 6B,1,171,2,0.6977622216697347,development
+CHEMBL4342,Group X secretory phospholipase A2,1,171,2,0.9101573160893851,development
+CHEMBL2889,Hematopoietic cell protein-tyrosine phosphatase 70Z-PEP,1,170,2,0.11708544482659203,confirmation
+CHEMBL3667,PI4-kinase alpha subunit,1,170,2,0.17115954611425588,confirmation
+CHEMBL3234,Tyrosine-protein kinase HCK,1,169,3,0.9445161943640066,development
+CHEMBL6031,"Histone-lysine N-methyltransferase, H3 lysine-9 specific 5",1,169,3,0.0007847769836136116,confirmation
+CHEMBL4244,Legumain,1,168,3,0.15420662086099923,confirmation
+CHEMBL5575,Lysyl-tRNA synthetase,1,168,2,0.62776595330282,development
+CHEMBL4187,Sodium channel protein type II alpha subunit,1,167,3,0.13602893785142497,confirmation
+CHEMBL4940,L-lactate dehydrogenase B chain,1,167,3,0.8768638328537787,development
+CHEMBL2157850,Ubiquitin carboxyl-terminal hydrolase 7,1,166,3,0.6212192149697846,development
+CHEMBL5463,Acid ceramidase,1,166,3,0.37698163976149696,development
+CHEMBL1293222,Nucleotide-binding oligomerization domain-containing protein 1,1,165,3,0.45245936799853764,development
+CHEMBL2424,Glyoxalase I,2,165,3,0.3935575468093449,development
+CHEMBL2311243,D-3-phosphoglycerate dehydrogenase,1,164,2,0.24303763097268874,confirmation
+CHEMBL2955,Sphingosine 1-phosphate receptor Edg-5,1,164,2,0.23683282830759955,confirmation
+CHEMBL3905,Tyrosine-protein kinase Lyn,1,162,3,0.5731204031336098,development
+CHEMBL5378,P-selectin,1,162,2,0.22505850415349987,confirmation
+CHEMBL2023,Catechol O-methyltransferase,1,161,2,0.5500226754882199,development
+CHEMBL4105838,DCN1-like protein 1,1,161,2,0.17332078946506457,confirmation
+CHEMBL1628481,Apelin receptor,1,160,3,0.08765373614619136,confirmation
+CHEMBL2046267,Anoctamin-1,1,160,3,0.08679954201749843,confirmation
+CHEMBL2378,Dual specificity phosphatase Cdc25C,1,160,3,0.2150280136607098,confirmation
+CHEMBL3632452,Mucosa-associated lymphoid tissue lymphoma translocation protein 1,1,159,2,0.9611862728134731,development
+CHEMBL4977,Proto-oncogene c-JUN,1,159,2,0.9968331018031195,development
+CHEMBL1861,4-hydroxyphenylpyruvate dioxygenase,2,158,2,0.20175584632770002,confirmation
+CHEMBL3385,MAP kinase ERK1,1,158,3,0.4773465570746607,development
+CHEMBL4408,Phosphodiesterase 8B,1,158,2,0.8041185995061788,development
+CHEMBL4601,Tyrosine-protein kinase BRK,1,157,3,0.28792304187981443,confirmation
+CHEMBL2331053,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 3",1,156,2,0.2994033695892734,confirmation
+CHEMBL4383,Gastric inhibitory polypeptide receptor,1,156,2,0.8082403112889363,development
+CHEMBL5043,Endoplasmic reticulum aminopeptidase 2,1,156,3,0.7142066534184368,development
+CHEMBL1841,Tyrosine-protein kinase FYN,1,155,3,0.49843949023374506,development
+CHEMBL1293293,Neuropeptides B/W receptor type 1,1,154,2,0.4810598727696968,development
+CHEMBL1798,Cysteinyl leukotriene receptor 1,1,154,3,0.42724671408779696,development
+CHEMBL1918,Glutamate receptor ionotropic kainate 1,1,154,3,0.37754345963610336,development
+CHEMBL3529,Inhibitor of nuclear factor kappa B kinase epsilon subunit,1,154,3,0.38911969364423216,development
+CHEMBL4016,"Glutamate receptor ionotropic, AMPA 2",1,154,3,0.7991661579389244,development
+CHEMBL1938210,Lysine-specific demethylase 2A,1,153,2,0.20840064560284852,confirmation
+CHEMBL3820,Hexokinase type IV,1,152,2,0.7594619868192511,development
+CHEMBL4447,Kallikrein 5,2,152,3,0.5419299106960673,development
+CHEMBL4174,Sialidase 4,1,151,3,0.9656447311929468,development
+CHEMBL1250375,NADPH oxidase 4,1,150,2,0.7783157035208946,development
+CHEMBL2428,"Myosin light chain kinase, smooth muscle",1,150,2,0.12931350987846182,confirmation
+CHEMBL2474,Methionine aminopeptidase 1,1,148,3,0.19469932848918264,confirmation
+CHEMBL2810,Protein-glutamine gamma-glutamyltransferase K,1,148,2,0.94890030586097,development
+CHEMBL2140,"Tryptophan 2,3-dioxygenase",1,147,3,0.17459705601523273,confirmation
+CHEMBL2176771,Complement factor D,1,147,3,0.12750363195708464,confirmation
+CHEMBL5014,Serine/threonine-protein kinase RIPK2,1,147,3,0.8983640355251982,development
+CHEMBL2850,Glycogen synthase kinase-3 alpha,1,146,3,0.11088071061237,confirmation
+CHEMBL3980,Serine/threonine-protein kinase 17B,1,146,3,0.3745570034750625,development
+CHEMBL1785,Endothelin receptor ET-B,1,144,3,0.7228523623214832,development
+CHEMBL2203,Motilin receptor,1,144,2,0.49502786551519923,development
+CHEMBL2535,Glucose transporter,1,144,3,0.3544785091949856,development
+CHEMBL5408,Serine/threonine-protein kinase TBK1,1,144,3,0.7573141187836113,development
+CHEMBL1075317,WD repeat-containing protein 5,1,143,2,0.8998662105539953,development
+CHEMBL2717,Phosphodiesterase 11A,1,143,3,0.3041976287350099,development
+CHEMBL4267,TGF-beta receptor type II,1,143,2,0.5294769255685979,development
+CHEMBL2007628,Tyrosine-protein phosphatase non-receptor type 5,1,142,3,0.0841288327957587,confirmation
+CHEMBL4718,MAP kinase-interacting serine/threonine-protein kinase MNK1,1,142,3,0.2468952284505921,confirmation
+CHEMBL5517,Secreted frizzled-related protein 1,1,142,2,0.5891261335080741,development
+CHEMBL2373,C5a anaphylatoxin chemotactic receptor,1,140,2,0.7809597430203193,development
+CHEMBL5401,Signal transducer and activator of transcription 6,1,140,2,0.022336870199777408,confirmation
+CHEMBL402,HMG-CoA reductase,1,139,3,0.845003578063498,development
+CHEMBL1825,TNF-alpha,1,138,3,0.9752564714152606,development
+CHEMBL3046,Sialidase 3,1,138,3,0.9213682153775049,development
+CHEMBL4225,Dual specificity protein kinase CLK2,1,137,3,0.8380831956581766,development
+CHEMBL4370,UDP-glucuronosyltransferase 2B7,1,137,3,0.8781841829884017,development
+CHEMBL1940,Voltage-gated L-type calcium channel alpha-1C subunit,1,136,3,0.38579247153565294,development
+CHEMBL1293266,Nucleotide-binding oligomerization domain-containing protein 2,1,135,3,0.6795272209193339,development
+CHEMBL209,Trypsin I,1,135,2,0.2811618672400767,confirmation
+CHEMBL290,Phosphodiesterase 3B,1,134,2,0.5218847459045751,development
+CHEMBL3273,Sodium/hydrogen exchanger 3,1,134,2,0.4570343553183677,development
+CHEMBL4204,MAP kinase signal-integrating kinase 2,1,134,3,0.0029579512584010687,confirmation
+CHEMBL5852,Pyroglutamylated RFamide peptide receptor,1,134,2,0.3337548425047612,development
+CHEMBL5952,Neuropeptide FF receptor 2,1,134,2,0.7905599767836023,development
+CHEMBL2321630,"Alpha-1,6-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase",1,133,2,0.8183334324731594,development
+CHEMBL2473,Presenilin 1,1,133,2,0.9206444500134371,development
+CHEMBL2514,Neurotensin receptor 2,1,133,3,0.16155425280068356,confirmation
+CHEMBL4501,Ribosomal protein S6 kinase 1,1,133,2,0.7836744762687999,development
+CHEMBL5785,"Interferon-induced, double-stranded RNA-activated protein kinase",1,133,2,0.04118207633839018,confirmation
+CHEMBL5891,Protein arginine N-methyltransferase 3,1,133,3,0.30409644117679624,development
+CHEMBL2321628,C-C chemokine receptor type 10,1,132,2,0.11607924597107215,confirmation
+CHEMBL4575,Dual-specificity tyrosine-phosphorylation regulated kinase 3,1,132,3,0.13260840866129925,confirmation
+CHEMBL5951,Neuropeptide FF receptor 1,1,132,2,0.24978718981172196,confirmation
+CHEMBL3590,Hormone sensitive lipase,1,131,3,0.8047046280881566,development
+CHEMBL5533,Nuclear factor NF-kappa-B p65 subunit,1,131,2,0.08083142930556475,confirmation
+CHEMBL3091268,Nuclear receptor ROR-beta,1,130,2,0.9401830611021214,development
+CHEMBL2189127,Monoacylglycerol lipase ABHD6,1,129,3,0.4319240827750019,development
+CHEMBL4036,Cyclin-dependent kinase 5,1,129,3,0.19926025727177735,confirmation
+CHEMBL4596,C-C chemokine receptor type 8,1,129,2,0.5994355251840288,development
+CHEMBL2321613,Potassium channel subfamily K member 3,1,128,2,0.45042573920128265,development
+CHEMBL3338,Squalene synthetase,1,128,2,0.40955034648778116,development
+CHEMBL2246,Aldehyde reductase,1,127,3,0.04052790873586044,confirmation
+CHEMBL3308,Caspase-6,1,127,2,0.034893212403017584,confirmation
+CHEMBL4105879,Meprin A subunit beta,1,127,2,0.6016034097711812,development
+CHEMBL1255126,Protein Mdm4,1,126,3,0.5709408375033239,development
+CHEMBL1255163,Probable protein-cysteine N-palmitoyltransferase porcupine,1,126,3,0.4854048782878961,development
+CHEMBL3108638,Transcription intermediary factor 1-alpha,1,125,3,0.6666368785912623,development
+CHEMBL1075323,Endoplasmin,1,124,2,0.2538440985197647,confirmation
+CHEMBL2569,Microsomal triglyceride transfer protein large subunit,1,124,2,0.8259819100064224,development
+CHEMBL2029198,Rap guanine nucleotide exchange factor 4,1,123,3,0.2926134121663278,confirmation
+CHEMBL4937,Casein kinase I epsilon,1,123,2,0.5397053553195834,development
+CHEMBL5174,Neuropilin-1,1,123,2,0.45330497481003335,development
+CHEMBL1628465,Transient receptor potential cation channel subfamily V member 6,1,121,2,0.20352781147371618,confirmation
+CHEMBL5620,Proteasome subunit beta type-8,1,121,3,0.8102382195612686,development
+CHEMBL2689,Macrophage-stimulating protein receptor,1,120,3,0.3118308492364818,development
+CHEMBL4237,Ribosomal protein S6 kinase alpha 5,1,120,2,0.3345997024083116,development
+CHEMBL2029197,Rap guanine nucleotide exchange factor 3,1,119,3,0.4251496719703775,development
+CHEMBL2163175,Gamma-butyrobetaine dioxygenase,1,119,2,0.17106614880096896,confirmation
+CHEMBL3819,Lysophosphatidic acid receptor Edg-2,1,119,3,0.04819529468638036,confirmation
+CHEMBL3028,Hypoxia-inducible factor prolyl hydroxylase 1,1,118,3,0.9492083163541313,development
+CHEMBL4580,"Thymidine kinase, mitochondrial",1,118,2,0.5403049954017238,development
+CHEMBL5163,Sodium channel protein type III alpha subunit,1,117,3,0.1397149725607218,confirmation
+CHEMBL5804,Toll-like receptor 9,1,117,3,0.3230806449488532,development
+CHEMBL5903,Activin receptor type-1,1,117,2,0.9257071293377287,development
+CHEMBL3313832,Lysine-specific demethylase 4B,1,116,2,0.4789265347682258,development
+CHEMBL3961,MAP kinase p38 beta,1,116,2,0.32163727479910786,development
+CHEMBL5503,Nuclear receptor subfamily 1 group I member 3,1,116,2,0.9042711826227552,development
+CHEMBL3835,Serine/threonine-protein kinase NEK2,1,115,3,0.34748951949932794,development
+CHEMBL5939,Endoplasmic reticulum aminopeptidase 1,1,115,3,0.04602087802149937,confirmation
+CHEMBL1075165,Phosphatidylinositol 3-kinase catalytic subunit type 3,1,114,3,0.9571150969731854,development
+CHEMBL1743126,Multidrug and toxin extrusion protein 1,1,114,3,0.34627704038221174,development
+CHEMBL1741220,Bromodomain adjacent to zinc finger domain protein 2B,1,113,2,0.09548129588103606,confirmation
+CHEMBL3708265,"7,8-dihydro-8-oxoguanine triphosphatase",1,113,3,0.9983027233519924,development
+CHEMBL4941,S-methyl-5-thioadenosine phosphorylase,1,113,2,0.17908063898791654,confirmation
+CHEMBL2034807,DNA repair protein RAD51 homolog 1,1,112,2,0.061316103238231515,confirmation
+CHEMBL2319,Kallikrein 1,1,112,3,0.2204574725964214,confirmation
+CHEMBL3116,Cyclin-dependent kinase 9,1,112,3,0.6120738827413018,development
+CHEMBL2123,Pyrimidinergic receptor P2Y4,1,110,2,0.3991161495802361,development
+CHEMBL3060,Glycine transporter 2,1,110,2,0.7685210499392263,development
+CHEMBL5554,Phosphatidylinositol-4-phosphate 3-kinase C2 domain-containing beta polypeptide,1,109,2,0.34411333733454114,development
+CHEMBL5666,Disks large homolog 4,1,109,2,0.9098511431241979,development
+CHEMBL1075322,G-protein coupled receptor 55,1,108,2,0.9583965077002404,development
+CHEMBL1914272,Scavenger receptor class B member 1,1,108,2,0.3741220973945463,development
+CHEMBL2439944,2-acylglycerol O-acyltransferase 2,1,108,2,0.6125293580726741,development
+CHEMBL4305,Intermediate conductance calcium-activated potassium channel protein 4,1,108,2,0.5432042097522406,development
+CHEMBL5608,NT-3 growth factor receptor,1,108,3,0.4228977218794959,development
+CHEMBL3593,Lanosterol synthase,1,107,2,0.31967306322342626,development
+CHEMBL4105786,B-cell lymphoma 6 protein,1,107,2,0.7691724030050622,development
+CHEMBL4897,Serine/threonine-protein kinase PLK3,1,107,3,0.37864136870692067,development
+CHEMBL1293226,Lysine-specific demethylase 4D-like,1,106,2,0.40329056392128215,development
+CHEMBL2189121,GTPase KRas,1,106,3,0.56078943546899,development
+CHEMBL2231,Cytochrome P450 1A1,1,106,3,0.5754196424000717,development
+CHEMBL3616,Protein kinase C eta,1,106,3,0.5102413141620715,development
+CHEMBL4330,Cysteinyl leukotriene receptor 2,1,106,2,0.24369151777673428,confirmation
+CHEMBL4677,Apoptosis regulator Bcl-W,1,106,3,0.45424636761955267,development
+CHEMBL5293,Calcitonin gene-related peptide 1,1,106,2,0.19244462966294743,confirmation
+CHEMBL5857,Trace amine-associated receptor 1,1,106,3,0.5793880251773428,development
+CHEMBL5963,Proteinase-activated receptor 2,1,106,2,0.6649386252498684,development
+CHEMBL6152,Alpha-synuclein,1,106,2,0.20423101797240886,confirmation
+CHEMBL2060,Lipoprotein lipase,1,104,2,0.4473671895352597,development
+CHEMBL3217390,Transcription initiation factor TFIID subunit 1,1,104,3,0.21015543204894999,confirmation
+CHEMBL4360,Monocarboxylate transporter 1,1,104,2,0.5747761819454494,development
+CHEMBL4848,Eukaryotic translation initation factor,1,104,2,0.7584054593497926,development
+CHEMBL1973,Tyrosinase,1,102,3,0.6934105459343576,development
+CHEMBL2321614,Potassium channel subfamily K member 9,1,102,2,0.020803684835646763,confirmation
+CHEMBL2552,Carboxypeptidase B,1,102,2,0.700037041693476,development
+CHEMBL2758,Mannose-6-phosphate isomerase,1,102,2,0.5749571730349915,development
+CHEMBL4843,C-X3-C chemokine receptor 1,1,102,2,0.6218071023808116,development
+CHEMBL1795185,Bromodomain testis-specific protein,1,101,3,0.11530783280242772,confirmation
+CHEMBL1938209,Lysine-specific demethylase 3A,1,101,2,0.16440808200086826,confirmation
+CHEMBL2726,Sialidase 1,1,101,3,0.3481714844420642,development
+CHEMBL4619,Phosphodiesterase 1C,1,101,2,0.3345830116960816,development
+CHEMBL5869,Heat shock factor protein 1,1,101,3,0.5236129249053874,development
+CHEMBL3317335,Sodium-dependent proline transporter,1,100,2,0.8361543863787139,development
+CHEMBL5215,"Solute carrier family 2, facilitated glucose transporter member 3",1,100,2,0.8709516588541645,development
+CHEMBL5469,Protein tyrosine kinase 2 beta,1,100,3,0.5137169509988828,development
+CHEMBL2508,Cyclin-dependent kinase 6,1,99,3,0.12426884865552625,confirmation
+CHEMBL2074,Maltase-glucoamylase,1,98,2,0.41515968135218656,development
+CHEMBL3351190,Hepatocyte growth factor activator,1,98,2,0.5333719654800867,development
+CHEMBL3863,Protein kinase C mu,1,98,2,0.13124018968154377,confirmation
+CHEMBL2706,Receptor-type tyrosine-protein phosphatase beta,1,96,3,0.6271745375948574,development
+CHEMBL2938,Protein kinase C gamma,1,96,3,0.7732335719137361,development
+CHEMBL2998,P2X purinoceptor 3,1,96,3,0.017391887493509943,confirmation
+CHEMBL5868,Nuclear receptor ROR-alpha,1,95,3,0.9130040448447859,development
+CHEMBL1968,Epoxide hydrolase 1,1,94,2,0.0349886749606556,confirmation
+CHEMBL3250,Lysophosphatidic acid receptor Edg-7,1,94,2,0.24027970319775072,confirmation
+CHEMBL3286061,Sphingosine-1-phosphate lyase 1,1,94,2,0.9293122875220097,development
+CHEMBL4898,Neurotrophic tyrosine kinase receptor type 2,1,94,3,0.8008131735500029,development
+CHEMBL3890,Selectin E,1,93,2,0.6808088701419149,development
+CHEMBL1795176,N-lysine methyltransferase SETD8,1,92,2,0.36453781726980083,development
+CHEMBL2169716,N-lysine methyltransferase SMYD2,1,92,3,0.8808088745684737,development
+CHEMBL3253,Serum albumin,1,92,2,0.02610921067497659,confirmation
+CHEMBL4050,FK506 binding protein 4,1,92,2,0.9930313175800174,development
+CHEMBL3751,Estrogen-related receptor beta,1,91,3,0.07793437542147316,confirmation
+CHEMBL1921664,Appetite-regulating hormone,1,90,2,0.10522744633425987,confirmation
+CHEMBL4894,Galanin receptor 1,1,90,2,0.9775151470478399,development
+CHEMBL5652,Glucose-dependent insulinotropic receptor,1,90,2,0.772118281753113,development
+CHEMBL3112379,Phosphatidylcholine:ceramide cholinephosphotransferase 2,1,89,3,0.7245073473438123,development
+CHEMBL1795138,Transmembrane protease serine 11D,1,88,2,0.30887844811792914,development
+CHEMBL3879857,Chromodomain Y-like protein 2,1,88,2,0.6999113879548273,development
+CHEMBL4105832,Eukaryotic initiation factor 4A-III,1,88,2,0.04841878410063406,confirmation
+CHEMBL5162,Neuropeptide S receptor,1,88,2,0.8106091186749221,development
+CHEMBL3521,Receptor-type tyrosine-protein phosphatase F (LAR),1,87,2,0.0732588932621787,confirmation
+CHEMBL1795114,CD209 antigen,1,86,3,0.8733763079030001,development
+CHEMBL2755,Glutathione reductase,1,86,2,0.4947740706430142,development
+CHEMBL3176,Galanin receptor 2,1,86,2,0.059927445761034565,confirmation
+CHEMBL4070,Casein kinase II alpha (prime),1,86,2,0.8481683112181122,development
+CHEMBL4105740,Choline/ethanolaminephosphotransferase 1,1,86,2,0.6459753707110887,development
+CHEMBL5347,Glucose-6-phosphate 1-dehydrogenase,1,86,2,0.6656292579391783,development
+CHEMBL6020,Bile salt export pump,1,86,3,0.9321521066099476,development
+CHEMBL1845,Sodium channel protein type I alpha subunit,1,85,3,0.5605574140755755,development
+CHEMBL2069156,Kelch-like ECH-associated protein 1,1,85,3,0.4712210783929098,development
+CHEMBL3055,Cyclin-dependent kinase 7,1,85,3,0.4189588479493009,development
+CHEMBL3906,Ribosomal protein S6 kinase alpha 2,1,85,2,0.6056220880017722,development
+CHEMBL4245,Estrogen-related receptor gamma,1,85,2,0.4461772452521785,development
+CHEMBL4162,Protein-tyrosine phosphatase 4A3,1,84,2,0.14098329668248705,confirmation
+CHEMBL1987,Prostanoid FP receptor,1,83,2,0.8535960406015379,development
+CHEMBL4425,Phosphodiesterase 1B,1,83,3,0.10163405442208201,confirmation
+CHEMBL3636,Neuromedin B receptor,1,82,2,0.7845442297024989,development
+CHEMBL5936,Toll-like receptor 7,1,82,2,0.5818441262957348,development
+CHEMBL1075132,"Heat shock protein 75 kDa, mitochondrial",1,81,3,0.7147277807550781,development
+CHEMBL1944495,Proteasome subunit beta type-9,1,81,3,0.1645227059110745,confirmation
+CHEMBL3243,Leukocyte common antigen,1,81,3,0.6352306559705401,development
+CHEMBL3712868,17-beta-hydroxysteroid dehydrogenase 14,1,81,2,0.24790662029464514,confirmation
+CHEMBL4917,Complement C3,1,81,2,0.6336828841336327,development
+CHEMBL5311,Serine/threonine-protein kinase receptor R3,1,81,3,0.023964949565287084,confirmation
+CHEMBL6095,DNA (cytosine-5)-methyltransferase 3B,1,81,2,0.7168053912913588,development
+CHEMBL1163101,Serine/threonine-protein kinase/endoribonuclease IRE1,1,80,2,0.09398711578038417,confirmation
+CHEMBL1255137,Protein Wnt-3a,1,80,2,0.4850477838288309,development
+CHEMBL1743122,Solute carrier family 22 member 2,1,80,3,0.4563493958490415,development
+CHEMBL2007629,26S proteasome non-ATPase regulatory subunit 14,1,80,2,0.2557986831385137,confirmation
+CHEMBL2009,"Glutamate receptor ionotropic, AMPA 1",1,80,2,0.9633564789279642,development
+CHEMBL4183,P-selectin glycoprotein ligand 1,1,80,2,0.09561998249555327,confirmation
+CHEMBL5101,Arylamine N-acetyltransferase 1,1,80,2,0.2575023782666868,confirmation
+CHEMBL5742,Translocator protein,1,80,2,0.003257537715330613,confirmation
+CHEMBL2250,Tyrosine-protein kinase BLK,1,79,3,0.5681179860483131,development
+CHEMBL3972,GAR transformylase,1,79,3,0.8806675503216825,development
+CHEMBL5083,Poly [ADP-ribose] polymerase 3,1,79,3,0.9321335045757262,development
+CHEMBL1293237,Bloom syndrome protein,1,78,2,0.1006668629415027,confirmation
+CHEMBL1932895,Natural resistance-associated macrophage protein 2,1,78,2,0.6395260396695599,development
+CHEMBL5573,Intestinal alkaline phosphatase,1,78,3,0.16057756517773888,confirmation
+CHEMBL2872,Mitogen-activated protein kinase kinase kinase 9,1,77,2,0.4086523121829333,development
+CHEMBL1287625,MBT domain-containing protein 1,1,76,2,0.60924353650648,development
+CHEMBL3112376,Alpha-ketoglutarate-dependent dioxygenase alkB homolog 3,1,76,2,0.43120816890396757,development
+CHEMBL5780,Sodium/nucleoside cotransporter 2,1,76,2,0.36522959239958136,development
+CHEMBL5873,"Solute carrier family 2, facilitated glucose transporter member 2",1,76,3,0.29441463567310433,confirmation
+CHEMBL4525,Serine/threonine-protein kinase 17A,1,75,3,0.5787750200815966,development
+CHEMBL4607,Angiotensin II type 2 (AT-2) receptor,1,75,2,0.03494024210079428,confirmation
+CHEMBL2321643,Histone-lysine N-methyltransferase SMYD3,1,74,2,0.15614522761387972,confirmation
+CHEMBL3218,CD22,1,74,2,0.6331317344482469,development
+CHEMBL4589,Glutathione S-transferase Mu 2,1,74,2,0.9448893759692814,development
+CHEMBL2708,Mitogen-activated protein kinase kinase kinase 11,1,73,2,0.4402439666681882,development
+CHEMBL3344,Fatty acid binding protein muscle,1,73,2,0.33265061462581974,development
+CHEMBL3861,Pyruvate dehydrogenase kinase isoform 2,1,73,3,0.8073382676243573,development
+CHEMBL4931,"3-beta-hydroxysteroid-delta(8),delta(7)-isomerase",1,73,2,0.25678080314209495,confirmation
+CHEMBL4527,TRAF2- and NCK-interacting kinase,1,72,2,0.7001025373674103,development
+CHEMBL5600,Serine/threonine-protein kinase c-TAK1,1,72,2,0.2962590874177701,confirmation
+CHEMBL6052,Transforming protein RhoA,1,72,2,0.4689950838820176,development
+CHEMBL3913,Complement C1s,1,71,2,0.5284789457412856,development
+CHEMBL4507,High-affinity choline transporter,1,71,2,0.8781727462868982,development
+CHEMBL6115,Lysosomal protective protein,1,71,2,0.3968808957730658,development
+CHEMBL1075097,Arginase-1,1,70,2,0.2786063897054613,confirmation
+CHEMBL1914279,Proton-coupled amino acid transporter 1,1,70,2,0.17362038548020278,confirmation
+CHEMBL3091,Neurotensin receptor 3,1,70,3,0.12462610344977816,confirmation
+CHEMBL3201,Aryl hydrocarbon receptor,1,70,2,0.8959685317188143,development
+CHEMBL3578,Aldehyde dehydrogenase dimeric NADP-preferring,1,70,3,0.006114514079946798,confirmation
+CHEMBL4246,Tyrosine-protein kinase TEC,1,70,3,0.30347504145039855,development
+CHEMBL5284,CaM-kinase kinase beta,1,70,3,0.8530410865536828,development
+CHEMBL1805,Serotonin 1f (5-HT1f) receptor,1,69,2,0.19296580604403638,confirmation
+CHEMBL2052038,Long-chain fatty acid transport protein 1,1,69,2,0.16257270565596135,confirmation
+CHEMBL2249,Lysyl oxidase,1,69,2,0.7737405734613254,development
+CHEMBL2518,AICAR transformylase,1,69,3,0.7472441399477805,development
+CHEMBL1743127,Multidrug and toxin extrusion protein 2,1,68,2,0.9501725797125476,development
+CHEMBL2163182,NAD-dependent protein deacetylase sirtuin-6,1,68,2,0.6794505852201456,development
+CHEMBL2478,Salivary alpha-amylase,1,68,2,0.705438899253189,development
+CHEMBL3924,Dual specificity phosphatase 22,1,68,2,0.21351865701426145,confirmation
+CHEMBL4105972,U5 small nuclear ribonucleoprotein 200 kDa helicase,1,68,2,0.7931617558961325,development
+CHEMBL5255,Toll-like receptor 4,1,68,3,0.30461656188568015,development
+CHEMBL1795148,"Arginase-2, mitochondrial",1,67,2,0.04717963275407643,confirmation
+CHEMBL2088,Carboxypeptidase A1,1,67,2,0.780782165240888,development
+CHEMBL3108639,Cat eye syndrome critical region protein 2,1,67,3,0.9361914218973122,development
+CHEMBL3421524,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 1",1,67,2,0.583149144230831,development
+CHEMBL5048,Neutral cholesterol ester hydrolase 1,1,67,2,0.17344512417118546,confirmation
+CHEMBL1744522,Endothelial PAS domain-containing protein 1,1,66,2,0.550941579597435,development
+CHEMBL1830,Ribonucleoside-diphosphate reductase M1 chain,1,66,3,0.0390600221627746,confirmation
+CHEMBL2040705,Chondroitin sulfate N-acetylgalactosaminyltransferase 1,1,66,2,0.6427852743166818,development
+CHEMBL2046259,"Kynurenine/alpha-aminoadipate aminotransferase, mitochondrial",1,66,2,0.49757415567705465,development
+CHEMBL2121,Folate receptor alpha,1,66,3,0.19427618270847627,confirmation
+CHEMBL2146346,Neurogenic locus notch homolog protein 1,1,66,2,0.16405851366581878,confirmation
+CHEMBL3663,Growth factor receptor-bound protein 2,1,66,2,0.8452084476287554,development
+CHEMBL4323,Phospholipase A2 group V,1,66,2,0.31527455701527574,development
+CHEMBL5027,Flap endonuclease 1,1,66,2,0.45697250967468706,development
+CHEMBL5501,Histone acetyltransferase GCN5,1,66,2,0.5957419343674489,development
+CHEMBL2417347,Short transient receptor potential channel 6,1,65,2,0.5692953349455375,development
+CHEMBL3736,Angiotensin-converting enzyme 2,1,65,2,0.6720390455060259,development
+CHEMBL5840,Fatty acid desaturase 1,1,65,3,0.2578481113146382,confirmation
+CHEMBL1293287,Insulin-degrading enzyme,1,64,2,0.21515141321891929,confirmation
+CHEMBL1909484,Sentrin-specific protease 1,1,64,2,0.1934975556562008,confirmation
+CHEMBL1938208,Lysine-specific histone demethylase 1B,1,64,3,0.04915703502528142,confirmation
+CHEMBL2608,Lysosomal alpha-glucosidase,1,64,3,0.4787097090024873,development
+CHEMBL3161,Leukocyte adhesion molecule-1,1,64,2,0.5248162564535898,development
+CHEMBL4327,Fatty acid transport protein 4,1,64,2,0.45286504810257244,development
+CHEMBL4901,Ephrin type-B receptor 3,1,64,2,0.05199892402208306,confirmation

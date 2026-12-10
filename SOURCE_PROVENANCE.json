@@ -1,0 +1,230 @@
+{
+  "description": "Allowlisted source snapshot. Paths refer only to this public repository. Source hashes identify original bytes without exposing machine locations.",
+  "files": [
+    {
+      "file": "scripts/strict_router.py",
+      "source_sha256": "7d29ea6c618af4fbcda61d811fccbff84498c61b0f21d341bf1bbc82cec01dcc",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/router.py",
+      "source_sha256": "731fab7f78029064451d243a4f0a32cb931d6e66b52f839c20436e5fbfc67aa6",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/electricity_benchmark.py",
+      "source_sha256": "74844abc642ba6101101b2103fd7f6485f320af8f114dc95976da5e5a19bb92f",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/chembl_actions.py",
+      "source_sha256": "ffda4f45965ab3efd53ac6addfe21820cee91aed365f01822ebdea5ec71572fe",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/chembl_split.py",
+      "source_sha256": "f03dd8148d0ad187acc40c5de5aa02cb7e258018ad2f871a3db06017a0c7aabe",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/chembl_lineage.py",
+      "source_sha256": "e08163a45d99735b03179d5d6c7f56582a0719b5ab18c1056d57790dd8947cb9",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/chembl_time.py",
+      "source_sha256": "a47fee2e39a64997e2986ac2d39c3252199ad26b658423b51d91d8a8173d3feb",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "src/nrcur/__init__.py",
+      "source_sha256": "29a75bd8921043a29264cb5441ff7f02ecc849cc2d941e2589c7a89e19620f8a",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "src/nrcur/chembl_sql.py",
+      "source_sha256": "c5f13a6070ca6c3aa4c4c3de26bb9367f32ecc7b5ddd98bf242bdf27abda0384",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "scripts/reporting.py",
+      "source_sha256": "a3dec57a44a0da94c55295a67e305ab8d1b22831637f54219683cfb91b82560a",
+      "transformation": "portable code adaptation"
+    },
+    {
+      "file": "results/reference/chembl/predictions.csv.gz",
+      "source_sha256": "95a4bbcaa02ad1e35754c86c621ff3da23198b4cc8db71df959bbd70c8e82caf",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/chembl/by_seed.csv.gz",
+      "source_sha256": "08d15c46aeb745303e96426c39dbb0559ebd85c00a455970929dea51965e8b65",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/chembl/summary.csv.gz",
+      "source_sha256": "1e56df3e68876615226335fe25b5e4a4f346c8140a2b59366f06a19fa9b148be",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/chembl/target_gains.csv.gz",
+      "source_sha256": "98486d54356ea1dfa6035fb42bdd29d93ac98204247b176257aa82857ce9bcac",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/chembl/development_episodes.csv.gz",
+      "source_sha256": "a7c97bdd32908080ecfaa66a4920fdd7c71cdf707a49594d0364d18f0ab1fd44",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/chembl/confirmation_episodes.csv.gz",
+      "source_sha256": "d4dfa12c68c8a68cb6842f3804cb903c6e88c5ee7306dd2fa97921b26c072806",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/tables/chembl_confirmation_main.csv",
+      "source_sha256": "2fbc513a1021abd52f85af088fada79920c53c7d7de0dfdff50d9a2080511bfc",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/reference/tables/chembl_cost_accounting.csv",
+      "source_sha256": "abf5d23339342aca40f1d2a6153fe20ac26e239596dc6d0dba57b12edb4b1cbb",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/reference/tables/chembl_paired_statistics.csv",
+      "source_sha256": "57d6edcdfc845e299404b02faff63d7f38479fa409897932340eaf74f6b2a6c7",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/reference/electricity/predictions.csv.gz",
+      "source_sha256": "1139ee44d3a2ff8aa0da3d7c2151d51798eded0b89a569553296b219821a88dc",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/electricity/by_seed.csv.gz",
+      "source_sha256": "9ba712a91bc5c7f7604aa42cae855da504e99ac1ba4adae553a30e279019dd77",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/electricity/summary.csv.gz",
+      "source_sha256": "07f4b87bec39b6b516c45467e6514cd04ce4056839b099667804d56a212da8e6",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/electricity/target_gains.csv.gz",
+      "source_sha256": "1dba37523d2c05de2ea139cad6a3bcdc8815d01c1eef93e6ab2428a809a21316",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/electricity/development_episodes.csv.gz",
+      "source_sha256": "112e3a5ea5a75da23eaf4b8d734b6e0033098d8aeab3b032d52aca2add05cf20",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/electricity/confirmation_episodes.csv.gz",
+      "source_sha256": "b4d87b6050429c8d7c7658a9bf046a2b29cb9d50d31d467bb9b04bc06bae5b14",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/reference/tables/electricity_confirmation_main.csv",
+      "source_sha256": "5f090dd57a20ebd8c9af50981a4c4ebf17eaff90a08467209553ddcdf2cacc12",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/reference/tables/electricity_cost_accounting.csv",
+      "source_sha256": "7b0b21ee3e962759a7fa6f17885801a87a3c611a8f7762bdecb94b8c0eb93cbe",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/reference/tables/electricity_paired_statistics.csv",
+      "source_sha256": "7695e9795bb03718084ddaf78566549dfc4e716ed230c1a798f67555a99e7411",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "data/chembl/development_batches.csv.gz",
+      "source_sha256": "f5f9ed28be0a3764f3a05ed8489e7ae0a4d85bae5db48e143a5267a9fb59ee96",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/chembl/confirmation_batches.csv.gz",
+      "source_sha256": "ec37bb625e46cea0366ac7939b299855da5c9ca418a04beb80d4369e0ef2c785",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/electricity/development_batches.csv.gz",
+      "source_sha256": "31eb812793cb21f727578bcc6d5759dcf5d35d895cbe07c972f92bef3fe59e2e",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/electricity/confirmation_batches.csv.gz",
+      "source_sha256": "76d48bb57a549ee3c90129f928feaa3711190c72bf22af2f08517864c1ce997d",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/electricity/electricity_daily.parquet",
+      "source_sha256": "c98ac6ec8fd3037d531d18cb339b1bf391e0132dbfd0fce367c14c1940fee1ab",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "results/development/chembl/development_candidate_ranking.csv.gz",
+      "source_sha256": "e1cc5dd44d7821ca55c4d23d69763f0dedcf7eecdcb6c0a0937074c74e86ad5c",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/chembl/summary.csv.gz",
+      "source_sha256": "58a6c815f2341df973f28d4fe569a9321a6da0a9e5b40938df63fe1abed61781",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/chembl/by_seed.csv.gz",
+      "source_sha256": "ab92526c90fa144c0588c261dbbb7115d63ce536bd05dbec2e19695748bb312f",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/chembl/target_gains.csv.gz",
+      "source_sha256": "a8d2ab319c983c5c4ab7b088305d4459b03d1ad41479a8e7448365484e6e8f13",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/electricity/development_candidate_ranking.csv.gz",
+      "source_sha256": "9f3873faa80754b9a58203cdf24e000c95591247518376152a34b19c726cb87c",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/electricity/summary.csv.gz",
+      "source_sha256": "81b530e8a98e89595fb01a2d0813cbc49c005ff5a437585fb79855deb25bda76",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/electricity/by_seed.csv.gz",
+      "source_sha256": "b98fe239a84ecf8982702b10a1c06ab7ba4ed74dab071c9630801f423696acfc",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "results/development/electricity/target_gains.csv.gz",
+      "source_sha256": "4f76528b29632f3a3e16e9b8151e9f2783dca62cc06c6060e5e4fa8cf419940d",
+      "transformation": "lossless gzip"
+    },
+    {
+      "file": "data/chembl/split/causal_endpoint_split.csv",
+      "source_sha256": "633397803bba38c8fd8be3d32c17be014af841603e0f93cf2de7db08b654b464",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "data/chembl/split/causal_target_split.csv",
+      "source_sha256": "c6a6fd20608f12a76f8661a2107a6892a530d9d36b9747e85ba245d6eb9e7b01",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "data/chembl/split/development_endpoints.txt",
+      "source_sha256": "c093280aaeb4ab58898f475d4230df04b305dc02eb920e240272526c0a7f365c",
+      "transformation": "byte-identical"
+    },
+    {
+      "file": "data/chembl/split/confirmation_endpoints.txt",
+      "source_sha256": "30e094dfa0eb7d2692193d822dbfc82e3f39ad66a9db7dfaec89a97ee3592e2b",
+      "transformation": "byte-identical"
+    }
+  ]
+}

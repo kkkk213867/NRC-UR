@@ -1,0 +1,47 @@
+{
+  "confirmation_targets": null,
+  "development_batches_csv": "data/electricity/development_batches.csv.gz",
+  "development_targets": 105,
+  "evaluation_horizon": 1,
+  "fallback": "cumulative_active",
+  "inner_folds": 5,
+  "lambda": 0.1,
+  "lcb_z": 0.0,
+  "leakage_controls": [
+    "development and confirmation target IDs are disjoint",
+    "router labels satisfy evaluation_end_position < decision_position",
+    "all gates use target-disjoint out-of-fold development predictions",
+    "confirmation outcomes never select the score model or gate constraints"
+  ],
+  "locked_config": {
+    "development_active_rate": 0.6585034013605442,
+    "development_ci95_high": 0.0335359897087375,
+    "development_ci95_low": 0.025890690505601686,
+    "development_gain": 0.029707062942354256,
+    "development_max_negative_folds": 0,
+    "fallback": "cumulative_active",
+    "gate_mode": "joint",
+    "method": "psr_probability_all_r0.05_a0.00",
+    "min_active_rate": 0.0,
+    "policy_variant": "probability_all",
+    "risk_budget": 0.05,
+    "selected_on": "development target-disjoint rolling-origin CV only",
+    "selection_rule": "bounded negative outer folds, paired target-cluster CI lower > 0, active rate >= threshold",
+    "status": "LOCKED"
+  },
+  "max_final_negative_folds": 1,
+  "min_active_rates": [
+    0.0,
+    0.03
+  ],
+  "mode": "development",
+  "outer_folds": 5,
+  "probe_horizon": 3,
+  "risk_budgets": [
+    0.05,
+    0.1
+  ],
+  "seeds": [
+    41
+  ]
+}

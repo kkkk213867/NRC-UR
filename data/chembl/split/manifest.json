@@ -1,0 +1,28 @@
+{
+  "confirmation_fraction": 0.3,
+  "eligibility_information": "first warm-up releases only; no later outcome or completeness information",
+  "endpoints": {
+    "confirmation": 381,
+    "development": 817
+  },
+  "frozen_files": {
+    "causal_endpoint_split.csv": "633397803bba38c8fd8be3d32c17be014af841603e0f93cf2de7db08b654b464",
+    "causal_target_split.csv": "c6a6fd20608f12a76f8661a2107a6892a530d9d36b9747e85ba245d6eb9e7b01",
+    "confirmation_endpoints.txt": "30e094dfa0eb7d2692193d822dbfc82e3f39ad66a9db7dfaec89a97ee3592e2b",
+    "development_endpoints.txt": "c093280aaeb4ab58898f475d4230df04b305dc02eb920e240272526c0a7f365c"
+  },
+  "lineage_dir": "data/processed/ingestion_lineage.parquet",
+  "max_targets": 0,
+  "min_warmup_records": 64,
+  "min_warmup_releases": 2,
+  "seed": 20261202,
+  "targets": {
+    "confirmation": 286,
+    "development": 622
+  },
+  "warmup_releases": [
+    "24_1",
+    "25",
+    "26"
+  ]
+}

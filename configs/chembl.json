@@ -1,0 +1,15 @@
+{
+  "development_active_rate": 0.22564102564102564,
+  "development_ci95_high": 0.12063875046909547,
+  "development_ci95_low": 0.029744713935830502,
+  "development_gain": 0.07777721071667969,
+  "development_max_negative_folds": 1,
+  "fallback": "cumulative_active",
+  "method": "psr_probe_mean_recent_r0.10_a0.03",
+  "min_active_rate": 0.03,
+  "policy_variant": "probe_mean_recent",
+  "risk_budget": 0.1,
+  "selected_on": "development target-disjoint rolling-origin CV only",
+  "selection_rule": "bounded negative outer folds, paired target-cluster CI lower > 0, active rate >= threshold",
+  "status": "LOCKED"
+}

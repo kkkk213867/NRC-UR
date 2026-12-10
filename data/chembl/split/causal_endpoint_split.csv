@@ -1,0 +1,1199 @@
+endpoint,target_id,target_pref_name,warmup_records,warmup_releases,split
+CHEMBL1075097|IC50,CHEMBL1075097,Arginase-1,70,2,confirmation
+CHEMBL1075138|IC50,CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,485,3,confirmation
+CHEMBL1075323|IC50,CHEMBL1075323,Endoplasmin,124,2,confirmation
+CHEMBL1163101|IC50,CHEMBL1163101,Serine/threonine-protein kinase/endoribonuclease IRE1,80,2,confirmation
+CHEMBL1163125|IC50,CHEMBL1163125,Bromodomain-containing protein 4,2634,3,confirmation
+CHEMBL1163125|Ki,CHEMBL1163125,Bromodomain-containing protein 4,744,3,confirmation
+CHEMBL1275221|IC50,CHEMBL1275221,Protein arginine N-methyltransferase 6,182,3,confirmation
+CHEMBL1287622|IC50,CHEMBL1287622,Lethal(3)malignant brain tumor-like protein 1,176,2,confirmation
+CHEMBL1287623|IC50,CHEMBL1287623,Lethal(3)malignant brain tumor-like protein 3,305,2,confirmation
+CHEMBL1293224|IC50,CHEMBL1293224,Microtubule-associated protein tau,113,3,confirmation
+CHEMBL1293224|Ki,CHEMBL1293224,Microtubule-associated protein tau,108,3,confirmation
+CHEMBL1293237|IC50,CHEMBL1293237,Bloom syndrome protein,78,2,confirmation
+CHEMBL1293255|IC50,CHEMBL1293255,15-hydroxyprostaglandin dehydrogenase [NAD+],435,3,confirmation
+CHEMBL1293287|Ki,CHEMBL1293287,Insulin-degrading enzyme,64,2,confirmation
+CHEMBL1628465|IC50,CHEMBL1628465,Transient receptor potential cation channel subfamily V member 6,121,2,confirmation
+CHEMBL1628481|Ki,CHEMBL1628481,Apelin receptor,160,3,confirmation
+CHEMBL1741220|IC50,CHEMBL1741220,Bromodomain adjacent to zinc finger domain protein 2B,113,2,confirmation
+CHEMBL1782|IC50,CHEMBL1782,Farnesyl diphosphate synthase,551,3,confirmation
+CHEMBL1782|Ki,CHEMBL1782,Farnesyl diphosphate synthase,84,2,confirmation
+CHEMBL1784|IC50,CHEMBL1784,Glucagon-like peptide 1 receptor,452,3,confirmation
+CHEMBL1784|Ki,CHEMBL1784,Glucagon-like peptide 1 receptor,94,3,confirmation
+CHEMBL1787|IC50,CHEMBL1787,Steroid 5-alpha-reductase 1,177,3,confirmation
+CHEMBL1790|IC50,CHEMBL1790,Vasopressin V2 receptor,248,3,confirmation
+CHEMBL1790|Ki,CHEMBL1790,Vasopressin V2 receptor,394,3,confirmation
+CHEMBL1792|IC50,CHEMBL1792,Somatostatin receptor 5,463,3,confirmation
+CHEMBL1792|Ki,CHEMBL1792,Somatostatin receptor 5,328,2,confirmation
+CHEMBL1795148|IC50,CHEMBL1795148,"Arginase-2, mitochondrial",67,2,confirmation
+CHEMBL1795168|IC50,CHEMBL1795168,CDGSH iron-sulfur domain-containing protein 1,151,2,confirmation
+CHEMBL1795168|Ki,CHEMBL1795168,CDGSH iron-sulfur domain-containing protein 1,112,2,confirmation
+CHEMBL1795185|IC50,CHEMBL1795185,Bromodomain testis-specific protein,101,3,confirmation
+CHEMBL1800|IC50,CHEMBL1800,Corticotropin releasing factor receptor 1,722,3,confirmation
+CHEMBL1800|Ki,CHEMBL1800,Corticotropin releasing factor receptor 1,1250,3,confirmation
+CHEMBL1805|Ki,CHEMBL1805,Serotonin 1f (5-HT1f) receptor,69,2,confirmation
+CHEMBL1821|IC50,CHEMBL1821,Muscarinic acetylcholine receptor M4,306,3,confirmation
+CHEMBL1821|Ki,CHEMBL1821,Muscarinic acetylcholine receptor M4,710,3,confirmation
+CHEMBL1824|IC50,CHEMBL1824,Receptor protein-tyrosine kinase erbB-2,1937,3,confirmation
+CHEMBL1829|IC50,CHEMBL1829,Histone deacetylase 3,1447,3,confirmation
+CHEMBL1829|Ki,CHEMBL1829,Histone deacetylase 3,94,3,confirmation
+CHEMBL1830|IC50,CHEMBL1830,Ribonucleoside-diphosphate reductase M1 chain,66,3,confirmation
+CHEMBL1836|IC50,CHEMBL1836,Prostanoid EP4 receptor,410,3,confirmation
+CHEMBL1836|Ki,CHEMBL1836,Prostanoid EP4 receptor,618,3,confirmation
+CHEMBL1860|IC50,CHEMBL1860,Thyroid hormone receptor alpha,251,2,confirmation
+CHEMBL1860|Ki,CHEMBL1860,Thyroid hormone receptor alpha,133,2,confirmation
+CHEMBL1861|IC50,CHEMBL1861,4-hydroxyphenylpyruvate dioxygenase,68,2,confirmation
+CHEMBL1861|Ki,CHEMBL1861,4-hydroxyphenylpyruvate dioxygenase,90,2,confirmation
+CHEMBL1862|IC50,CHEMBL1862,Tyrosine-protein kinase ABL,1308,3,confirmation
+CHEMBL1862|Ki,CHEMBL1862,Tyrosine-protein kinase ABL,473,3,confirmation
+CHEMBL1867|IC50,CHEMBL1867,Alpha-2a adrenergic receptor,122,3,confirmation
+CHEMBL1867|Ki,CHEMBL1867,Alpha-2a adrenergic receptor,900,3,confirmation
+CHEMBL1868|IC50,CHEMBL1868,Vascular endothelial growth factor receptor 1,738,3,confirmation
+CHEMBL1889|IC50,CHEMBL1889,Vasopressin V1a receptor,279,2,confirmation
+CHEMBL1889|Ki,CHEMBL1889,Vasopressin V1a receptor,922,3,confirmation
+CHEMBL1892|IC50,CHEMBL1892,Glutamate carboxypeptidase II,290,3,confirmation
+CHEMBL1892|Ki,CHEMBL1892,Glutamate carboxypeptidase II,165,2,confirmation
+CHEMBL1899|IC50,CHEMBL1899,Serotonin 3a (5-HT3a) receptor,186,3,confirmation
+CHEMBL1899|Ki,CHEMBL1899,Serotonin 3a (5-HT3a) receptor,632,3,confirmation
+CHEMBL1900|IC50,CHEMBL1900,Aldose reductase,731,3,confirmation
+CHEMBL1903|IC50,CHEMBL1903,GABA transporter 1,69,3,confirmation
+CHEMBL1903|Ki,CHEMBL1903,GABA transporter 1,104,2,confirmation
+CHEMBL1906|IC50,CHEMBL1906,Serine/threonine-protein kinase RAF,429,3,confirmation
+CHEMBL1907|IC50,CHEMBL1907,Aminopeptidase N,181,2,confirmation
+CHEMBL1907|Ki,CHEMBL1907,Aminopeptidase N,248,2,confirmation
+CHEMBL1909484|IC50,CHEMBL1909484,Sentrin-specific protease 1,64,2,confirmation
+CHEMBL1914279|Ki,CHEMBL1914279,Proton-coupled amino acid transporter 1,70,2,confirmation
+CHEMBL1921664|Ki,CHEMBL1921664,Appetite-regulating hormone,90,2,confirmation
+CHEMBL1938208|IC50,CHEMBL1938208,Lysine-specific histone demethylase 1B,64,3,confirmation
+CHEMBL1938209|IC50,CHEMBL1938209,Lysine-specific demethylase 3A,101,2,confirmation
+CHEMBL1938210|IC50,CHEMBL1938210,Lysine-specific demethylase 2A,153,2,confirmation
+CHEMBL1944495|IC50,CHEMBL1944495,Proteasome subunit beta type-9,81,3,confirmation
+CHEMBL1947|IC50,CHEMBL1947,Thyroid hormone receptor beta-1,611,2,confirmation
+CHEMBL1947|Ki,CHEMBL1947,Thyroid hormone receptor beta-1,141,2,confirmation
+CHEMBL1949|IC50,CHEMBL1949,Cyclophilin A,200,2,confirmation
+CHEMBL1955|IC50,CHEMBL1955,Vascular endothelial growth factor receptor 3,234,3,confirmation
+CHEMBL1968|IC50,CHEMBL1968,Epoxide hydrolase 1,94,2,confirmation
+CHEMBL1981|IC50,CHEMBL1981,Insulin receptor,550,3,confirmation
+CHEMBL1985|IC50,CHEMBL1985,Glucagon receptor,1368,3,confirmation
+CHEMBL1985|Ki,CHEMBL1985,Glucagon receptor,130,2,confirmation
+CHEMBL1991|IC50,CHEMBL1991,Inhibitor of nuclear factor kappa B kinase beta subunit,1393,3,confirmation
+CHEMBL1993|IC50,CHEMBL1993,DNA (cytosine-5)-methyltransferase 1,265,2,confirmation
+CHEMBL1994|IC50,CHEMBL1994,Mineralocorticoid receptor,1096,3,confirmation
+CHEMBL1994|Ki,CHEMBL1994,Mineralocorticoid receptor,173,3,confirmation
+CHEMBL2007|IC50,CHEMBL2007,Platelet-derived growth factor receptor alpha,453,3,confirmation
+CHEMBL2007628|Ki,CHEMBL2007628,Tyrosine-protein phosphatase non-receptor type 5,142,3,confirmation
+CHEMBL2007629|IC50,CHEMBL2007629,26S proteasome non-ATPase regulatory subunit 14,80,2,confirmation
+CHEMBL202|IC50,CHEMBL202,Dihydrofolate reductase,851,3,confirmation
+CHEMBL202|Ki,CHEMBL202,Dihydrofolate reductase,317,3,confirmation
+CHEMBL2029198|IC50,CHEMBL2029198,Rap guanine nucleotide exchange factor 4,123,3,confirmation
+CHEMBL203|IC50,CHEMBL203,Epidermal growth factor receptor erbB1,6744,3,confirmation
+CHEMBL203|Ki,CHEMBL203,Epidermal growth factor receptor erbB1,262,3,confirmation
+CHEMBL2034|IC50,CHEMBL2034,Glucocorticoid receptor,2751,3,confirmation
+CHEMBL2034|Ki,CHEMBL2034,Glucocorticoid receptor,1315,3,confirmation
+CHEMBL2034807|IC50,CHEMBL2034807,DNA repair protein RAD51 homolog 1,112,2,confirmation
+CHEMBL2035|IC50,CHEMBL2035,Muscarinic acetylcholine receptor M5,137,3,confirmation
+CHEMBL2035|Ki,CHEMBL2035,Muscarinic acetylcholine receptor M5,709,3,confirmation
+CHEMBL2046267|IC50,CHEMBL2046267,Anoctamin-1,160,3,confirmation
+CHEMBL2052038|IC50,CHEMBL2052038,Long-chain fatty acid transport protein 1,69,2,confirmation
+CHEMBL2063|IC50,CHEMBL2063,Ceramide glucosyltransferase,196,2,confirmation
+CHEMBL2068|IC50,CHEMBL2068,Ephrin type-A receptor 2,173,3,confirmation
+CHEMBL2069|IC50,CHEMBL2069,Thromboxane A2 receptor,132,2,confirmation
+CHEMBL2069|Ki,CHEMBL2069,Thromboxane A2 receptor,286,3,confirmation
+CHEMBL2072|IC50,CHEMBL2072,Sodium channel protein type IV alpha subunit,420,3,confirmation
+CHEMBL2073|IC50,CHEMBL2073,Tyrosine-protein kinase YES,175,3,confirmation
+CHEMBL2079849|IC50,CHEMBL2079849,Serine protease hepsin,70,2,confirmation
+CHEMBL2079849|Ki,CHEMBL2079849,Serine protease hepsin,150,2,confirmation
+CHEMBL2085|IC50,CHEMBL2085,Macrophage migration inhibitory factor,429,2,confirmation
+CHEMBL2085|Ki,CHEMBL2085,Macrophage migration inhibitory factor,123,3,confirmation
+CHEMBL209|Ki,CHEMBL209,Trypsin I,135,2,confirmation
+CHEMBL2121|IC50,CHEMBL2121,Folate receptor alpha,66,3,confirmation
+CHEMBL213|IC50,CHEMBL213,Beta-1 adrenergic receptor,93,2,confirmation
+CHEMBL213|Ki,CHEMBL213,Beta-1 adrenergic receptor,498,3,confirmation
+CHEMBL2140|IC50,CHEMBL2140,"Tryptophan 2,3-dioxygenase",147,3,confirmation
+CHEMBL2146346|IC50,CHEMBL2146346,Neurogenic locus notch homolog protein 1,66,2,confirmation
+CHEMBL215|IC50,CHEMBL215,Arachidonate 5-lipoxygenase,3070,3,confirmation
+CHEMBL2150837|IC50,CHEMBL2150837,ATPase family AAA domain-containing protein 2,220,2,confirmation
+CHEMBL216|IC50,CHEMBL216,Muscarinic acetylcholine receptor M1,563,3,confirmation
+CHEMBL216|Ki,CHEMBL216,Muscarinic acetylcholine receptor M1,1201,3,confirmation
+CHEMBL2163175|IC50,CHEMBL2163175,Gamma-butyrobetaine dioxygenase,119,2,confirmation
+CHEMBL2176771|IC50,CHEMBL2176771,Complement factor D,147,3,confirmation
+CHEMBL2185|IC50,CHEMBL2185,Serine/threonine-protein kinase Aurora-B,1348,3,confirmation
+CHEMBL2185|Ki,CHEMBL2185,Serine/threonine-protein kinase Aurora-B,91,2,confirmation
+CHEMBL2189110|IC50,CHEMBL2189110,Histone-lysine N-methyltransferase EZH2,627,3,confirmation
+CHEMBL2189110|Ki,CHEMBL2189110,Histone-lysine N-methyltransferase EZH2,87,2,confirmation
+CHEMBL221|IC50,CHEMBL221,Cyclooxygenase-1,1528,3,confirmation
+CHEMBL223|IC50,CHEMBL223,Alpha-1d adrenergic receptor,150,3,confirmation
+CHEMBL223|Ki,CHEMBL223,Alpha-1d adrenergic receptor,1210,3,confirmation
+CHEMBL224|IC50,CHEMBL224,Serotonin 2a (5-HT2a) receptor,1117,3,confirmation
+CHEMBL224|Ki,CHEMBL224,Serotonin 2a (5-HT2a) receptor,3967,3,confirmation
+CHEMBL2246|IC50,CHEMBL2246,Aldehyde reductase,127,3,confirmation
+CHEMBL229|IC50,CHEMBL229,Alpha-1a adrenergic receptor,274,3,confirmation
+CHEMBL229|Ki,CHEMBL229,Alpha-1a adrenergic receptor,1744,3,confirmation
+CHEMBL230|IC50,CHEMBL230,Cyclooxygenase-2,4200,3,confirmation
+CHEMBL2311243|IC50,CHEMBL2311243,D-3-phosphoglycerate dehydrogenase,164,2,confirmation
+CHEMBL2318|IC50,CHEMBL2318,ADAMTS4,221,3,confirmation
+CHEMBL2319|Ki,CHEMBL2319,Kallikrein 1,112,3,confirmation
+CHEMBL232|IC50,CHEMBL232,Alpha-1b adrenergic receptor,134,2,confirmation
+CHEMBL232|Ki,CHEMBL232,Alpha-1b adrenergic receptor,1243,3,confirmation
+CHEMBL2321614|IC50,CHEMBL2321614,Potassium channel subfamily K member 9,102,2,confirmation
+CHEMBL2321628|IC50,CHEMBL2321628,C-C chemokine receptor type 10,132,2,confirmation
+CHEMBL2321643|IC50,CHEMBL2321643,Histone-lysine N-methyltransferase SMYD3,74,2,confirmation
+CHEMBL2326|Ki,CHEMBL2326,Carbonic anhydrase VII,1543,3,confirmation
+CHEMBL233|IC50,CHEMBL233,Mu opioid receptor,577,3,confirmation
+CHEMBL233|Ki,CHEMBL233,Mu opioid receptor,4761,3,confirmation
+CHEMBL2331053|IC50,CHEMBL2331053,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 3",156,2,confirmation
+CHEMBL234|IC50,CHEMBL234,Dopamine D3 receptor,174,2,confirmation
+CHEMBL234|Ki,CHEMBL234,Dopamine D3 receptor,5631,3,confirmation
+CHEMBL235|IC50,CHEMBL235,Peroxisome proliferator-activated receptor gamma,1924,3,confirmation
+CHEMBL235|Ki,CHEMBL235,Peroxisome proliferator-activated receptor gamma,305,3,confirmation
+CHEMBL237|IC50,CHEMBL237,Kappa opioid receptor,415,3,confirmation
+CHEMBL237|Ki,CHEMBL237,Kappa opioid receptor,4461,3,confirmation
+CHEMBL2378|IC50,CHEMBL2378,Dual specificity phosphatase Cdc25C,160,3,confirmation
+CHEMBL239|IC50,CHEMBL239,Peroxisome proliferator-activated receptor alpha,1206,2,confirmation
+CHEMBL239|Ki,CHEMBL239,Peroxisome proliferator-activated receptor alpha,105,3,confirmation
+CHEMBL2413|IC50,CHEMBL2413,C-C chemokine receptor type 1,947,2,confirmation
+CHEMBL2424504|IC50,CHEMBL2424504,Lysine-specific demethylase 5A,286,3,confirmation
+CHEMBL2428|IC50,CHEMBL2428,"Myosin light chain kinase, smooth muscle",150,2,confirmation
+CHEMBL2443|IC50,CHEMBL2443,Kallikrein 7,174,3,confirmation
+CHEMBL2443|Ki,CHEMBL2443,Kallikrein 7,92,3,confirmation
+CHEMBL245|IC50,CHEMBL245,Muscarinic acetylcholine receptor M3,629,3,confirmation
+CHEMBL245|Ki,CHEMBL245,Muscarinic acetylcholine receptor M3,1542,3,confirmation
+CHEMBL246|Ki,CHEMBL246,Beta-3 adrenergic receptor,286,3,confirmation
+CHEMBL2474|IC50,CHEMBL2474,Methionine aminopeptidase 1,148,3,confirmation
+CHEMBL248|IC50,CHEMBL248,Leukocyte elastase,663,3,confirmation
+CHEMBL248|Ki,CHEMBL248,Leukocyte elastase,329,3,confirmation
+CHEMBL2492|IC50,CHEMBL2492,Neuronal acetylcholine receptor protein alpha-7 subunit,190,3,confirmation
+CHEMBL2492|Ki,CHEMBL2492,Neuronal acetylcholine receptor protein alpha-7 subunit,925,3,confirmation
+CHEMBL2508|IC50,CHEMBL2508,Cyclin-dependent kinase 6,99,3,confirmation
+CHEMBL2514|Ki,CHEMBL2514,Neurotensin receptor 2,133,3,confirmation
+CHEMBL2525|IC50,CHEMBL2525,Beta secretase 2,349,2,confirmation
+CHEMBL2525|Ki,CHEMBL2525,Beta secretase 2,78,3,confirmation
+CHEMBL253|IC50,CHEMBL253,Cannabinoid CB2 receptor,1232,3,confirmation
+CHEMBL253|Ki,CHEMBL253,Cannabinoid CB2 receptor,6994,3,confirmation
+CHEMBL256|IC50,CHEMBL256,Adenosine A3 receptor,188,3,confirmation
+CHEMBL256|Ki,CHEMBL256,Adenosine A3 receptor,7576,3,confirmation
+CHEMBL2563|IC50,CHEMBL2563,Histone deacetylase 5,295,3,confirmation
+CHEMBL258|IC50,CHEMBL258,Tyrosine-protein kinase LCK,1117,3,confirmation
+CHEMBL258|Ki,CHEMBL258,Tyrosine-protein kinase LCK,104,2,confirmation
+CHEMBL2581|IC50,CHEMBL2581,Cathepsin D,1072,3,confirmation
+CHEMBL2581|Ki,CHEMBL2581,Cathepsin D,201,3,confirmation
+CHEMBL259|IC50,CHEMBL259,Melanocortin receptor 4,1202,3,confirmation
+CHEMBL259|Ki,CHEMBL259,Melanocortin receptor 4,3264,3,confirmation
+CHEMBL2593|IC50,CHEMBL2593,Peptide N-myristoyltransferase 1,235,3,confirmation
+CHEMBL2593|Ki,CHEMBL2593,Peptide N-myristoyltransferase 1,109,2,confirmation
+CHEMBL262|IC50,CHEMBL262,Glycogen synthase kinase-3 beta,2621,3,confirmation
+CHEMBL262|Ki,CHEMBL262,Glycogen synthase kinase-3 beta,241,2,confirmation
+CHEMBL2635|IC50,CHEMBL2635,Dual specificity protein phosphatase 3,202,3,confirmation
+CHEMBL2652|IC50,CHEMBL2652,Phosphodiesterase 2A,871,3,confirmation
+CHEMBL268|IC50,CHEMBL268,Cathepsin K,1895,3,confirmation
+CHEMBL268|Ki,CHEMBL268,Cathepsin K,660,3,confirmation
+CHEMBL2716|IC50,CHEMBL2716,Histone deacetylase 7,325,3,confirmation
+CHEMBL2722|IC50,CHEMBL2722,Cytochrome P450 11B2,2047,3,confirmation
+CHEMBL274|IC50,CHEMBL274,C-C chemokine receptor type 5,2549,3,confirmation
+CHEMBL2742|IC50,CHEMBL2742,Fibroblast growth factor receptor 3,207,3,confirmation
+CHEMBL2782|IC50,CHEMBL2782,Acyl coenzyme A:cholesterol acyltransferase 1,563,3,confirmation
+CHEMBL280|IC50,CHEMBL280,Matrix metalloproteinase 13,2238,3,confirmation
+CHEMBL280|Ki,CHEMBL280,Matrix metalloproteinase 13,346,3,confirmation
+CHEMBL2803|IC50,CHEMBL2803,Tyrosine-protein kinase ZAP-70,271,3,confirmation
+CHEMBL284|IC50,CHEMBL284,Dipeptidyl peptidase IV,4835,3,confirmation
+CHEMBL284|Ki,CHEMBL284,Dipeptidyl peptidase IV,1009,2,confirmation
+CHEMBL2842|IC50,CHEMBL2842,Serine/threonine-protein kinase mTOR,1755,3,confirmation
+CHEMBL2842|Ki,CHEMBL2842,Serine/threonine-protein kinase mTOR,489,3,confirmation
+CHEMBL2850|IC50,CHEMBL2850,Glycogen synthase kinase-3 alpha,146,3,confirmation
+CHEMBL287|IC50,CHEMBL287,Sigma opioid receptor,93,2,confirmation
+CHEMBL287|Ki,CHEMBL287,Sigma opioid receptor,809,3,confirmation
+CHEMBL2889|IC50,CHEMBL2889,Hematopoietic cell protein-tyrosine phosphatase 70Z-PEP,170,2,confirmation
+CHEMBL2903|IC50,CHEMBL2903,Arachidonate 15-lipoxygenase,515,3,confirmation
+CHEMBL2903|Ki,CHEMBL2903,Arachidonate 15-lipoxygenase,115,2,confirmation
+CHEMBL2916|IC50,CHEMBL2916,Telomerase reverse transcriptase,1115,3,confirmation
+CHEMBL2954|IC50,CHEMBL2954,Cathepsin S,2115,3,confirmation
+CHEMBL2954|Ki,CHEMBL2954,Cathepsin S,792,2,confirmation
+CHEMBL2955|IC50,CHEMBL2955,Sphingosine 1-phosphate receptor Edg-5,164,2,confirmation
+CHEMBL2971|IC50,CHEMBL2971,Tyrosine-protein kinase JAK2,2255,3,confirmation
+CHEMBL2971|Ki,CHEMBL2971,Tyrosine-protein kinase JAK2,298,2,confirmation
+CHEMBL298|IC50,CHEMBL298,Cholecystokinin B receptor,172,2,confirmation
+CHEMBL298|Ki,CHEMBL298,Cholecystokinin B receptor,469,2,confirmation
+CHEMBL2998|IC50,CHEMBL2998,P2X purinoceptor 3,96,3,confirmation
+CHEMBL301|IC50,CHEMBL301,Cyclin-dependent kinase 2,746,3,confirmation
+CHEMBL301|Ki,CHEMBL301,Cyclin-dependent kinase 2,182,3,confirmation
+CHEMBL3023|IC50,CHEMBL3023,Sphingosine kinase 2,242,3,confirmation
+CHEMBL3023|Ki,CHEMBL3023,Sphingosine kinase 2,131,3,confirmation
+CHEMBL3025|Ki,CHEMBL3025,Carbonic anhydrase VI,670,3,confirmation
+CHEMBL3045|IC50,CHEMBL3045,Protein kinase C beta,425,3,confirmation
+CHEMBL3091|IC50,CHEMBL3091,Neurotensin receptor 3,70,3,confirmation
+CHEMBL3100|IC50,CHEMBL3100,Plasma retinol-binding protein,324,3,confirmation
+CHEMBL3106|IC50,CHEMBL3106,Thymidine phosphorylase,355,2,confirmation
+CHEMBL3106|Ki,CHEMBL3106,Thymidine phosphorylase,124,2,confirmation
+CHEMBL3117|IC50,CHEMBL3117,Choline kinase alpha,204,2,confirmation
+CHEMBL3130|IC50,CHEMBL3130,PI3-kinase p110-delta subunit,2650,3,confirmation
+CHEMBL3130|Ki,CHEMBL3130,PI3-kinase p110-delta subunit,243,3,confirmation
+CHEMBL3132741|IC50,CHEMBL3132741,Peregrin,361,3,confirmation
+CHEMBL3145|IC50,CHEMBL3145,PI3-kinase p110-beta subunit,2394,3,confirmation
+CHEMBL3145|Ki,CHEMBL3145,PI3-kinase p110-beta subunit,167,3,confirmation
+CHEMBL3176|Ki,CHEMBL3176,Galanin receptor 2,86,2,confirmation
+CHEMBL321|IC50,CHEMBL321,Matrix metalloproteinase 9,1653,3,confirmation
+CHEMBL321|Ki,CHEMBL321,Matrix metalloproteinase 9,441,2,confirmation
+CHEMBL3217390|IC50,CHEMBL3217390,Transcription initiation factor TFIID subunit 1,104,3,confirmation
+CHEMBL3227|IC50,CHEMBL3227,Metabotropic glutamate receptor 5,1039,3,confirmation
+CHEMBL3227|Ki,CHEMBL3227,Metabotropic glutamate receptor 5,597,3,confirmation
+CHEMBL3230|IC50,CHEMBL3230,Sphingosine 1-phosphate receptor Edg-6,233,2,confirmation
+CHEMBL3250|Ki,CHEMBL3250,Lysophosphatidic acid receptor Edg-7,94,2,confirmation
+CHEMBL3253|Ki,CHEMBL3253,Serum albumin,92,2,confirmation
+CHEMBL3267|IC50,CHEMBL3267,PI3-kinase p110-gamma subunit,2426,3,confirmation
+CHEMBL3267|Ki,CHEMBL3267,PI3-kinase p110-gamma subunit,368,3,confirmation
+CHEMBL3268|IC50,CHEMBL3268,PI4-kinase beta subunit,303,3,confirmation
+CHEMBL3286|IC50,CHEMBL3286,Urokinase-type plasminogen activator,391,2,confirmation
+CHEMBL3286|Ki,CHEMBL3286,Urokinase-type plasminogen activator,450,3,confirmation
+CHEMBL3308|IC50,CHEMBL3308,Caspase-6,127,2,confirmation
+CHEMBL3351|IC50,CHEMBL3351,Acetyl-CoA carboxylase 1,543,3,confirmation
+CHEMBL3429|IC50,CHEMBL3429,Estrogen-related receptor alpha,194,3,confirmation
+CHEMBL3438|IC50,CHEMBL3438,Protein kinase C zeta,235,2,confirmation
+CHEMBL3468|IC50,CHEMBL3468,Caspase-7,711,2,confirmation
+CHEMBL3521|IC50,CHEMBL3521,Receptor-type tyrosine-protein phosphatase F (LAR),87,2,confirmation
+CHEMBL3559|IC50,CHEMBL3559,Steryl-sulfatase,814,3,confirmation
+CHEMBL3577|IC50,CHEMBL3577,Aldehyde dehydrogenase 1A1,354,3,confirmation
+CHEMBL3578|IC50,CHEMBL3578,Aldehyde dehydrogenase dimeric NADP-preferring,70,3,confirmation
+CHEMBL3589|IC50,CHEMBL3589,Adenosine kinase,354,2,confirmation
+CHEMBL3667|IC50,CHEMBL3667,PI4-kinase alpha subunit,170,2,confirmation
+CHEMBL3706|IC50,CHEMBL3706,ADAM17,1472,3,confirmation
+CHEMBL3706|Ki,CHEMBL3706,ADAM17,278,3,confirmation
+CHEMBL3712868|Ki,CHEMBL3712868,17-beta-hydroxysteroid dehydrogenase 14,81,2,confirmation
+CHEMBL3751|IC50,CHEMBL3751,Estrogen-related receptor beta,91,3,confirmation
+CHEMBL3778|IC50,CHEMBL3778,Interleukin-1 receptor-associated kinase 4,1033,3,confirmation
+CHEMBL3795|IC50,CHEMBL3795,Melanocortin receptor 1,356,3,confirmation
+CHEMBL3795|Ki,CHEMBL3795,Melanocortin receptor 1,420,3,confirmation
+CHEMBL3797|IC50,CHEMBL3797,Serine-protein kinase ATM,172,3,confirmation
+CHEMBL3807|IC50,CHEMBL3807,T-cell protein-tyrosine phosphatase,499,3,confirmation
+CHEMBL3807|Ki,CHEMBL3807,T-cell protein-tyrosine phosphatase,134,3,confirmation
+CHEMBL3816|IC50,CHEMBL3816,Cytosolic phospholipase A2,484,3,confirmation
+CHEMBL3819|IC50,CHEMBL3819,Lysophosphatidic acid receptor Edg-2,119,3,confirmation
+CHEMBL3836|IC50,CHEMBL3836,LIM domain kinase 1,475,3,confirmation
+CHEMBL3837|IC50,CHEMBL3837,Cathepsin L,1249,3,confirmation
+CHEMBL3837|Ki,CHEMBL3837,Cathepsin L,1063,3,confirmation
+CHEMBL3863|IC50,CHEMBL3863,Protein kinase C mu,98,2,confirmation
+CHEMBL3869|IC50,CHEMBL3869,Matrix metalloproteinase 14,811,3,confirmation
+CHEMBL3869|Ki,CHEMBL3869,Matrix metalloproteinase 14,160,2,confirmation
+CHEMBL3912|Ki,CHEMBL3912,Carbonic anhydrase XIII,197,3,confirmation
+CHEMBL3920|IC50,CHEMBL3920,Protein kinase C theta,560,3,confirmation
+CHEMBL3922|IC50,CHEMBL3922,Methionine aminopeptidase 2,590,3,confirmation
+CHEMBL3922|Ki,CHEMBL3922,Methionine aminopeptidase 2,227,2,confirmation
+CHEMBL3924|IC50,CHEMBL3924,Dual specificity phosphatase 22,68,2,confirmation
+CHEMBL3973|IC50,CHEMBL3973,Fibroblast growth factor receptor 4,289,3,confirmation
+CHEMBL3974|IC50,CHEMBL3974,Proteinase-activated receptor 1,718,3,confirmation
+CHEMBL3974|Ki,CHEMBL3974,Proteinase-activated receptor 1,148,2,confirmation
+CHEMBL3975|IC50,CHEMBL3975,"Fructose-1,6-bisphosphatase",939,2,confirmation
+CHEMBL3979|IC50,CHEMBL3979,Peroxisome proliferator-activated receptor delta,700,2,confirmation
+CHEMBL3979|Ki,CHEMBL3979,Peroxisome proliferator-activated receptor delta,81,3,confirmation
+CHEMBL4015|IC50,CHEMBL4015,C-C chemokine receptor type 2,2754,3,confirmation
+CHEMBL4015|Ki,CHEMBL4015,C-C chemokine receptor type 2,107,2,confirmation
+CHEMBL4026|IC50,CHEMBL4026,Signal transducer and activator of transcription 3,614,2,confirmation
+CHEMBL4036|IC50,CHEMBL4036,Cyclin-dependent kinase 5,129,3,confirmation
+CHEMBL4080|IC50,CHEMBL4080,Bombesin receptor subtype-3,242,2,confirmation
+CHEMBL4093|IC50,CHEMBL4093,LXR-beta,888,2,confirmation
+CHEMBL4105832|IC50,CHEMBL4105832,Eukaryotic initiation factor 4A-III,88,2,confirmation
+CHEMBL4105838|IC50,CHEMBL4105838,DCN1-like protein 1,161,2,confirmation
+CHEMBL4123|IC50,CHEMBL4123,Neurotensin receptor 1,133,3,confirmation
+CHEMBL4123|Ki,CHEMBL4123,Neurotensin receptor 1,199,3,confirmation
+CHEMBL4162|IC50,CHEMBL4162,Protein-tyrosine phosphatase 4A3,84,2,confirmation
+CHEMBL4183|IC50,CHEMBL4183,P-selectin glycoprotein ligand 1,80,2,confirmation
+CHEMBL4187|IC50,CHEMBL4187,Sodium channel protein type II alpha subunit,167,3,confirmation
+CHEMBL4203|IC50,CHEMBL4203,Dual specificity protein kinase CLK4,297,3,confirmation
+CHEMBL4204|IC50,CHEMBL4204,MAP kinase signal-integrating kinase 2,134,3,confirmation
+CHEMBL4208|IC50,CHEMBL4208,Proteasome component C5,237,3,confirmation
+CHEMBL4244|IC50,CHEMBL4244,Legumain,168,3,confirmation
+CHEMBL4270|IC50,CHEMBL4270,Matrix metalloproteinase 10,184,3,confirmation
+CHEMBL4296|IC50,CHEMBL4296,Sodium channel protein type IX alpha subunit,5062,3,confirmation
+CHEMBL4296|Ki,CHEMBL4296,Sodium channel protein type IX alpha subunit,110,2,confirmation
+CHEMBL4315|IC50,CHEMBL4315,Purinergic receptor P2Y1,324,3,confirmation
+CHEMBL4315|Ki,CHEMBL4315,Purinergic receptor P2Y1,555,2,confirmation
+CHEMBL4330|IC50,CHEMBL4330,Cysteinyl leukotriene receptor 2,106,2,confirmation
+CHEMBL4333|IC50,CHEMBL4333,Sphingosine 1-phosphate receptor Edg-1,382,3,confirmation
+CHEMBL4422|IC50,CHEMBL4422,Free fatty acid receptor 1,144,2,confirmation
+CHEMBL4422|Ki,CHEMBL4422,Free fatty acid receptor 1,226,3,confirmation
+CHEMBL4425|IC50,CHEMBL4425,Phosphodiesterase 1B,83,3,confirmation
+CHEMBL4465|IC50,CHEMBL4465,Acyl coenzyme A:cholesterol acyltransferase 2,288,3,confirmation
+CHEMBL4561|IC50,CHEMBL4561,Neuropeptide Y receptor type 5,631,2,confirmation
+CHEMBL4561|Ki,CHEMBL4561,Neuropeptide Y receptor type 5,624,2,confirmation
+CHEMBL4575|IC50,CHEMBL4575,Dual-specificity tyrosine-phosphorylation regulated kinase 3,132,3,confirmation
+CHEMBL4601|IC50,CHEMBL4601,Tyrosine-protein kinase BRK,157,3,confirmation
+CHEMBL4607|Ki,CHEMBL4607,Angiotensin II type 2 (AT-2) receptor,75,2,confirmation
+CHEMBL4616|IC50,CHEMBL4616,Ghrelin receptor,1399,2,confirmation
+CHEMBL4616|Ki,CHEMBL4616,Ghrelin receptor,360,2,confirmation
+CHEMBL4633|IC50,CHEMBL4633,Voltage-gated potassium channel subunit Kv1.3,1024,2,confirmation
+CHEMBL4662|IC50,CHEMBL4662,Proteasome Macropain subunit MB1,1067,3,confirmation
+CHEMBL4662|Ki,CHEMBL4662,Proteasome Macropain subunit MB1,201,2,confirmation
+CHEMBL4681|IC50,CHEMBL4681,Aldo-keto-reductase family 1 member C3,1038,3,confirmation
+CHEMBL4681|Ki,CHEMBL4681,Aldo-keto-reductase family 1 member C3,83,2,confirmation
+CHEMBL4691|IC50,CHEMBL4691,Proteinase activated receptor 4,182,2,confirmation
+CHEMBL4698|IC50,CHEMBL4698,Malonyl-CoA decarboxylase,839,2,confirmation
+CHEMBL4718|IC50,CHEMBL4718,MAP kinase-interacting serine/threonine-protein kinase MNK1,142,3,confirmation
+CHEMBL4801|IC50,CHEMBL4801,Caspase-1,604,2,confirmation
+CHEMBL4801|Ki,CHEMBL4801,Caspase-1,174,2,confirmation
+CHEMBL4829|IC50,CHEMBL4829,Acetyl-CoA carboxylase 2,865,3,confirmation
+CHEMBL4901|IC50,CHEMBL4901,Ephrin type-B receptor 3,64,2,confirmation
+CHEMBL4903|IC50,CHEMBL4903,Low molecular weight phosphotyrosine protein phosphatase,285,2,confirmation
+CHEMBL4931|Ki,CHEMBL4931,"3-beta-hydroxysteroid-delta(8),delta(7)-isomerase",73,2,confirmation
+CHEMBL4941|Ki,CHEMBL4941,S-methyl-5-thioadenosine phosphorylase,113,2,confirmation
+CHEMBL4979|IC50,CHEMBL4979,Sodium/glucose cotransporter 1,684,3,confirmation
+CHEMBL5024|IC50,CHEMBL5024,Serine-protein kinase ATR,315,2,confirmation
+CHEMBL5048|IC50,CHEMBL5048,Neutral cholesterol ester hydrolase 1,67,2,confirmation
+CHEMBL5101|IC50,CHEMBL5101,Arylamine N-acetyltransferase 1,80,2,confirmation
+CHEMBL5122|IC50,CHEMBL5122,Discoidin domain-containing receptor 2,255,3,confirmation
+CHEMBL5141|IC50,CHEMBL5141,Cytochrome P450 26A1,268,3,confirmation
+CHEMBL5163|IC50,CHEMBL5163,Sodium channel protein type III alpha subunit,117,3,confirmation
+CHEMBL5260|IC50,CHEMBL5260,Serine/threonine-protein kinase TNNI3K,273,3,confirmation
+CHEMBL5293|IC50,CHEMBL5293,Calcitonin gene-related peptide 1,106,2,confirmation
+CHEMBL5311|IC50,CHEMBL5311,Serine/threonine-protein kinase receptor R3,81,3,confirmation
+CHEMBL5319|IC50,CHEMBL5319,Epithelial discoidin domain-containing receptor 1,199,3,confirmation
+CHEMBL5378|IC50,CHEMBL5378,P-selectin,162,2,confirmation
+CHEMBL5399|IC50,CHEMBL5399,Pituitary adenylate cyclase-activating polypeptide type I receptor,172,2,confirmation
+CHEMBL5401|IC50,CHEMBL5401,Signal transducer and activator of transcription 6,140,2,confirmation
+CHEMBL5413|IC50,CHEMBL5413,Metastin receptor,190,2,confirmation
+CHEMBL5413|Ki,CHEMBL5413,Metastin receptor,180,2,confirmation
+CHEMBL5462|IC50,CHEMBL5462,Baculoviral IAP repeat-containing protein 2,383,3,confirmation
+CHEMBL5462|Ki,CHEMBL5462,Baculoviral IAP repeat-containing protein 2,126,2,confirmation
+CHEMBL5464|IC50,CHEMBL5464,Receptor-interacting serine/threonine-protein kinase 1,431,3,confirmation
+CHEMBL5480|IC50,CHEMBL5480,Perforin-1,257,3,confirmation
+CHEMBL5533|IC50,CHEMBL5533,Nuclear factor NF-kappa-B p65 subunit,131,2,confirmation
+CHEMBL5543|IC50,CHEMBL5543,Dual specificity tyrosine-phosphorylation-regulated kinase 1B,496,3,confirmation
+CHEMBL5573|IC50,CHEMBL5573,Intestinal alkaline phosphatase,78,3,confirmation
+CHEMBL5600|IC50,CHEMBL5600,Serine/threonine-protein kinase c-TAK1,72,2,confirmation
+CHEMBL5658|IC50,CHEMBL5658,Prostaglandin E synthase,2411,3,confirmation
+CHEMBL5678|IC50,CHEMBL5678,G protein-coupled receptor kinase 5,187,3,confirmation
+CHEMBL5689|IC50,CHEMBL5689,Tryptophan 5-hydroxylase 1,334,3,confirmation
+CHEMBL5742|Ki,CHEMBL5742,Translocator protein,80,2,confirmation
+CHEMBL5747|IC50,CHEMBL5747,CREB-binding protein,541,3,confirmation
+CHEMBL5785|IC50,CHEMBL5785,"Interferon-induced, double-stranded RNA-activated protein kinase",133,2,confirmation
+CHEMBL5815|IC50,CHEMBL5815,C-C chemokine receptor type 9,154,2,confirmation
+CHEMBL5815|Ki,CHEMBL5815,C-C chemokine receptor type 9,188,2,confirmation
+CHEMBL5840|IC50,CHEMBL5840,Fatty acid desaturase 1,65,3,confirmation
+CHEMBL5873|IC50,CHEMBL5873,"Solute carrier family 2, facilitated glucose transporter member 2",76,3,confirmation
+CHEMBL5879|IC50,CHEMBL5879,Hematopoietic prostaglandin D synthase,191,2,confirmation
+CHEMBL5905|IC50,CHEMBL5905,Aldo-keto reductase family 1 member C1,135,3,confirmation
+CHEMBL5905|Ki,CHEMBL5905,Aldo-keto reductase family 1 member C1,102,2,confirmation
+CHEMBL5939|IC50,CHEMBL5939,Endoplasmic reticulum aminopeptidase 1,115,3,confirmation
+CHEMBL5951|Ki,CHEMBL5951,Neuropeptide FF receptor 1,132,2,confirmation
+CHEMBL5983|IC50,CHEMBL5983,Aldo-keto reductase family 1 member B10,185,3,confirmation
+CHEMBL6009|IC50,CHEMBL6009,Diacylglycerol O-acyltransferase 1,1850,3,confirmation
+CHEMBL6031|IC50,CHEMBL6031,"Histone-lysine N-methyltransferase, H3 lysine-9 specific 5",169,3,confirmation
+CHEMBL6120|IC50,CHEMBL6120,Solute carrier family 22 member 12,291,3,confirmation
+CHEMBL6152|Ki,CHEMBL6152,Alpha-synuclein,106,2,confirmation
+CHEMBL6164|IC50,CHEMBL6164,Tankyrase-1,844,3,confirmation
+CHEMBL6166|IC50,CHEMBL6166,Mitogen-activated protein kinase kinase kinase kinase 4,206,3,confirmation
+CHEMBL1075104|IC50,CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,1304,3,development
+CHEMBL1075104|Ki,CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,283,3,development
+CHEMBL1075132|IC50,CHEMBL1075132,"Heat shock protein 75 kDa, mitochondrial",81,3,development
+CHEMBL1075145|IC50,CHEMBL1075145,Transitional endoplasmic reticulum ATPase,499,2,development
+CHEMBL1075152|IC50,CHEMBL1075152,Glucokinase regulatory protein,172,2,development
+CHEMBL1075165|IC50,CHEMBL1075165,Phosphatidylinositol 3-kinase catalytic subunit type 3,114,3,development
+CHEMBL1075317|IC50,CHEMBL1075317,WD repeat-containing protein 5,143,2,development
+CHEMBL1075319|IC50,CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,427,2,development
+CHEMBL1075322|IC50,CHEMBL1075322,G-protein coupled receptor 55,108,2,development
+CHEMBL1250375|Ki,CHEMBL1250375,NADPH oxidase 4,150,2,development
+CHEMBL1255126|IC50,CHEMBL1255126,Protein Mdm4,126,3,development
+CHEMBL1255137|IC50,CHEMBL1255137,Protein Wnt-3a,80,2,development
+CHEMBL1255163|IC50,CHEMBL1255163,Probable protein-cysteine N-palmitoyltransferase porcupine,126,3,development
+CHEMBL1275212|IC50,CHEMBL1275212,Ketohexokinase,178,3,development
+CHEMBL1287625|IC50,CHEMBL1287625,MBT domain-containing protein 1,76,2,development
+CHEMBL1293222|IC50,CHEMBL1293222,Nucleotide-binding oligomerization domain-containing protein 1,165,3,development
+CHEMBL1293226|IC50,CHEMBL1293226,Lysine-specific demethylase 4D-like,106,2,development
+CHEMBL1293266|IC50,CHEMBL1293266,Nucleotide-binding oligomerization domain-containing protein 2,135,3,development
+CHEMBL1293267|IC50,CHEMBL1293267,G-protein coupled receptor 35,108,3,development
+CHEMBL1293267|Ki,CHEMBL1293267,G-protein coupled receptor 35,118,2,development
+CHEMBL1293289|IC50,CHEMBL1293289,Bromodomain-containing protein 2,316,3,development
+CHEMBL1293292|IC50,CHEMBL1293292,ATP-sensitive inward rectifier potassium channel 1,545,3,development
+CHEMBL1293293|IC50,CHEMBL1293293,Neuropeptides B/W receptor type 1,154,2,development
+CHEMBL1615381|IC50,CHEMBL1615381,Menin,188,2,development
+CHEMBL1615381|Ki,CHEMBL1615381,Menin,71,2,development
+CHEMBL1741186|IC50,CHEMBL1741186,Nuclear receptor ROR-gamma,1950,3,development
+CHEMBL1743122|IC50,CHEMBL1743122,Solute carrier family 22 member 2,80,3,development
+CHEMBL1743126|IC50,CHEMBL1743126,Multidrug and toxin extrusion protein 1,114,3,development
+CHEMBL1743127|IC50,CHEMBL1743127,Multidrug and toxin extrusion protein 2,68,2,development
+CHEMBL1744522|IC50,CHEMBL1744522,Endothelial PAS domain-containing protein 1,66,2,development
+CHEMBL1744525|IC50,CHEMBL1744525,Nicotinamide phosphoribosyltransferase,1084,3,development
+CHEMBL1744525|Ki,CHEMBL1744525,Nicotinamide phosphoribosyltransferase,76,3,development
+CHEMBL1764946|IC50,CHEMBL1764946,Chromobox protein homolog 7,171,2,development
+CHEMBL1781|IC50,CHEMBL1781,DNA topoisomerase I,175,2,development
+CHEMBL1785|IC50,CHEMBL1785,Endothelin receptor ET-B,144,3,development
+CHEMBL1795114|IC50,CHEMBL1795114,CD209 antigen,86,3,development
+CHEMBL1795117|IC50,CHEMBL1795117,"Histone-lysine N-methyltransferase, H3 lysine-79 specific",141,3,development
+CHEMBL1795117|Ki,CHEMBL1795117,"Histone-lysine N-methyltransferase, H3 lysine-79 specific",156,3,development
+CHEMBL1795138|Ki,CHEMBL1795138,Transmembrane protease serine 11D,88,2,development
+CHEMBL1795139|Ki,CHEMBL1795139,Transmembrane protease serine 6,266,3,development
+CHEMBL1795176|IC50,CHEMBL1795176,N-lysine methyltransferase SETD8,92,2,development
+CHEMBL1795186|IC50,CHEMBL1795186,Bromodomain-containing protein 3,200,3,development
+CHEMBL1795186|Ki,CHEMBL1795186,Bromodomain-containing protein 3,71,3,development
+CHEMBL1798|IC50,CHEMBL1798,Cysteinyl leukotriene receptor 1,154,3,development
+CHEMBL1801|IC50,CHEMBL1801,Plasminogen,380,3,development
+CHEMBL1801|Ki,CHEMBL1801,Plasminogen,351,2,development
+CHEMBL1803|IC50,CHEMBL1803,Leukocyte adhesion glycoprotein LFA-1 alpha,200,2,development
+CHEMBL1804|IC50,CHEMBL1804,Somatostatin receptor 2,377,2,development
+CHEMBL1804|Ki,CHEMBL1804,Somatostatin receptor 2,154,2,development
+CHEMBL1806|IC50,CHEMBL1806,DNA topoisomerase II alpha,505,3,development
+CHEMBL1808|IC50,CHEMBL1808,Angiotensin-converting enzyme,110,3,development
+CHEMBL1808|Ki,CHEMBL1808,Angiotensin-converting enzyme,175,2,development
+CHEMBL1811|IC50,CHEMBL1811,Prostanoid EP1 receptor,1055,2,development
+CHEMBL1811|Ki,CHEMBL1811,Prostanoid EP1 receptor,202,3,development
+CHEMBL1822|Ki,CHEMBL1822,Inosine-5'-monophosphate dehydrogenase 1,240,2,development
+CHEMBL1825|IC50,CHEMBL1825,TNF-alpha,138,3,development
+CHEMBL1827|IC50,CHEMBL1827,Phosphodiesterase 5A,1555,3,development
+CHEMBL1833|IC50,CHEMBL1833,Serotonin 2b (5-HT2b) receptor,161,3,development
+CHEMBL1833|Ki,CHEMBL1833,Serotonin 2b (5-HT2b) receptor,1545,3,development
+CHEMBL1841|IC50,CHEMBL1841,Tyrosine-protein kinase FYN,155,3,development
+CHEMBL1844|IC50,CHEMBL1844,Macrophage colony stimulating factor receptor,733,3,development
+CHEMBL1845|IC50,CHEMBL1845,Sodium channel protein type I alpha subunit,85,3,development
+CHEMBL1850|Ki,CHEMBL1850,Dopamine D5 receptor,437,3,development
+CHEMBL1853|IC50,CHEMBL1853,Somatostatin receptor 4,331,2,development
+CHEMBL1853|Ki,CHEMBL1853,Somatostatin receptor 4,104,2,development
+CHEMBL1855|IC50,CHEMBL1855,Gonadotropin-releasing hormone receptor,1750,2,development
+CHEMBL1855|Ki,CHEMBL1855,Gonadotropin-releasing hormone receptor,770,2,development
+CHEMBL1856|IC50,CHEMBL1856,Steroid 5-alpha-reductase 2,315,3,development
+CHEMBL1859|IC50,CHEMBL1859,Voltage-gated T-type calcium channel alpha-1H subunit,672,3,development
+CHEMBL1865|IC50,CHEMBL1865,Histone deacetylase 6,3433,3,development
+CHEMBL1865|Ki,CHEMBL1865,Histone deacetylase 6,137,3,development
+CHEMBL1871|IC50,CHEMBL1871,Androgen Receptor,1893,3,development
+CHEMBL1871|Ki,CHEMBL1871,Androgen Receptor,1322,2,development
+CHEMBL1873|IC50,CHEMBL1873,Tissue-type plasminogen activator,103,2,development
+CHEMBL1873|Ki,CHEMBL1873,Tissue-type plasminogen activator,148,2,development
+CHEMBL1875|IC50,CHEMBL1875,Serotonin 4 (5-HT4) receptor,92,2,development
+CHEMBL1875|Ki,CHEMBL1875,Serotonin 4 (5-HT4) receptor,692,2,development
+CHEMBL1878|IC50,CHEMBL1878,Calcium sensing receptor,171,3,development
+CHEMBL1881|IC50,CHEMBL1881,Prostanoid EP2 receptor,225,3,development
+CHEMBL1881|Ki,CHEMBL1881,Prostanoid EP2 receptor,276,3,development
+CHEMBL1898|Ki,CHEMBL1898,Serotonin 1b (5-HT1b) receptor,747,2,development
+CHEMBL1901|IC50,CHEMBL1901,Cholecystokinin A receptor,496,2,development
+CHEMBL1901|Ki,CHEMBL1901,Cholecystokinin A receptor,276,2,development
+CHEMBL1902|IC50,CHEMBL1902,FK506-binding protein 1A,210,3,development
+CHEMBL1902|Ki,CHEMBL1902,FK506-binding protein 1A,293,3,development
+CHEMBL1904|IC50,CHEMBL1904,Glutamate [NMDA] receptor subunit epsilon 2,65,2,development
+CHEMBL1904|Ki,CHEMBL1904,Glutamate [NMDA] receptor subunit epsilon 2,152,2,development
+CHEMBL1908|IC50,CHEMBL1908,Cytochrome P450 11B1,1698,3,development
+CHEMBL1908389|IC50,CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,91,2,development
+CHEMBL1908389|Ki,CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,113,2,development
+CHEMBL1913|IC50,CHEMBL1913,Platelet-derived growth factor receptor beta,1132,3,development
+CHEMBL1914|IC50,CHEMBL1914,Butyrylcholinesterase,3858,3,development
+CHEMBL1914|Ki,CHEMBL1914,Butyrylcholinesterase,483,3,development
+CHEMBL1914272|IC50,CHEMBL1914272,Scavenger receptor class B member 1,108,2,development
+CHEMBL1916|Ki,CHEMBL1916,Alpha-2c adrenergic receptor,819,3,development
+CHEMBL1917|IC50,CHEMBL1917,Somatostatin receptor 1,343,2,development
+CHEMBL1917|Ki,CHEMBL1917,Somatostatin receptor 1,88,2,development
+CHEMBL1918|Ki,CHEMBL1918,Glutamate receptor ionotropic kainate 1,154,3,development
+CHEMBL1919|IC50,CHEMBL1919,Voltage-gated calcium channel alpha2/delta subunit 1,250,2,development
+CHEMBL1921|IC50,CHEMBL1921,Vasopressin V1b receptor,170,2,development
+CHEMBL1921|Ki,CHEMBL1921,Vasopressin V1b receptor,221,2,development
+CHEMBL1926488|Ki,CHEMBL1926488,Protoporphyrinogen oxidase,350,2,development
+CHEMBL1929|IC50,CHEMBL1929,Xanthine dehydrogenase,351,3,development
+CHEMBL1932895|IC50,CHEMBL1932895,Natural resistance-associated macrophage protein 2,78,2,development
+CHEMBL1936|IC50,CHEMBL1936,Stem cell growth factor receptor,1243,3,development
+CHEMBL1937|IC50,CHEMBL1937,Histone deacetylase 2,1835,3,development
+CHEMBL1937|Ki,CHEMBL1937,Histone deacetylase 2,137,3,development
+CHEMBL1938211|IC50,CHEMBL1938211,Lysine-specific demethylase 6B,171,2,development
+CHEMBL1940|IC50,CHEMBL1940,Voltage-gated L-type calcium channel alpha-1C subunit,136,3,development
+CHEMBL1941|IC50,CHEMBL1941,Histamine H2 receptor,111,3,development
+CHEMBL1941|Ki,CHEMBL1941,Histamine H2 receptor,189,3,development
+CHEMBL1942|Ki,CHEMBL1942,Alpha-2b adrenergic receptor,599,3,development
+CHEMBL1944|IC50,CHEMBL1944,Neprilysin,118,2,development
+CHEMBL1944|Ki,CHEMBL1944,Neprilysin,184,3,development
+CHEMBL1945|Ki,CHEMBL1945,Melatonin receptor 1A,1210,3,development
+CHEMBL1946|IC50,CHEMBL1946,Melatonin receptor 1B,89,2,development
+CHEMBL1946|Ki,CHEMBL1946,Melatonin receptor 1B,1256,3,development
+CHEMBL1951|IC50,CHEMBL1951,Monoamine oxidase A,3574,3,development
+CHEMBL1951|Ki,CHEMBL1951,Monoamine oxidase A,567,3,development
+CHEMBL1952|IC50,CHEMBL1952,Thymidylate synthase,403,3,development
+CHEMBL1952|Ki,CHEMBL1952,Thymidylate synthase,205,3,development
+CHEMBL1957|IC50,CHEMBL1957,Insulin-like growth factor I receptor,2072,3,development
+CHEMBL1966|IC50,CHEMBL1966,Dihydroorotate dehydrogenase,893,3,development
+CHEMBL1966|Ki,CHEMBL1966,Dihydroorotate dehydrogenase,182,2,development
+CHEMBL1973|IC50,CHEMBL1973,Tyrosinase,102,3,development
+CHEMBL1974|IC50,CHEMBL1974,Tyrosine-protein kinase receptor FLT3,2020,3,development
+CHEMBL1974|Ki,CHEMBL1974,Tyrosine-protein kinase receptor FLT3,104,2,development
+CHEMBL1977|IC50,CHEMBL1977,Vitamin D receptor,529,3,development
+CHEMBL1978|IC50,CHEMBL1978,Cytochrome P450 19A1,3033,3,development
+CHEMBL1978|Ki,CHEMBL1978,Cytochrome P450 19A1,660,3,development
+CHEMBL1980|IC50,CHEMBL1980,Sodium channel protein type V alpha subunit,911,3,development
+CHEMBL1983|Ki,CHEMBL1983,Serotonin 1d (5-HT1d) receptor,841,2,development
+CHEMBL1987|IC50,CHEMBL1987,Prostanoid FP receptor,83,2,development
+CHEMBL1995|IC50,CHEMBL1995,Prostanoid IP receptor,148,3,development
+CHEMBL1995|Ki,CHEMBL1995,Prostanoid IP receptor,222,3,development
+CHEMBL1997|IC50,CHEMBL1997,Equilibrative nucleoside transporter 1,89,2,development
+CHEMBL1997|Ki,CHEMBL1997,Equilibrative nucleoside transporter 1,333,2,development
+CHEMBL2000|IC50,CHEMBL2000,Plasma kallikrein,153,3,development
+CHEMBL2000|Ki,CHEMBL2000,Plasma kallikrein,310,3,development
+CHEMBL2001|IC50,CHEMBL2001,Purinergic receptor P2Y12,906,3,development
+CHEMBL2001|Ki,CHEMBL2001,Purinergic receptor P2Y12,1330,2,development
+CHEMBL2002|IC50,CHEMBL2002,Inosine-5'-monophosphate dehydrogenase 2,307,2,development
+CHEMBL2002|Ki,CHEMBL2002,Inosine-5'-monophosphate dehydrogenase 2,246,2,development
+CHEMBL2007625|IC50,CHEMBL2007625,Isocitrate dehydrogenase [NADP] cytoplasmic,263,3,development
+CHEMBL2007625|Ki,CHEMBL2007625,Isocitrate dehydrogenase [NADP] cytoplasmic,202,2,development
+CHEMBL2009|IC50,CHEMBL2009,"Glutamate receptor ionotropic, AMPA 1",80,2,development
+CHEMBL2010631|IC50,CHEMBL2010631,C-X-C chemokine receptor type 7,185,3,development
+CHEMBL2010631|Ki,CHEMBL2010631,C-X-C chemokine receptor type 7,222,3,development
+CHEMBL2014|IC50,CHEMBL2014,Nociceptin receptor,709,2,development
+CHEMBL2014|Ki,CHEMBL2014,Nociceptin receptor,1833,2,development
+CHEMBL2016|IC50,CHEMBL2016,Coagulation factor IX,72,3,development
+CHEMBL2016|Ki,CHEMBL2016,Coagulation factor IX,548,2,development
+CHEMBL2023|IC50,CHEMBL2023,Catechol O-methyltransferase,161,2,development
+CHEMBL2027|IC50,CHEMBL2027,Niemann-Pick C1-like protein 1,208,2,development
+CHEMBL2028|IC50,CHEMBL2028,Somatostatin receptor 3,757,2,development
+CHEMBL2028|Ki,CHEMBL2028,Somatostatin receptor 3,218,2,development
+CHEMBL2029197|IC50,CHEMBL2029197,Rap guanine nucleotide exchange factor 3,119,3,development
+CHEMBL2039|IC50,CHEMBL2039,Monoamine oxidase B,5499,3,development
+CHEMBL2039|Ki,CHEMBL2039,Monoamine oxidase B,600,3,development
+CHEMBL204|IC50,CHEMBL204,Thrombin,1385,3,development
+CHEMBL204|Ki,CHEMBL204,Thrombin,2389,3,development
+CHEMBL2040705|IC50,CHEMBL2040705,Chondroitin sulfate N-acetylgalactosaminyltransferase 1,66,2,development
+CHEMBL2041|IC50,CHEMBL2041,Tyrosine-protein kinase receptor RET,828,3,development
+CHEMBL2046259|IC50,CHEMBL2046259,"Kynurenine/alpha-aminoadipate aminotransferase, mitochondrial",66,2,development
+CHEMBL2047|IC50,CHEMBL2047,Bile acid receptor FXR,488,3,development
+CHEMBL2049|IC50,CHEMBL2049,Oxytocin receptor,76,2,development
+CHEMBL2049|Ki,CHEMBL2049,Oxytocin receptor,591,3,development
+CHEMBL205|IC50,CHEMBL205,Carbonic anhydrase II,773,3,development
+CHEMBL205|Ki,CHEMBL205,Carbonic anhydrase II,12439,3,development
+CHEMBL2052031|IC50,CHEMBL2052031,Peptidyl-prolyl cis-trans isomerase FKBP5,92,2,development
+CHEMBL2052031|Ki,CHEMBL2052031,Peptidyl-prolyl cis-trans isomerase FKBP5,158,3,development
+CHEMBL2056|IC50,CHEMBL2056,Dopamine D1 receptor,67,2,development
+CHEMBL2056|Ki,CHEMBL2056,Dopamine D1 receptor,1373,3,development
+CHEMBL206|IC50,CHEMBL206,Estrogen receptor alpha,3273,3,development
+CHEMBL206|Ki,CHEMBL206,Estrogen receptor alpha,446,3,development
+CHEMBL2060|IC50,CHEMBL2060,Lipoprotein lipase,104,2,development
+CHEMBL2061|IC50,CHEMBL2061,Retinoid X receptor alpha,169,2,development
+CHEMBL2061|Ki,CHEMBL2061,Retinoid X receptor alpha,64,2,development
+CHEMBL2069156|IC50,CHEMBL2069156,Kelch-like ECH-associated protein 1,85,3,development
+CHEMBL2074|IC50,CHEMBL2074,Maltase-glucoamylase,98,2,development
+CHEMBL208|IC50,CHEMBL208,Progesterone receptor,1105,3,development
+CHEMBL208|Ki,CHEMBL208,Progesterone receptor,570,2,development
+CHEMBL2083|IC50,CHEMBL2083,Fatty acid binding protein adipocyte,220,2,development
+CHEMBL2083|Ki,CHEMBL2083,Fatty acid binding protein adipocyte,103,2,development
+CHEMBL2088|Ki,CHEMBL2088,Carboxypeptidase A1,67,2,development
+CHEMBL210|IC50,CHEMBL210,Beta-2 adrenergic receptor,129,2,development
+CHEMBL210|Ki,CHEMBL210,Beta-2 adrenergic receptor,923,3,development
+CHEMBL2107|IC50,CHEMBL2107,C-X-C chemokine receptor type 4,678,3,development
+CHEMBL211|IC50,CHEMBL211,Muscarinic acetylcholine receptor M2,356,3,development
+CHEMBL211|Ki,CHEMBL211,Muscarinic acetylcholine receptor M2,1417,3,development
+CHEMBL2123|IC50,CHEMBL2123,Pyrimidinergic receptor P2Y4,110,2,development
+CHEMBL214|IC50,CHEMBL214,Serotonin 1a (5-HT1a) receptor,228,3,development
+CHEMBL214|Ki,CHEMBL214,Serotonin 1a (5-HT1a) receptor,5131,3,development
+CHEMBL2145|IC50,CHEMBL2145,Kynurenine 3-monooxygenase,540,3,development
+CHEMBL2146302|IC50,CHEMBL2146302,"Glutaminase kidney isoform, mitochondrial",211,3,development
+CHEMBL2147|IC50,CHEMBL2147,Serine/threonine-protein kinase PIM1,1763,3,development
+CHEMBL2147|Ki,CHEMBL2147,Serine/threonine-protein kinase PIM1,394,3,development
+CHEMBL2148|IC50,CHEMBL2148,Tyrosine-protein kinase JAK3,1901,3,development
+CHEMBL2157850|IC50,CHEMBL2157850,Ubiquitin carboxyl-terminal hydrolase 7,166,3,development
+CHEMBL2163176|IC50,CHEMBL2163176,Lysine-specific demethylase 5C,237,3,development
+CHEMBL2163182|IC50,CHEMBL2163182,NAD-dependent protein deacetylase sirtuin-6,68,2,development
+CHEMBL2163183|IC50,CHEMBL2163183,"NAD-dependent protein deacylase sirtuin-5, mitochondrial",186,3,development
+CHEMBL2169716|IC50,CHEMBL2169716,N-lysine methyltransferase SMYD2,92,3,development
+CHEMBL2169736|IC50,CHEMBL2169736,Tyrosyl-DNA phosphodiesterase 2,327,3,development
+CHEMBL217|IC50,CHEMBL217,Dopamine D2 receptor,445,3,development
+CHEMBL217|Ki,CHEMBL217,Dopamine D2 receptor,9179,3,development
+CHEMBL2176774|IC50,CHEMBL2176774,Bromodomain-containing protein 1,202,3,development
+CHEMBL2176777|IC50,CHEMBL2176777,Poly [ADP-ribose] polymerase 14,194,3,development
+CHEMBL2179|IC50,CHEMBL2179,Beta-glucocerebrosidase,450,3,development
+CHEMBL2179|Ki,CHEMBL2179,Beta-glucocerebrosidase,163,3,development
+CHEMBL218|IC50,CHEMBL218,Cannabinoid CB1 receptor,1653,3,development
+CHEMBL218|Ki,CHEMBL218,Cannabinoid CB1 receptor,5216,3,development
+CHEMBL2189117|IC50,CHEMBL2189117,Polycomb protein EED,363,3,development
+CHEMBL2189117|Ki,CHEMBL2189117,Polycomb protein EED,117,3,development
+CHEMBL2189121|IC50,CHEMBL2189121,GTPase KRas,106,3,development
+CHEMBL2189127|IC50,CHEMBL2189127,Monoacylglycerol lipase ABHD6,129,3,development
+CHEMBL219|IC50,CHEMBL219,Dopamine D4 receptor,150,3,development
+CHEMBL219|Ki,CHEMBL219,Dopamine D4 receptor,2676,3,development
+CHEMBL220|IC50,CHEMBL220,Acetylcholinesterase,6502,3,development
+CHEMBL220|Ki,CHEMBL220,Acetylcholinesterase,935,3,development
+CHEMBL2203|Ki,CHEMBL2203,Motilin receptor,144,2,development
+CHEMBL2208|IC50,CHEMBL2208,MAP kinase-activated protein kinase 2,1052,2,development
+CHEMBL222|IC50,CHEMBL222,Norepinephrine transporter,3265,3,development
+CHEMBL222|Ki,CHEMBL222,Norepinephrine transporter,2543,3,development
+CHEMBL2231|IC50,CHEMBL2231,Cytochrome P450 1A1,106,3,development
+CHEMBL2243|IC50,CHEMBL2243,Anandamide amidohydrolase,2268,3,development
+CHEMBL2243|Ki,CHEMBL2243,Anandamide amidohydrolase,284,2,development
+CHEMBL2249|IC50,CHEMBL2249,Lysyl oxidase,69,2,development
+CHEMBL225|IC50,CHEMBL225,Serotonin 2c (5-HT2c) receptor,1025,2,development
+CHEMBL225|Ki,CHEMBL225,Serotonin 2c (5-HT2c) receptor,2548,3,development
+CHEMBL2250|IC50,CHEMBL2250,Tyrosine-protein kinase BLK,79,3,development
+CHEMBL2252|IC50,CHEMBL2252,Dipeptidyl peptidase I,308,2,development
+CHEMBL226|IC50,CHEMBL226,Adenosine A1 receptor,133,3,development
+CHEMBL226|Ki,CHEMBL226,Adenosine A1 receptor,7047,3,development
+CHEMBL2265|Ki,CHEMBL2265,Acyl coenzyme A:cholesterol acyltransferase,476,3,development
+CHEMBL227|IC50,CHEMBL227,Type-1 angiotensin II receptor,665,2,development
+CHEMBL227|Ki,CHEMBL227,Type-1 angiotensin II receptor,101,2,development
+CHEMBL2274|IC50,CHEMBL2274,Sphingosine 1-phosphate receptor Edg-8,306,2,development
+CHEMBL2276|IC50,CHEMBL2276,c-Jun N-terminal kinase 1,1016,3,development
+CHEMBL228|IC50,CHEMBL228,Serotonin transporter,4320,3,development
+CHEMBL228|Ki,CHEMBL228,Serotonin transporter,3762,3,development
+CHEMBL2285|IC50,CHEMBL2285,ADAMTS5,504,3,development
+CHEMBL2288|IC50,CHEMBL2288,Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1,243,3,development
+CHEMBL2288|Ki,CHEMBL2288,Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1,169,2,development
+CHEMBL2292|IC50,CHEMBL2292,Dual-specificity tyrosine-phosphorylation regulated kinase 1A,1114,3,development
+CHEMBL2309|IC50,CHEMBL2309,Voltage-gated potassium channel subunit Kv1.1,273,3,development
+CHEMBL231|IC50,CHEMBL231,Histamine H1 receptor,162,3,development
+CHEMBL231|Ki,CHEMBL231,Histamine H1 receptor,1158,3,development
+CHEMBL2321613|IC50,CHEMBL2321613,Potassium channel subfamily K member 3,128,2,development
+CHEMBL2321630|IC50,CHEMBL2321630,"Alpha-1,6-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase",133,2,development
+CHEMBL2327|IC50,CHEMBL2327,Neurokinin 2 receptor,100,3,development
+CHEMBL2327|Ki,CHEMBL2327,Neurokinin 2 receptor,720,3,development
+CHEMBL2334|IC50,CHEMBL2334,Caspase-3,1479,3,development
+CHEMBL2335|IC50,CHEMBL2335,Lysosomal Pro-X carboxypeptidase,718,2,development
+CHEMBL2337|IC50,CHEMBL2337,Glycine transporter 1,697,2,development
+CHEMBL2337|Ki,CHEMBL2337,Glycine transporter 1,119,2,development
+CHEMBL2343|IC50,CHEMBL2343,Serine/threonine-protein kinase Sgk1,315,3,development
+CHEMBL2345|IC50,CHEMBL2345,Ribosomal protein S6 kinase alpha 3,266,3,development
+CHEMBL236|IC50,CHEMBL236,Delta opioid receptor,546,3,development
+CHEMBL236|Ki,CHEMBL236,Delta opioid receptor,3956,3,development
+CHEMBL2360|Ki,CHEMBL2360,Hypoxanthine-guanine phosphoribosyltransferase,239,3,development
+CHEMBL2373|IC50,CHEMBL2373,C5a anaphylatoxin chemotactic receptor,140,2,development
+CHEMBL238|IC50,CHEMBL238,Dopamine transporter,2253,3,development
+CHEMBL238|Ki,CHEMBL238,Dopamine transporter,2318,3,development
+CHEMBL2390810|IC50,CHEMBL2390810,Microtubule-associated protein 2,219,3,development
+CHEMBL240|IC50,CHEMBL240,HERG,13324,3,development
+CHEMBL240|Ki,CHEMBL240,HERG,2303,3,development
+CHEMBL2409|IC50,CHEMBL2409,Epoxide hydratase,3256,3,development
+CHEMBL2409|Ki,CHEMBL2409,Epoxide hydratase,96,2,development
+CHEMBL241|IC50,CHEMBL241,Phosphodiesterase 3A,415,3,development
+CHEMBL241|Ki,CHEMBL241,Phosphodiesterase 3A,81,2,development
+CHEMBL2414|IC50,CHEMBL2414,C-C chemokine receptor type 4,300,3,development
+CHEMBL2414|Ki,CHEMBL2414,C-C chemokine receptor type 4,128,2,development
+CHEMBL2417347|IC50,CHEMBL2417347,Short transient receptor potential channel 6,65,2,development
+CHEMBL242|IC50,CHEMBL242,Estrogen receptor beta,2235,3,development
+CHEMBL242|Ki,CHEMBL242,Estrogen receptor beta,355,2,development
+CHEMBL2424|IC50,CHEMBL2424,Glyoxalase I,68,3,development
+CHEMBL2424|Ki,CHEMBL2424,Glyoxalase I,97,2,development
+CHEMBL2429708|IC50,CHEMBL2429708,Poly [ADP-ribose] polymerase 10,250,3,development
+CHEMBL2431|IC50,CHEMBL2431,Serine/threonine-protein kinase AKT2,466,3,development
+CHEMBL2434|IC50,CHEMBL2434,Interleukin-8 receptor B,942,3,development
+CHEMBL2434|Ki,CHEMBL2434,Interleukin-8 receptor B,296,2,development
+CHEMBL2439|IC50,CHEMBL2439,Myeloperoxidase,352,3,development
+CHEMBL2439944|IC50,CHEMBL2439944,2-acylglycerol O-acyltransferase 2,108,2,development
+CHEMBL244|IC50,CHEMBL244,Coagulation factor X,2036,3,development
+CHEMBL244|Ki,CHEMBL244,Coagulation factor X,3528,3,development
+CHEMBL2447|IC50,CHEMBL2447,Deoxycytidine kinase,246,2,development
+CHEMBL2473|IC50,CHEMBL2473,Presenilin 1,133,2,development
+CHEMBL2478|IC50,CHEMBL2478,Salivary alpha-amylase,68,2,development
+CHEMBL2487|IC50,CHEMBL2487,Beta amyloid A4 protein,1054,3,development
+CHEMBL2487|Ki,CHEMBL2487,Beta amyloid A4 protein,539,3,development
+CHEMBL249|IC50,CHEMBL249,Neurokinin 1 receptor,1381,2,development
+CHEMBL249|Ki,CHEMBL249,Neurokinin 1 receptor,887,3,development
+CHEMBL251|IC50,CHEMBL251,Adenosine A2a receptor,157,3,development
+CHEMBL251|Ki,CHEMBL251,Adenosine A2a receptor,7902,3,development
+CHEMBL2518|IC50,CHEMBL2518,AICAR transformylase,69,3,development
+CHEMBL252|IC50,CHEMBL252,Endothelin receptor ET-A,236,3,development
+CHEMBL2527|IC50,CHEMBL2527,Serine/threonine-protein kinase Chk2,294,3,development
+CHEMBL2534|IC50,CHEMBL2534,3-phosphoinositide dependent protein kinase-1,396,3,development
+CHEMBL2535|IC50,CHEMBL2535,Glucose transporter,144,3,development
+CHEMBL2536|IC50,CHEMBL2536,Phospholipase D1,343,3,development
+CHEMBL254|IC50,CHEMBL254,Phosphodiesterase 4A,606,3,development
+CHEMBL254|Ki,CHEMBL254,Phosphodiesterase 4A,184,2,development
+CHEMBL255|IC50,CHEMBL255,Adenosine A2b receptor,267,3,development
+CHEMBL255|Ki,CHEMBL255,Adenosine A2b receptor,2988,3,development
+CHEMBL2552|Ki,CHEMBL2552,Carboxypeptidase B,102,2,development
+CHEMBL2568|IC50,CHEMBL2568,Liver glycogen phosphorylase,1084,2,development
+CHEMBL2569|IC50,CHEMBL2569,Microsomal triglyceride transfer protein large subunit,124,2,development
+CHEMBL2599|IC50,CHEMBL2599,Tyrosine-protein kinase SYK,1276,3,development
+CHEMBL260|IC50,CHEMBL260,MAP kinase p38 alpha,4782,3,development
+CHEMBL260|Ki,CHEMBL260,MAP kinase p38 alpha,226,2,development
+CHEMBL2608|IC50,CHEMBL2608,Lysosomal alpha-glucosidase,64,3,development
+CHEMBL261|IC50,CHEMBL261,Carbonic anhydrase I,459,3,development
+CHEMBL261|Ki,CHEMBL261,Carbonic anhydrase I,11074,3,development
+CHEMBL2611|Ki,CHEMBL2611,Furin,574,3,development
+CHEMBL2617|Ki,CHEMBL2617,Tryptase beta-1,307,2,development
+CHEMBL2637|IC50,CHEMBL2637,c-Jun N-terminal kinase 3,706,3,development
+CHEMBL264|IC50,CHEMBL264,Histamine H3 receptor,174,3,development
+CHEMBL264|Ki,CHEMBL264,Histamine H3 receptor,5606,3,development
+CHEMBL2664|IC50,CHEMBL2664,Adenosylhomocysteinase,257,2,development
+CHEMBL267|IC50,CHEMBL267,Tyrosine-protein kinase SRC,1788,3,development
+CHEMBL267|Ki,CHEMBL267,Tyrosine-protein kinase SRC,653,3,development
+CHEMBL2689|IC50,CHEMBL2689,Macrophage-stimulating protein receptor,120,3,development
+CHEMBL2693|IC50,CHEMBL2693,Cystinyl aminopeptidase,172,3,development
+CHEMBL2693|Ki,CHEMBL2693,Cystinyl aminopeptidase,278,3,development
+CHEMBL2695|IC50,CHEMBL2695,Focal adhesion kinase 1,932,3,development
+CHEMBL2706|IC50,CHEMBL2706,Receptor-type tyrosine-protein phosphatase beta,96,3,development
+CHEMBL2708|IC50,CHEMBL2708,Mitogen-activated protein kinase kinase kinase 11,73,2,development
+CHEMBL2717|IC50,CHEMBL2717,Phosphodiesterase 11A,143,3,development
+CHEMBL2721|IC50,CHEMBL2721,Excitatory amino acid transporter 3,282,2,development
+CHEMBL2726|IC50,CHEMBL2726,Sialidase 1,101,3,development
+CHEMBL2728|IC50,CHEMBL2728,Beta-glucuronidase,187,2,development
+CHEMBL2730|IC50,CHEMBL2730,Protein-glutamine gamma-glutamyltransferase,549,3,development
+CHEMBL2730|Ki,CHEMBL2730,Protein-glutamine gamma-glutamyltransferase,183,3,development
+CHEMBL2734|IC50,CHEMBL2734,Phospholipase D2,267,3,development
+CHEMBL2738|IC50,CHEMBL2738,Acrosin,385,2,development
+CHEMBL275|IC50,CHEMBL275,Phosphodiesterase 4B,2104,3,development
+CHEMBL2755|IC50,CHEMBL2755,Glutathione reductase,86,2,development
+CHEMBL2758|IC50,CHEMBL2758,Mannose-6-phosphate isomerase,102,2,development
+CHEMBL2778|IC50,CHEMBL2778,Ileal bile acid transporter,320,2,development
+CHEMBL2778|Ki,CHEMBL2778,Ileal bile acid transporter,69,2,development
+CHEMBL278|IC50,CHEMBL278,Integrin alpha-4,374,2,development
+CHEMBL2781|IC50,CHEMBL2781,Sodium/hydrogen exchanger 1,532,3,development
+CHEMBL2789|IC50,CHEMBL2789,Estradiol 17-beta-dehydrogenase 2,912,3,development
+CHEMBL279|IC50,CHEMBL279,Vascular endothelial growth factor receptor 2,7835,3,development
+CHEMBL279|Ki,CHEMBL279,Vascular endothelial growth factor receptor 2,100,3,development
+CHEMBL2808|IC50,CHEMBL2808,LXR-alpha,807,2,development
+CHEMBL2810|IC50,CHEMBL2810,Protein-glutamine gamma-glutamyltransferase K,148,2,development
+CHEMBL2815|IC50,CHEMBL2815,Nerve growth factor receptor Trk-A,553,3,development
+CHEMBL2820|IC50,CHEMBL2820,Coagulation factor XI,200,3,development
+CHEMBL2820|Ki,CHEMBL2820,Coagulation factor XI,755,3,development
+CHEMBL2821|IC50,CHEMBL2821,Coagulation factor XII,93,2,development
+CHEMBL2821|Ki,CHEMBL2821,Coagulation factor XII,166,3,development
+CHEMBL2828|IC50,CHEMBL2828,Casein kinase I delta,305,2,development
+CHEMBL283|IC50,CHEMBL283,Matrix metalloproteinase 3,647,3,development
+CHEMBL283|Ki,CHEMBL283,Matrix metalloproteinase 3,299,2,development
+CHEMBL2835|IC50,CHEMBL2835,Tyrosine-protein kinase JAK1,1486,3,development
+CHEMBL2835|Ki,CHEMBL2835,Tyrosine-protein kinase JAK1,223,3,development
+CHEMBL286|IC50,CHEMBL286,Renin,3296,3,development
+CHEMBL2872|IC50,CHEMBL2872,Mitogen-activated protein kinase kinase kinase 9,77,2,development
+CHEMBL288|IC50,CHEMBL288,Phosphodiesterase 4D,1338,3,development
+CHEMBL288|Ki,CHEMBL288,Phosphodiesterase 4D,182,2,development
+CHEMBL2885|Ki,CHEMBL2885,Carbonic anhydrase III,382,3,development
+CHEMBL2888|IC50,CHEMBL2888,Metabotropic glutamate receptor 3,90,3,development
+CHEMBL2888|Ki,CHEMBL2888,Metabotropic glutamate receptor 3,103,3,development
+CHEMBL290|IC50,CHEMBL290,Phosphodiesterase 3B,134,2,development
+CHEMBL291|IC50,CHEMBL291,Phosphodiesterase 4C,195,3,development
+CHEMBL2938|IC50,CHEMBL2938,Protein kinase C gamma,96,3,development
+CHEMBL2951|Ki,CHEMBL2951,Subtilisin/kexin type 6,271,3,development
+CHEMBL2959|IC50,CHEMBL2959,Tyrosine-protein kinase ITK/TSK,554,3,development
+CHEMBL2959|Ki,CHEMBL2959,Tyrosine-protein kinase ITK/TSK,261,3,development
+CHEMBL2973|IC50,CHEMBL2973,Rho-associated protein kinase 2,1356,3,development
+CHEMBL2973|Ki,CHEMBL2973,Rho-associated protein kinase 2,102,2,development
+CHEMBL299|IC50,CHEMBL299,Protein kinase C alpha,341,3,development
+CHEMBL299|Ki,CHEMBL299,Protein kinase C alpha,486,3,development
+CHEMBL2996|IC50,CHEMBL2996,Protein kinase C delta,223,3,development
+CHEMBL2996|Ki,CHEMBL2996,Protein kinase C delta,158,2,development
+CHEMBL3004|IC50,CHEMBL3004,Multidrug resistance-associated protein 1,248,3,development
+CHEMBL3009|IC50,CHEMBL3009,Receptor protein-tyrosine kinase erbB-4,234,3,development
+CHEMBL3012|IC50,CHEMBL3012,Phosphodiesterase 7A,818,3,development
+CHEMBL3018|Ki,CHEMBL3018,Matriptase,509,3,development
+CHEMBL3024|IC50,CHEMBL3024,Serine/threonine-protein kinase PLK1,577,3,development
+CHEMBL3028|IC50,CHEMBL3028,Hypoxia-inducible factor prolyl hydroxylase 1,118,3,development
+CHEMBL3046|IC50,CHEMBL3046,Sialidase 3,138,3,development
+CHEMBL3055|IC50,CHEMBL3055,Cyclin-dependent kinase 7,85,3,development
+CHEMBL3060|IC50,CHEMBL3060,Glycine transporter 2,110,2,development
+CHEMBL308|IC50,CHEMBL308,Cyclin-dependent kinase 1,376,3,development
+CHEMBL3085|IC50,CHEMBL3085,Excitatory amino acid transporter 1,409,2,development
+CHEMBL3091268|IC50,CHEMBL3091268,Nuclear receptor ROR-beta,130,2,development
+CHEMBL3105|IC50,CHEMBL3105,Poly [ADP-ribose] polymerase-1,2644,3,development
+CHEMBL3105|Ki,CHEMBL3105,Poly [ADP-ribose] polymerase-1,257,2,development
+CHEMBL3108638|IC50,CHEMBL3108638,Transcription intermediary factor 1-alpha,125,3,development
+CHEMBL3108639|IC50,CHEMBL3108639,Cat eye syndrome critical region protein 2,67,3,development
+CHEMBL3108640|IC50,CHEMBL3108640,Bromodomain-containing protein 9,203,3,development
+CHEMBL3112376|IC50,CHEMBL3112376,Alpha-ketoglutarate-dependent dioxygenase alkB homolog 3,76,2,development
+CHEMBL3112379|IC50,CHEMBL3112379,Phosphatidylcholine:ceramide cholinephosphotransferase 2,89,3,development
+CHEMBL3116|IC50,CHEMBL3116,Cyclin-dependent kinase 9,112,3,development
+CHEMBL3119|IC50,CHEMBL3119,Transient receptor potential cation channel subfamily V member 4,374,3,development
+CHEMBL3142|IC50,CHEMBL3142,DNA-dependent protein kinase,792,3,development
+CHEMBL3155|IC50,CHEMBL3155,Serotonin 7 (5-HT7) receptor,438,3,development
+CHEMBL3155|Ki,CHEMBL3155,Serotonin 7 (5-HT7) receptor,3313,3,development
+CHEMBL3157|IC50,CHEMBL3157,Bradykinin B2 receptor,122,2,development
+CHEMBL3157|Ki,CHEMBL3157,Bradykinin B2 receptor,308,2,development
+CHEMBL3161|IC50,CHEMBL3161,Leukocyte adhesion molecule-1,64,2,development
+CHEMBL3166|IC50,CHEMBL3166,Protein-tyrosine phosphatase 1C,261,3,development
+CHEMBL3180|IC50,CHEMBL3180,Carboxylesterase 2,115,2,development
+CHEMBL3180|Ki,CHEMBL3180,Carboxylesterase 2,282,3,development
+CHEMBL3181|IC50,CHEMBL3181,Estradiol 17-beta-dehydrogenase 1,1031,3,development
+CHEMBL3192|IC50,CHEMBL3192,Histone deacetylase 8,2100,3,development
+CHEMBL3192|Ki,CHEMBL3192,Histone deacetylase 8,134,3,development
+CHEMBL3200|IC50,CHEMBL3200,Sialidase 2,181,3,development
+CHEMBL3201|Ki,CHEMBL3201,Aryl hydrocarbon receptor,70,2,development
+CHEMBL3202|IC50,CHEMBL3202,Prolyl endopeptidase,470,3,development
+CHEMBL3202|Ki,CHEMBL3202,Prolyl endopeptidase,98,2,development
+CHEMBL3218|IC50,CHEMBL3218,CD22,74,2,development
+CHEMBL3231|IC50,CHEMBL3231,Rho-associated protein kinase 1,655,3,development
+CHEMBL3231|Ki,CHEMBL3231,Rho-associated protein kinase 1,125,2,development
+CHEMBL3234|IC50,CHEMBL3234,Tyrosine-protein kinase HCK,169,3,development
+CHEMBL3242|IC50,CHEMBL3242,Carbonic anhydrase XII,115,2,development
+CHEMBL3242|Ki,CHEMBL3242,Carbonic anhydrase XII,5651,3,development
+CHEMBL3243|IC50,CHEMBL3243,Leukocyte common antigen,81,3,development
+CHEMBL325|IC50,CHEMBL325,Histone deacetylase 1,5070,3,development
+CHEMBL325|Ki,CHEMBL325,Histone deacetylase 1,173,3,development
+CHEMBL3272|IC50,CHEMBL3272,Cathepsin L2,174,3,development
+CHEMBL3273|IC50,CHEMBL3273,Sodium/hydrogen exchanger 3,134,2,development
+CHEMBL3286061|IC50,CHEMBL3286061,Sphingosine-1-phosphate lyase 1,94,2,development
+CHEMBL331|IC50,CHEMBL331,Cyclin-dependent kinase 4,190,3,development
+CHEMBL3310|IC50,CHEMBL3310,Histone deacetylase 11,397,3,development
+CHEMBL3313832|IC50,CHEMBL3313832,Lysine-specific demethylase 4B,116,2,development
+CHEMBL3317335|IC50,CHEMBL3317335,Sodium-dependent proline transporter,100,2,development
+CHEMBL332|IC50,CHEMBL332,Matrix metalloproteinase-1,939,3,development
+CHEMBL332|Ki,CHEMBL332,Matrix metalloproteinase-1,279,2,development
+CHEMBL333|IC50,CHEMBL333,Matrix metalloproteinase-2,2575,3,development
+CHEMBL333|Ki,CHEMBL333,Matrix metalloproteinase-2,310,2,development
+CHEMBL3338|IC50,CHEMBL3338,Squalene synthetase,128,2,development
+CHEMBL3344|IC50,CHEMBL3344,Fatty acid binding protein muscle,73,2,development
+CHEMBL335|IC50,CHEMBL335,Protein-tyrosine phosphatase 1B,3410,3,development
+CHEMBL335|Ki,CHEMBL335,Protein-tyrosine phosphatase 1B,867,3,development
+CHEMBL3351190|Ki,CHEMBL3351190,Hepatocyte growth factor activator,98,2,development
+CHEMBL3371|IC50,CHEMBL3371,Serotonin 6 (5-HT6) receptor,401,3,development
+CHEMBL3371|Ki,CHEMBL3371,Serotonin 6 (5-HT6) receptor,4596,3,development
+CHEMBL3385|IC50,CHEMBL3385,MAP kinase ERK1,158,3,development
+CHEMBL3419|IC50,CHEMBL3419,Carboxypeptidase B2 isoform A,279,2,development
+CHEMBL3421524|IC50,CHEMBL3421524,"6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 1",67,2,development
+CHEMBL3426|Ki,CHEMBL3426,Serotonin 5a (5-HT5a) receptor,322,3,development
+CHEMBL3437|IC50,CHEMBL3437,"Amine oxidase, copper containing",305,3,development
+CHEMBL344|IC50,CHEMBL344,Melanin-concentrating hormone receptor 1,3339,3,development
+CHEMBL344|Ki,CHEMBL344,Melanin-concentrating hormone receptor 1,2056,3,development
+CHEMBL3473|IC50,CHEMBL3473,C-C chemokine receptor type 3,624,3,development
+CHEMBL3473|Ki,CHEMBL3473,C-C chemokine receptor type 3,709,2,development
+CHEMBL3474|IC50,CHEMBL3474,Phospholipase A2 group IIA,385,2,development
+CHEMBL3475|IC50,CHEMBL3475,Plasminogen activator inhibitor-1,180,2,development
+CHEMBL3476|IC50,CHEMBL3476,Inhibitor of nuclear factor kappa B kinase alpha subunit,224,3,development
+CHEMBL3476|Ki,CHEMBL3476,Inhibitor of nuclear factor kappa B kinase alpha subunit,73,3,development
+CHEMBL3492|IC50,CHEMBL3492,Proteasome Macropain subunit,242,3,development
+CHEMBL3510|Ki,CHEMBL3510,Carbonic anhydrase XIV,1184,3,development
+CHEMBL3514|IC50,CHEMBL3514,LDL-associated phospholipase A2,524,3,development
+CHEMBL3522|IC50,CHEMBL3522,Cytochrome P450 17A1,731,3,development
+CHEMBL3524|IC50,CHEMBL3524,Histone deacetylase 4,820,3,development
+CHEMBL3529|IC50,CHEMBL3529,Inhibitor of nuclear factor kappa B kinase epsilon subunit,154,3,development
+CHEMBL3535|IC50,CHEMBL3535,Phosphodiesterase 9A,223,2,development
+CHEMBL3553|IC50,CHEMBL3553,Tyrosine-protein kinase TYK2,710,3,development
+CHEMBL3553|Ki,CHEMBL3553,Tyrosine-protein kinase TYK2,226,3,development
+CHEMBL3568|IC50,CHEMBL3568,"Nitric-oxide synthase, brain",713,2,development
+CHEMBL3568|Ki,CHEMBL3568,"Nitric-oxide synthase, brain",153,3,development
+CHEMBL3572|IC50,CHEMBL3572,Cholesteryl ester transfer protein,1762,3,development
+CHEMBL3582|IC50,CHEMBL3582,Protein kinase C epsilon,168,3,development
+CHEMBL3582|Ki,CHEMBL3582,Protein kinase C epsilon,224,3,development
+CHEMBL3587|IC50,CHEMBL3587,Dual specificity mitogen-activated protein kinase kinase 1,731,3,development
+CHEMBL3590|IC50,CHEMBL3590,Hormone sensitive lipase,131,3,development
+CHEMBL3593|IC50,CHEMBL3593,Lanosterol synthase,107,2,development
+CHEMBL3594|IC50,CHEMBL3594,Carbonic anhydrase IX,349,3,development
+CHEMBL3594|Ki,CHEMBL3594,Carbonic anhydrase IX,7324,3,development
+CHEMBL3616|IC50,CHEMBL3616,Protein kinase C eta,106,3,development
+CHEMBL3616354|IC50,CHEMBL3616354,"Branched-chain-amino-acid aminotransferase, mitochondrial",254,2,development
+CHEMBL3623|IC50,CHEMBL3623,Quinone reductase 1),387,3,development
+CHEMBL3629|IC50,CHEMBL3629,Casein kinase II alpha,310,3,development
+CHEMBL3629|Ki,CHEMBL3629,Casein kinase II alpha,147,2,development
+CHEMBL3632452|IC50,CHEMBL3632452,Mucosa-associated lymphoid tissue lymphoma translocation protein 1,159,2,development
+CHEMBL3636|IC50,CHEMBL3636,Neuromedin B receptor,82,2,development
+CHEMBL3650|IC50,CHEMBL3650,Fibroblast growth factor receptor 1,1317,3,development
+CHEMBL3663|IC50,CHEMBL3663,Growth factor receptor-bound protein 2,66,2,development
+CHEMBL3687|IC50,CHEMBL3687,Arachidonate 12-lipoxygenase,244,2,development
+CHEMBL3691|IC50,CHEMBL3691,Autotaxin,845,3,development
+CHEMBL3691|Ki,CHEMBL3691,Autotaxin,124,3,development
+CHEMBL3708265|IC50,CHEMBL3708265,"7,8-dihydro-8-oxoguanine triphosphatase",113,3,development
+CHEMBL3710|IC50,CHEMBL3710,Prostanoid EP3 receptor,965,2,development
+CHEMBL3710|Ki,CHEMBL3710,Prostanoid EP3 receptor,222,2,development
+CHEMBL3712907|Ki,CHEMBL3712907,Transmembrane domain-containing protein TMIGD3,296,3,development
+CHEMBL3714029|IC50,CHEMBL3714029,Lysyl oxidase homolog 2,227,2,development
+CHEMBL3717|IC50,CHEMBL3717,Hepatocyte growth factor receptor,4833,3,development
+CHEMBL3717|Ki,CHEMBL3717,Hepatocyte growth factor receptor,244,2,development
+CHEMBL3729|Ki,CHEMBL3729,Carbonic anhydrase IV,1502,3,development
+CHEMBL3736|Ki,CHEMBL3736,Angiotensin-converting enzyme 2,65,2,development
+CHEMBL3746|IC50,CHEMBL3746,11-beta-hydroxysteroid dehydrogenase 2,328,3,development
+CHEMBL3759|IC50,CHEMBL3759,Histamine H4 receptor,64,2,development
+CHEMBL3759|Ki,CHEMBL3759,Histamine H4 receptor,2612,3,development
+CHEMBL3761|IC50,CHEMBL3761,Beta-glucosidase,206,2,development
+CHEMBL3764|IC50,CHEMBL3764,Urotensin II receptor,246,2,development
+CHEMBL3764|Ki,CHEMBL3764,Urotensin II receptor,546,2,development
+CHEMBL3769292|IC50,CHEMBL3769292,dCTP pyrophosphatase 1,355,3,development
+CHEMBL3772|IC50,CHEMBL3772,Metabotropic glutamate receptor 1,419,3,development
+CHEMBL3774295|IC50,CHEMBL3774295,Lysine-specific demethylase 5B,186,3,development
+CHEMBL3775|IC50,CHEMBL3775,Dual specificity phosphatase Cdc25A,380,3,development
+CHEMBL3776|IC50,CHEMBL3776,Caspase-8,292,3,development
+CHEMBL3784|IC50,CHEMBL3784,Histone acetyltransferase p300,237,3,development
+CHEMBL3785|IC50,CHEMBL3785,Hydroxycarboxylic acid receptor 2,520,3,development
+CHEMBL3785|Ki,CHEMBL3785,Hydroxycarboxylic acid receptor 2,88,2,development
+CHEMBL3788|IC50,CHEMBL3788,Serine/threonine-protein kinase PLK4,236,2,development
+CHEMBL3798|IC50,CHEMBL3798,Calcitonin gene-related peptide type 1 receptor,398,2,development
+CHEMBL3798|Ki,CHEMBL3798,Calcitonin gene-related peptide type 1 receptor,868,2,development
+CHEMBL3820|IC50,CHEMBL3820,Hexokinase type IV,152,2,development
+CHEMBL3834|IC50,CHEMBL3834,Tyrosine-protein kinase BMX,188,3,development
+CHEMBL3835|IC50,CHEMBL3835,Serine/threonine-protein kinase NEK2,115,3,development
+CHEMBL3861|IC50,CHEMBL3861,Pyruvate dehydrogenase kinase isoform 2,73,3,development
+CHEMBL3864|IC50,CHEMBL3864,Protein-tyrosine phosphatase 2C,388,3,development
+CHEMBL3879857|IC50,CHEMBL3879857,Chromodomain Y-like protein 2,88,2,development
+CHEMBL3880|IC50,CHEMBL3880,Heat shock protein HSP 90-alpha,620,3,development
+CHEMBL3880|Ki,CHEMBL3880,Heat shock protein HSP 90-alpha,202,3,development
+CHEMBL3884|IC50,CHEMBL3884,Sodium/glucose cotransporter 2,1643,3,development
+CHEMBL3890|IC50,CHEMBL3890,Selectin E,93,2,development
+CHEMBL3891|IC50,CHEMBL3891,Calpain 1,282,3,development
+CHEMBL3891|Ki,CHEMBL3891,Calpain 1,144,3,development
+CHEMBL3892|IC50,CHEMBL3892,Sphingosine 1-phosphate receptor Edg-3,227,3,development
+CHEMBL3898|IC50,CHEMBL3898,Bone morphogenetic protein 1,203,2,development
+CHEMBL3902|IC50,CHEMBL3902,Glutathione S-transferase Pi,204,2,development
+CHEMBL3905|IC50,CHEMBL3905,Tyrosine-protein kinase Lyn,162,3,development
+CHEMBL3906|IC50,CHEMBL3906,Ribosomal protein S6 kinase alpha 2,85,2,development
+CHEMBL3913|Ki,CHEMBL3913,Complement C1s,71,2,development
+CHEMBL3921|IC50,CHEMBL3921,Heparanase,254,2,development
+CHEMBL3959|IC50,CHEMBL3959,Quinone reductase 2,479,3,development
+CHEMBL3961|IC50,CHEMBL3961,MAP kinase p38 beta,116,2,development
+CHEMBL3969|Ki,CHEMBL3969,Carbonic anhydrase VB,587,3,development
+CHEMBL3972|IC50,CHEMBL3972,GAR transformylase,79,3,development
+CHEMBL3976|IC50,CHEMBL3976,Dipeptidyl peptidase II,718,2,development
+CHEMBL3980|IC50,CHEMBL3980,Serine/threonine-protein kinase 17B,146,3,development
+CHEMBL3983|IC50,CHEMBL3983,Dual specificity protein kinase TTK,768,3,development
+CHEMBL3991|IC50,CHEMBL3991,Coagulation factor VII,94,2,development
+CHEMBL3991|Ki,CHEMBL3991,Coagulation factor VII,417,3,development
+CHEMBL4005|IC50,CHEMBL4005,PI3-kinase p110-alpha subunit,3595,3,development
+CHEMBL4005|Ki,CHEMBL4005,PI3-kinase p110-alpha subunit,676,3,development
+CHEMBL4016|Ki,CHEMBL4016,"Glutamate receptor ionotropic, AMPA 2",154,3,development
+CHEMBL4018|IC50,CHEMBL4018,Neuropeptide Y receptor type 2,459,3,development
+CHEMBL4018|Ki,CHEMBL4018,Neuropeptide Y receptor type 2,202,2,development
+CHEMBL402|IC50,CHEMBL402,HMG-CoA reductase,139,3,development
+CHEMBL4029|IC50,CHEMBL4029,Interleukin-8 receptor A,240,3,development
+CHEMBL4029|Ki,CHEMBL4029,Interleukin-8 receptor A,70,2,development
+CHEMBL4040|IC50,CHEMBL4040,MAP kinase ERK2,1186,3,development
+CHEMBL4040|Ki,CHEMBL4040,MAP kinase ERK2,210,3,development
+CHEMBL4050|IC50,CHEMBL4050,FK506 binding protein 4,92,2,development
+CHEMBL4051|IC50,CHEMBL4051,Cystic fibrosis transmembrane conductance regulator,208,2,development
+CHEMBL4068|IC50,CHEMBL4068,Chymase,316,3,development
+CHEMBL4070|IC50,CHEMBL4070,Casein kinase II alpha (prime),86,2,development
+CHEMBL4072|IC50,CHEMBL4072,Cathepsin B,975,3,development
+CHEMBL4072|Ki,CHEMBL4072,Cathepsin B,1069,2,development
+CHEMBL4073|IC50,CHEMBL4073,Matrix metalloproteinase 7,121,3,development
+CHEMBL4073|Ki,CHEMBL4073,Matrix metalloproteinase 7,137,2,development
+CHEMBL4079|IC50,CHEMBL4079,G-protein coupled receptor kinase 2,303,3,development
+CHEMBL4081|IC50,CHEMBL4081,Coagulation factor III,232,3,development
+CHEMBL4081|Ki,CHEMBL4081,Coagulation factor III,98,2,development
+CHEMBL4105740|IC50,CHEMBL4105740,Choline/ethanolaminephosphotransferase 1,86,2,development
+CHEMBL4105786|IC50,CHEMBL4105786,B-cell lymphoma 6 protein,107,2,development
+CHEMBL4105879|IC50,CHEMBL4105879,Meprin A subunit beta,127,2,development
+CHEMBL4105972|IC50,CHEMBL4105972,U5 small nuclear ribonucleoprotein 200 kDa helicase,68,2,development
+CHEMBL4128|IC50,CHEMBL4128,Tyrosine-protein kinase TIE-2,843,3,development
+CHEMBL4142|IC50,CHEMBL4142,Fibroblast growth factor receptor 2,370,3,development
+CHEMBL4145|IC50,CHEMBL4145,Histone deacetylase 9,284,3,development
+CHEMBL4158|IC50,CHEMBL4158,Fatty acid synthase,284,3,development
+CHEMBL4174|IC50,CHEMBL4174,Sialidase 4,151,3,development
+CHEMBL4179|IC50,CHEMBL4179,c-Jun N-terminal kinase 2,487,3,development
+CHEMBL4191|IC50,CHEMBL4191,Monoglyceride lipase,1106,3,development
+CHEMBL4198|IC50,CHEMBL4198,Inhibitor of apoptosis protein 3,812,3,development
+CHEMBL4198|Ki,CHEMBL4198,Inhibitor of apoptosis protein 3,327,2,development
+CHEMBL4224|IC50,CHEMBL4224,Dual specificty protein kinase CLK1,482,3,development
+CHEMBL4225|IC50,CHEMBL4225,Dual specificity protein kinase CLK2,137,3,development
+CHEMBL4234|IC50,CHEMBL4234,Estradiol 17-beta-dehydrogenase 3,456,3,development
+CHEMBL4235|IC50,CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,5619,3,development
+CHEMBL4235|Ki,CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,566,3,development
+CHEMBL4237|IC50,CHEMBL4237,Ribosomal protein S6 kinase alpha 5,120,2,development
+CHEMBL4245|IC50,CHEMBL4245,Estrogen-related receptor gamma,85,2,development
+CHEMBL4246|IC50,CHEMBL4246,Tyrosine-protein kinase TEC,70,3,development
+CHEMBL4247|IC50,CHEMBL4247,ALK tyrosine kinase receptor,2273,3,development
+CHEMBL4247|Ki,CHEMBL4247,ALK tyrosine kinase receptor,129,2,development
+CHEMBL4261|IC50,CHEMBL4261,Hypoxia-inducible factor 1 alpha,432,3,development
+CHEMBL4267|IC50,CHEMBL4267,TGF-beta receptor type II,143,2,development
+CHEMBL4282|IC50,CHEMBL4282,Serine/threonine-protein kinase AKT,1792,3,development
+CHEMBL4302|IC50,CHEMBL4302,P-glycoprotein 1,1634,3,development
+CHEMBL4302|Ki,CHEMBL4302,P-glycoprotein 1,150,2,development
+CHEMBL4303|IC50,CHEMBL4303,Heat shock protein HSP 90-beta,624,3,development
+CHEMBL4303|Ki,CHEMBL4303,Heat shock protein HSP 90-beta,198,2,development
+CHEMBL4305|IC50,CHEMBL4305,Intermediate conductance calcium-activated potassium channel protein 4,108,2,development
+CHEMBL4306|IC50,CHEMBL4306,Voltage-gated potassium channel subunit Kv1.5,1136,3,development
+CHEMBL4308|IC50,CHEMBL4308,Bradykinin B1 receptor,78,3,development
+CHEMBL4308|Ki,CHEMBL4308,Bradykinin B1 receptor,960,2,development
+CHEMBL4323|IC50,CHEMBL4323,Phospholipase A2 group V,66,2,development
+CHEMBL4327|IC50,CHEMBL4327,Fatty acid transport protein 4,64,2,development
+CHEMBL4338|IC50,CHEMBL4338,Purine nucleoside phosphorylase,68,2,development
+CHEMBL4338|Ki,CHEMBL4338,Purine nucleoside phosphorylase,252,2,development
+CHEMBL4342|IC50,CHEMBL4342,Group X secretory phospholipase A2,171,2,development
+CHEMBL4349|IC50,CHEMBL4349,N-acylsphingosine-amidohydrolase,184,3,development
+CHEMBL4360|Ki,CHEMBL4360,Monocarboxylate transporter 1,104,2,development
+CHEMBL4361|IC50,CHEMBL4361,Induced myeloid leukemia cell differentiation protein Mcl-1,341,3,development
+CHEMBL4361|Ki,CHEMBL4361,Induced myeloid leukemia cell differentiation protein Mcl-1,1351,3,development
+CHEMBL4370|IC50,CHEMBL4370,UDP-glucuronosyltransferase 2B7,137,3,development
+CHEMBL4376|IC50,CHEMBL4376,Dual-specificity tyrosine-phosphorylation regulated kinase 2,312,3,development
+CHEMBL4383|IC50,CHEMBL4383,Gastric inhibitory polypeptide receptor,156,2,development
+CHEMBL4393|IC50,CHEMBL4393,Matrix metalloproteinase 12,518,3,development
+CHEMBL4393|Ki,CHEMBL4393,Matrix metalloproteinase 12,74,2,development
+CHEMBL4394|IC50,CHEMBL4394,Sphingosine kinase 1,401,3,development
+CHEMBL4394|Ki,CHEMBL4394,Sphingosine kinase 1,185,3,development
+CHEMBL4408|IC50,CHEMBL4408,Phosphodiesterase 8B,158,2,development
+CHEMBL4409|IC50,CHEMBL4409,Phosphodiesterase 10A,1556,3,development
+CHEMBL4409|Ki,CHEMBL4409,Phosphodiesterase 10A,432,3,development
+CHEMBL4427|IC50,CHEMBL4427,Prostanoid DP receptor,282,2,development
+CHEMBL4427|Ki,CHEMBL4427,Prostanoid DP receptor,236,3,development
+CHEMBL4429|IC50,CHEMBL4429,Neurokinin 3 receptor,391,3,development
+CHEMBL4429|Ki,CHEMBL4429,Neurokinin 3 receptor,591,3,development
+CHEMBL4439|IC50,CHEMBL4439,TGF-beta receptor type I,1315,2,development
+CHEMBL4439|Ki,CHEMBL4439,TGF-beta receptor type I,104,2,development
+CHEMBL4441|IC50,CHEMBL4441,C-X-C chemokine receptor type 3,962,2,development
+CHEMBL4441|Ki,CHEMBL4441,C-X-C chemokine receptor type 3,404,2,development
+CHEMBL4444|IC50,CHEMBL4444,Vitamin K-dependent protein C,76,2,development
+CHEMBL4444|Ki,CHEMBL4444,Vitamin K-dependent protein C,111,3,development
+CHEMBL4447|IC50,CHEMBL4447,Kallikrein 5,83,2,development
+CHEMBL4447|Ki,CHEMBL4447,Kallikrein 5,69,3,development
+CHEMBL4461|IC50,CHEMBL4461,NAD-dependent deacetylase sirtuin 3,351,3,development
+CHEMBL4462|IC50,CHEMBL4462,NAD-dependent deacetylase sirtuin 2,1504,3,development
+CHEMBL4478|IC50,CHEMBL4478,Voltage-gated N-type calcium channel alpha-1B subunit,418,2,development
+CHEMBL4481|IC50,CHEMBL4481,"Nitric oxide synthase, inducible",969,2,development
+CHEMBL4482|IC50,CHEMBL4482,Serine/threonine-protein kinase PAK 4,191,3,development
+CHEMBL4482|Ki,CHEMBL4482,Serine/threonine-protein kinase PAK 4,203,3,development
+CHEMBL4501|IC50,CHEMBL4501,Ribosomal protein S6 kinase 1,133,2,development
+CHEMBL4506|IC50,CHEMBL4506,NAD-dependent deacetylase sirtuin 1,1085,3,development
+CHEMBL4507|IC50,CHEMBL4507,High-affinity choline transporter,71,2,development
+CHEMBL4508|IC50,CHEMBL4508,Glutaminyl-peptide cyclotransferase,367,3,development
+CHEMBL4508|Ki,CHEMBL4508,Glutaminyl-peptide cyclotransferase,258,2,development
+CHEMBL4521|IC50,CHEMBL4521,Cytochrome P450 24A1,130,3,development
+CHEMBL4521|Ki,CHEMBL4521,Cytochrome P450 24A1,66,3,development
+CHEMBL4523|IC50,CHEMBL4523,Serine/threonine-protein kinase PIM2,1009,3,development
+CHEMBL4523|Ki,CHEMBL4523,Serine/threonine-protein kinase PIM2,356,3,development
+CHEMBL4525|IC50,CHEMBL4525,Serine/threonine-protein kinase 17A,75,3,development
+CHEMBL4527|IC50,CHEMBL4527,TRAF2- and NCK-interacting kinase,72,2,development
+CHEMBL4530|IC50,CHEMBL4530,Coagulation factor XIII,190,2,development
+CHEMBL4550|IC50,CHEMBL4550,5-lipoxygenase activating protein,1171,3,development
+CHEMBL4578|IC50,CHEMBL4578,Maternal embryonic leucine zipper kinase,176,3,development
+CHEMBL4580|IC50,CHEMBL4580,"Thymidine kinase, mitochondrial",118,2,development
+CHEMBL4581|IC50,CHEMBL4581,Kinesin-like protein 1,1211,3,development
+CHEMBL4581|Ki,CHEMBL4581,Kinesin-like protein 1,389,2,development
+CHEMBL4588|IC50,CHEMBL4588,Matrix metalloproteinase 8,510,3,development
+CHEMBL4588|Ki,CHEMBL4588,Matrix metalloproteinase 8,134,2,development
+CHEMBL4589|IC50,CHEMBL4589,Glutathione S-transferase Mu 2,74,2,development
+CHEMBL4596|Ki,CHEMBL4596,C-C chemokine receptor type 8,129,2,development
+CHEMBL4599|IC50,CHEMBL4599,Tyrosine kinase non-receptor protein 2,201,3,development
+CHEMBL4600|IC50,CHEMBL4600,Serine/threonine-protein kinase PAK 1,318,3,development
+CHEMBL4600|Ki,CHEMBL4600,Serine/threonine-protein kinase PAK 1,223,3,development
+CHEMBL4605|Ki,CHEMBL4605,Oligopeptide transporter small intestine isoform,176,2,development
+CHEMBL4608|IC50,CHEMBL4608,Melanocortin receptor 5,517,3,development
+CHEMBL4608|Ki,CHEMBL4608,Melanocortin receptor 5,678,2,development
+CHEMBL4617|Ki,CHEMBL4617,Phenylethanolamine N-methyltransferase,382,2,development
+CHEMBL4618|IC50,CHEMBL4618,Leukotriene A4 hydrolase,641,3,development
+CHEMBL4619|IC50,CHEMBL4619,Phosphodiesterase 1C,101,2,development
+CHEMBL4625|IC50,CHEMBL4625,Apoptosis regulator Bcl-X,588,3,development
+CHEMBL4625|Ki,CHEMBL4625,Apoptosis regulator Bcl-X,669,3,development
+CHEMBL4630|IC50,CHEMBL4630,Serine/threonine-protein kinase Chk1,1733,3,development
+CHEMBL4641|IC50,CHEMBL4641,Voltage-gated T-type calcium channel alpha-1G subunit,792,3,development
+CHEMBL4644|IC50,CHEMBL4644,Melanocortin receptor 3,465,2,development
+CHEMBL4644|Ki,CHEMBL4644,Melanocortin receptor 3,936,3,development
+CHEMBL4657|IC50,CHEMBL4657,Dipeptidyl peptidase VIII,1010,3,development
+CHEMBL4657|Ki,CHEMBL4657,Dipeptidyl peptidase VIII,227,2,development
+CHEMBL4660|IC50,CHEMBL4660,Lymphocyte differentiation antigen CD38,336,2,development
+CHEMBL4677|Ki,CHEMBL4677,Apoptosis regulator Bcl-W,106,3,development
+CHEMBL4683|IC50,CHEMBL4683,Fibroblast activation protein alpha,357,2,development
+CHEMBL4683|Ki,CHEMBL4683,Fibroblast activation protein alpha,79,2,development
+CHEMBL4685|IC50,CHEMBL4685,"Indoleamine 2,3-dioxygenase",1866,3,development
+CHEMBL4685|Ki,CHEMBL4685,"Indoleamine 2,3-dioxygenase",260,3,development
+CHEMBL4699|IC50,CHEMBL4699,Isoprenylcysteine carboxyl methyltransferase,390,2,development
+CHEMBL4722|IC50,CHEMBL4722,Serine/threonine-protein kinase Aurora-A,1672,3,development
+CHEMBL4722|Ki,CHEMBL4722,Serine/threonine-protein kinase Aurora-A,215,2,development
+CHEMBL4761|IC50,CHEMBL4761,C3a anaphylatoxin chemotactic receptor,376,2,development
+CHEMBL4766|IC50,CHEMBL4766,Pyruvate dehydrogenase kinase isoform 1,227,3,development
+CHEMBL4767|Ki,CHEMBL4767,Vesicular acetylcholine transporter,196,2,development
+CHEMBL4769|IC50,CHEMBL4769,Geranylgeranyl pyrophosphate synthetase,332,3,development
+CHEMBL4777|IC50,CHEMBL4777,Neuropeptide Y receptor type 1,341,2,development
+CHEMBL4777|Ki,CHEMBL4777,Neuropeptide Y receptor type 1,527,2,development
+CHEMBL4789|Ki,CHEMBL4789,Carbonic anhydrase VA,785,3,development
+CHEMBL4791|IC50,CHEMBL4791,Endothelin-converting enzyme 1,182,2,development
+CHEMBL4792|IC50,CHEMBL4792,Orexin receptor 2,550,3,development
+CHEMBL4792|Ki,CHEMBL4792,Orexin receptor 2,915,3,development
+CHEMBL4793|IC50,CHEMBL4793,Dipeptidyl peptidase IX,612,3,development
+CHEMBL4793|Ki,CHEMBL4793,Dipeptidyl peptidase IX,195,2,development
+CHEMBL4794|IC50,CHEMBL4794,Vanilloid receptor,1095,3,development
+CHEMBL4794|Ki,CHEMBL4794,Vanilloid receptor,1209,3,development
+CHEMBL4803|IC50,CHEMBL4803,"Nitric-oxide synthase, endothelial",666,2,development
+CHEMBL4804|IC50,CHEMBL4804,Dual specificity phosphatase Cdc25B,462,3,development
+CHEMBL4805|IC50,CHEMBL4805,P2X purinoceptor 7,899,3,development
+CHEMBL4816|IC50,CHEMBL4816,Serine/threonine-protein kinase AKT3,270,3,development
+CHEMBL4822|IC50,CHEMBL4822,Beta-secretase 1,6600,3,development
+CHEMBL4822|Ki,CHEMBL4822,Beta-secretase 1,1006,3,development
+CHEMBL4835|IC50,CHEMBL4835,L-lactate dehydrogenase A chain,569,3,development
+CHEMBL4835|Ki,CHEMBL4835,L-lactate dehydrogenase A chain,87,2,development
+CHEMBL4843|Ki,CHEMBL4843,C-X3-C chemokine receptor 1,102,2,development
+CHEMBL4848|IC50,CHEMBL4848,Eukaryotic translation initation factor,104,2,development
+CHEMBL4860|IC50,CHEMBL4860,Apoptosis regulator Bcl-2,443,3,development
+CHEMBL4860|Ki,CHEMBL4860,Apoptosis regulator Bcl-2,787,3,development
+CHEMBL4877|Ki,CHEMBL4877,Neuropeptide Y receptor type 4,193,3,development
+CHEMBL4878|IC50,CHEMBL4878,Cytochrome P450 1B1,430,3,development
+CHEMBL4878|Ki,CHEMBL4878,Cytochrome P450 1B1,110,3,development
+CHEMBL4894|Ki,CHEMBL4894,Galanin receptor 1,90,2,development
+CHEMBL4895|IC50,CHEMBL4895,Tyrosine-protein kinase receptor UFO,520,3,development
+CHEMBL4897|IC50,CHEMBL4897,Serine/threonine-protein kinase PLK3,107,3,development
+CHEMBL4898|IC50,CHEMBL4898,Neurotrophic tyrosine kinase receptor type 2,94,3,development
+CHEMBL4899|IC50,CHEMBL4899,Mitogen-activated protein kinase kinase kinase 8,297,2,development
+CHEMBL4917|IC50,CHEMBL4917,Complement C3,81,2,development
+CHEMBL4937|IC50,CHEMBL4937,Casein kinase I epsilon,123,2,development
+CHEMBL4940|IC50,CHEMBL4940,L-lactate dehydrogenase B chain,167,3,development
+CHEMBL4973|IC50,CHEMBL4973,Excitatory amino acid transporter 2,303,2,development
+CHEMBL4977|IC50,CHEMBL4977,Proto-oncogene c-JUN,159,2,development
+CHEMBL5014|IC50,CHEMBL5014,Serine/threonine-protein kinase RIPK2,147,3,development
+CHEMBL5023|IC50,CHEMBL5023,p53-binding protein Mdm-2,1532,3,development
+CHEMBL5023|Ki,CHEMBL5023,p53-binding protein Mdm-2,544,3,development
+CHEMBL5027|IC50,CHEMBL5027,Flap endonuclease 1,66,2,development
+CHEMBL5028|IC50,CHEMBL5028,ADAM10,214,3,development
+CHEMBL5043|IC50,CHEMBL5043,Endoplasmic reticulum aminopeptidase 2,156,3,development
+CHEMBL5071|IC50,CHEMBL5071,G protein-coupled receptor 44,2343,3,development
+CHEMBL5071|Ki,CHEMBL5071,G protein-coupled receptor 44,1046,3,development
+CHEMBL5080|IC50,CHEMBL5080,Endothelial lipase,194,2,development
+CHEMBL5083|IC50,CHEMBL5083,Poly [ADP-ribose] polymerase 3,79,3,development
+CHEMBL5103|IC50,CHEMBL5103,Histone deacetylase 10,399,3,development
+CHEMBL5113|IC50,CHEMBL5113,Orexin receptor 1,490,3,development
+CHEMBL5113|Ki,CHEMBL5113,Orexin receptor 1,844,3,development
+CHEMBL5137|IC50,CHEMBL5137,Metabotropic glutamate receptor 2,70,3,development
+CHEMBL5137|Ki,CHEMBL5137,Metabotropic glutamate receptor 2,224,3,development
+CHEMBL5145|IC50,CHEMBL5145,Serine/threonine-protein kinase B-raf,3000,3,development
+CHEMBL5147|IC50,CHEMBL5147,Ephrin type-B receptor 4,363,3,development
+CHEMBL5162|IC50,CHEMBL5162,Neuropeptide S receptor,88,2,development
+CHEMBL5174|IC50,CHEMBL5174,Neuropilin-1,123,2,development
+CHEMBL5203|IC50,CHEMBL5203,dUTP pyrophosphatase,164,2,development
+CHEMBL5203|Ki,CHEMBL5203,dUTP pyrophosphatase,124,2,development
+CHEMBL5215|IC50,CHEMBL5215,"Solute carrier family 2, facilitated glucose transporter member 3",100,2,development
+CHEMBL5251|IC50,CHEMBL5251,Tyrosine-protein kinase BTK,2179,3,development
+CHEMBL5251|Ki,CHEMBL5251,Tyrosine-protein kinase BTK,84,2,development
+CHEMBL5255|IC50,CHEMBL5255,Toll-like receptor 4,68,3,development
+CHEMBL5284|IC50,CHEMBL5284,CaM-kinase kinase beta,70,3,development
+CHEMBL5285|IC50,CHEMBL5285,Mitogen-activated protein kinase kinase kinase 5,262,3,development
+CHEMBL5314|IC50,CHEMBL5314,Tyrosine-protein kinase receptor TYRO3,456,3,development
+CHEMBL5331|IC50,CHEMBL5331,Proto-oncogene tyrosine-protein kinase MER,381,3,development
+CHEMBL5335|IC50,CHEMBL5335,Baculoviral IAP repeat-containing protein 3,168,2,development
+CHEMBL5335|Ki,CHEMBL5335,Baculoviral IAP repeat-containing protein 3,96,2,development
+CHEMBL5347|IC50,CHEMBL5347,Glucose-6-phosphate 1-dehydrogenase,86,2,development
+CHEMBL5366|IC50,CHEMBL5366,Poly [ADP-ribose] polymerase 2,264,3,development
+CHEMBL5393|IC50,CHEMBL5393,ATP-binding cassette sub-family G member 2,1439,3,development
+CHEMBL5406|IC50,CHEMBL5406,Histone-arginine methyltransferase CARM1,196,3,development
+CHEMBL5407|IC50,CHEMBL5407,Serine/threonine-protein kinase PIM3,481,3,development
+CHEMBL5407|Ki,CHEMBL5407,Serine/threonine-protein kinase PIM3,250,3,development
+CHEMBL5408|IC50,CHEMBL5408,Serine/threonine-protein kinase TBK1,144,3,development
+CHEMBL5443|IC50,CHEMBL5443,Cell division cycle 7-related protein kinase,412,3,development
+CHEMBL5451|IC50,CHEMBL5451,Sodium channel protein type X alpha subunit,281,3,development
+CHEMBL5463|IC50,CHEMBL5463,Acid ceramidase,166,3,development
+CHEMBL5469|IC50,CHEMBL5469,Protein tyrosine kinase 2 beta,100,3,development
+CHEMBL5485|IC50,CHEMBL5485,D-amino-acid oxidase,518,3,development
+CHEMBL5491|IC50,CHEMBL5491,Serine/threonine-protein kinase WEE1,1052,3,development
+CHEMBL5500|IC50,CHEMBL5500,Histone acetyltransferase PCAF,307,3,development
+CHEMBL5501|IC50,CHEMBL5501,Histone acetyltransferase GCN5,66,2,development
+CHEMBL5503|IC50,CHEMBL5503,Nuclear receptor subfamily 1 group I member 3,116,2,development
+CHEMBL5517|IC50,CHEMBL5517,Secreted frizzled-related protein 1,142,2,development
+CHEMBL5524|IC50,CHEMBL5524,Protein-arginine N-methyltransferase 1,283,3,development
+CHEMBL5545|IC50,CHEMBL5545,Sn1-specific diacylglycerol lipase alpha,326,2,development
+CHEMBL5554|IC50,CHEMBL5554,Phosphatidylinositol-4-phosphate 3-kinase C2 domain-containing beta polypeptide,109,2,development
+CHEMBL5555|IC50,CHEMBL5555,Acyl-CoA desaturase,1035,3,development
+CHEMBL5558|IC50,CHEMBL5558,Voltage-gated T-type calcium channel alpha-1I subunit,270,3,development
+CHEMBL5568|IC50,CHEMBL5568,Proto-oncogene tyrosine-protein kinase ROS,189,3,development
+CHEMBL5575|IC50,CHEMBL5575,Lysyl-tRNA synthetase,168,2,development
+CHEMBL5608|IC50,CHEMBL5608,NT-3 growth factor receptor,108,3,development
+CHEMBL5619|IC50,CHEMBL5619,DNA-(apurinic or apyrimidinic site) lyase,256,2,development
+CHEMBL5620|IC50,CHEMBL5620,Proteasome subunit beta type-8,121,3,development
+CHEMBL5652|Ki,CHEMBL5652,Glucose-dependent insulinotropic receptor,90,2,development
+CHEMBL5666|Ki,CHEMBL5666,Disks large homolog 4,109,2,development
+CHEMBL5685|IC50,CHEMBL5685,Solute carrier family 22 member 1,172,3,development
+CHEMBL5697|IC50,CHEMBL5697,Egl nine homolog 1,466,2,development
+CHEMBL5704|IC50,CHEMBL5704,Elongation of very long chain fatty acids protein 6,222,2,development
+CHEMBL5719|IC50,CHEMBL5719,Cell division protein kinase 8,364,3,development
+CHEMBL5776|IC50,CHEMBL5776,Mitogen-activated protein kinase kinase kinase 7,253,3,development
+CHEMBL5780|IC50,CHEMBL5780,Sodium/nucleoside cotransporter 2,76,2,development
+CHEMBL5804|IC50,CHEMBL5804,Toll-like receptor 9,117,3,development
+CHEMBL5845|IC50,CHEMBL5845,Glycine receptor subunit alpha-1,183,3,development
+CHEMBL5847|IC50,CHEMBL5847,Aldo-keto reductase family 1 member C2,194,3,development
+CHEMBL5852|IC50,CHEMBL5852,Pyroglutamylated RFamide peptide receptor,134,2,development
+CHEMBL5857|Ki,CHEMBL5857,Trace amine-associated receptor 1,106,3,development
+CHEMBL5866|IC50,CHEMBL5866,Catenin beta-1,70,2,development
+CHEMBL5866|Ki,CHEMBL5866,Catenin beta-1,122,2,development
+CHEMBL5868|IC50,CHEMBL5868,Nuclear receptor ROR-alpha,95,3,development
+CHEMBL5869|IC50,CHEMBL5869,Heat shock factor protein 1,101,3,development
+CHEMBL5888|IC50,CHEMBL5888,Mitogen-activated protein kinase kinase kinase 14,138,3,development
+CHEMBL5888|Ki,CHEMBL5888,Mitogen-activated protein kinase kinase kinase 14,84,2,development
+CHEMBL5891|IC50,CHEMBL5891,Protein arginine N-methyltransferase 3,133,3,development
+CHEMBL5896|IC50,CHEMBL5896,Lysine-specific demethylase 4A,240,2,development
+CHEMBL5903|IC50,CHEMBL5903,Activin receptor type-1,117,2,development
+CHEMBL5925|Ki,CHEMBL5925,Ectonucleotide pyrophosphatase/phosphodiesterase family member 1,196,2,development
+CHEMBL5932|IC50,CHEMBL5932,LIM domain kinase 2,378,2,development
+CHEMBL5936|IC50,CHEMBL5936,Toll-like receptor 7,82,2,development
+CHEMBL5938|IC50,CHEMBL5938,Serine/threonine-protein kinase PLK2,175,3,development
+CHEMBL5952|Ki,CHEMBL5952,Neuropeptide FF receptor 2,134,2,development
+CHEMBL5963|IC50,CHEMBL5963,Proteinase-activated receptor 2,106,2,development
+CHEMBL5966|IC50,CHEMBL5966,IgG receptor FcRn large subunit p51,344,2,development
+CHEMBL5971|IC50,CHEMBL5971,Smoothened homolog,464,2,development
+CHEMBL5979|IC50,CHEMBL5979,"Alkaline phosphatase, tissue-nonspecific isozyme",186,3,development
+CHEMBL6007|IC50,CHEMBL6007,Transient receptor potential cation channel subfamily A member 1,417,3,development
+CHEMBL6020|IC50,CHEMBL6020,Bile salt export pump,86,3,development
+CHEMBL6030|IC50,CHEMBL6030,Eukaryotic translation initiation factor 2-alpha kinase 3,228,3,development
+CHEMBL6032|IC50,CHEMBL6032,"Histone-lysine N-methyltransferase, H3 lysine-9 specific 3",575,3,development
+CHEMBL6052|IC50,CHEMBL6052,Transforming protein RhoA,72,2,development
+CHEMBL6095|IC50,CHEMBL6095,DNA (cytosine-5)-methyltransferase 3B,81,2,development
+CHEMBL6115|IC50,CHEMBL6115,Lysosomal protective protein,71,2,development
+CHEMBL6136|IC50,CHEMBL6136,Lysine-specific histone demethylase 1,1063,3,development
+CHEMBL6136|Ki,CHEMBL6136,Lysine-specific histone demethylase 1,196,3,development
+CHEMBL6154|IC50,CHEMBL6154,Tankyrase-2,729,3,development
+CHEMBL6175|IC50,CHEMBL6175,Lysine-specific demethylase 4C,520,3,development

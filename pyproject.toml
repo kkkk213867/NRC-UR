@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrc-ur"
+version = "0.1.0"
+description = "Nested risk-calibrated update routing for evolving data streams"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0,<3", "pandas>=2.2,<3", "scipy>=1.14,<2",
+  "scikit-learn>=1.6,<2", "lightgbm>=4.6,<5", "joblib>=1.4,<2",
+  "pyarrow>=18,<26",
+]
+
+[project.optional-dependencies]
+chembl = ["rdkit>=2024.9", "xxhash>=3.5", "tqdm>=4.67"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

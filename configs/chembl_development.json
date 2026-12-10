@@ -1,0 +1,54 @@
+{
+  "confirmation_targets": null,
+  "development_batches_csv": "data/chembl/development_batches.csv.gz",
+  "development_targets": 120,
+  "evaluation_horizon": 1,
+  "fallback": "cumulative_active",
+  "inner_folds": 5,
+  "lambda": 0.1,
+  "lcb_z": 0.0,
+  "leakage_controls": [
+    "development and confirmation target IDs are disjoint",
+    "router labels satisfy evaluation_end_position < decision_position",
+    "all gates use target-disjoint out-of-fold development predictions",
+    "confirmation outcomes never select the score model or gate constraints"
+  ],
+  "locked_config": {
+    "development_active_rate": 0.22564102564102564,
+    "development_ci95_high": 0.12063875046909547,
+    "development_ci95_low": 0.029744713935830502,
+    "development_gain": 0.07777721071667969,
+    "development_max_negative_folds": 1,
+    "fallback": "cumulative_active",
+    "method": "psr_probe_mean_recent_r0.10_a0.03",
+    "min_active_rate": 0.03,
+    "policy_variant": "probe_mean_recent",
+    "risk_budget": 0.1,
+    "selected_on": "development target-disjoint rolling-origin CV only",
+    "selection_rule": "bounded negative outer folds, paired target-cluster CI lower > 0, active rate >= threshold",
+    "status": "LOCKED"
+  },
+  "max_final_negative_folds": 1,
+  "min_active_rates": [
+    0.0,
+    0.03,
+    0.05,
+    0.1
+  ],
+  "mode": "development",
+  "outer_folds": 5,
+  "probe_horizon": 3,
+  "risk_budgets": [
+    0.0,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "seeds": [
+    41,
+    42,
+    43,
+    44,
+    45
+  ]
+}

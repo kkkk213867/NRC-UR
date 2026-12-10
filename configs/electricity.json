@@ -1,0 +1,25 @@
+{
+  "development_evidence": {
+    "active_rate": 0.658503,
+    "ci95_high": 0.033536,
+    "ci95_low": 0.025891,
+    "max_negative_folds": 0,
+    "max_negative_targets": 6,
+    "regret_reduction": 0.427925
+  },
+  "fallback": "cumulative_active",
+  "gate_mode": "joint",
+  "method": "psr_probability_all_r0.05_a0.00",
+  "min_active_rate": 0.0,
+  "policy_variant": "probability_all",
+  "prohibited_after_lock": [
+    "changing the score variant",
+    "changing the risk budget",
+    "changing the candidate action set",
+    "changing the fallback based on confirmation outcomes"
+  ],
+  "risk_budget": 0.05,
+  "selected_on": "105 UCI Electricity development clients only",
+  "selection_rule": "highest development RR among candidates with zero negative outer folds, positive target-cluster CI, and non-trivial activity",
+  "status": "LOCKED"
+}
